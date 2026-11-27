@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "871",
-      "versionDate": "2026-11-27T13:42:00-06:00",
-      "versionDescription": "2026.11.27-4: Added Import IPA pill in Settings (Files .ipa picker, URL handoff, and 1-tap latest Rock Motion IPA update).",
+      "buildVersion": "872",
+      "versionDate": "2026-11-27T13:50:00-06:00",
+      "versionDescription": "2026.11.27-5: Removed Import IPA pill from Settings while keeping in-app auto-update popups and SideStore/AltStore handoff.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 128342561,
+      "size": 128334550,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "872",
+          "date": "2026-11-27T13:50:00-06:00",
+          "localizedDescription": "2026.11.27-5: Removed Import IPA pill from Settings while keeping in-app auto-update popups and SideStore/AltStore handoff.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-5/AlightMotion_Modded.ipa",
+          "size": 128334550,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "871",
