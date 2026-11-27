@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "875",
-      "versionDate": "2026-11-27T17:03:00-06:00",
-      "versionDescription": "2026.11.27-8: Matched timeline keyframe diamonds and easing graph UI to native Alight Motion, and added Puppet/3D Rotate keyframe snapping to the preview control bar arrows.",
+      "buildVersion": "876",
+      "versionDate": "2026-11-27T17:32:00-06:00",
+      "versionDescription": "2026.11.27-9: Matched 3D Rotation and Puppet Tool editing keyframe size to native Alight Motion media layer keyframes, and added Import via Link (YouTube/TikTok Video & Audio) inside the project + menu.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127204636,
+      "size": 127239069,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "876",
+          "date": "2026-11-27T17:32:00-06:00",
+          "localizedDescription": "2026.11.27-9: Matched 3D Rotation and Puppet Tool editing keyframe size to native Alight Motion media layer keyframes, and added Import via Link (YouTube/TikTok Video & Audio) inside the project + menu.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-9/AlightMotion_Modded.ipa",
+          "size": 127239069,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "875",
