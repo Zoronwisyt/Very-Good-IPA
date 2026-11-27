@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-7",
-  "buildVersion": "874",
-  "notes": "Raised Open Alight Link in Settings and redesigned keyframe rail, timeline diamonds & easing graph editor to match Alight Motion.",
+  "version": "2026.11.27-8",
+  "buildVersion": "875",
+  "notes": "Matched timeline keyframe diamonds and easing graph UI to native Alight Motion, and added Puppet/3D Rotate keyframe snapping to the preview control bar arrows.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
