@@ -1,0 +1,20 @@
+{
+  "name": "Very-Good-IPA (Rock Motion)",
+  "identifier": "com.zoronwisyt.verygoodipa",
+  "subtitle": "Modded Alight Motion IPA with auto-updates",
+  "sourceURL": "https://raw.githubusercontent.com/Zoronwisyt/Very-Good-IPA/main/source.json",
+  "apps": [
+    {
+      "name": "Alight Motion (Rock Motion)",
+      "bundleIdentifier": "com.alightcreative.motion",
+      "developerName": "Zoronwisyt",
+      "subtitle": "Modded Alight Motion v6.2.60",
+      "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
+      "version": "6.2.60",
+      "versionDate": "2026-11-27T13:00:00-06:00",
+      "versionDescription": "2026.11.27-1: Initial Very-Good-IPA sync with in-app GitHub auto-update popup.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
+      "size": 127612313
+    }
+  ]
+}
