@@ -11,10 +11,10 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "versionDate": "2026-11-27T13:00:00-06:00",
-      "versionDescription": "2026.11.27-1: Initial Very-Good-IPA sync with in-app GitHub auto-update popup.",
+      "versionDate": "2026-11-27T13:22:00-06:00",
+      "versionDescription": "2026.11.27-2: Fix crash when creating/opening a project (load weak ProjectPreviewView.holder via swift_weakLoadStrong).",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127612313
+      "size": 128333153
     }
   ]
 }

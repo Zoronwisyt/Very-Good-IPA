@@ -1,5 +1,5 @@
 {
-  "version": "2026.11.27-1",
-  "notes": "Initial Very-Good-IPA sync with in-app GitHub auto-update popup.",
+  "version": "2026.11.27-2",
+  "notes": "Fix crash when creating/opening a project (load weak ProjectPreviewView.holder via swift_weakLoadStrong).",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
