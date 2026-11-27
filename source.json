@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "873",
-      "versionDate": "2026-11-27T15:16:00-06:00",
-      "versionDescription": "2026.11.27-6: Added Folder / ZIP batch font importer button right next to Import Fonts in FontBrowserVC side menu.",
+      "buildVersion": "874",
+      "versionDate": "2026-11-27T16:49:00-06:00",
+      "versionDescription": "2026.11.27-7: Raised Open Alight Link in Settings and redesigned keyframe rail, timeline diamonds & easing graph editor to match Alight Motion.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127382560,
+      "size": 127204016,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "874",
+          "date": "2026-11-27T16:49:00-06:00",
+          "localizedDescription": "2026.11.27-7: Raised Open Alight Link in Settings and redesigned keyframe rail, timeline diamonds & easing graph editor to match Alight Motion.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-7/AlightMotion_Modded.ipa",
+          "size": 127204016,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "873",
@@ -26,9 +35,6 @@
           "size": 127382560,
           "minOSVersion": "14.0"
         },
-        {
-          "version": "6.2.60",
-          "buildVersion": "872",
         {
           "version": "6.2.60",
           "buildVersion": "871",
