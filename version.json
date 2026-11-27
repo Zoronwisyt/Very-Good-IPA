@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-3",
-  "buildVersion": "870",
-  "notes": "Direct SideStore/AltStore update handoff + source versions metadata for in-place app replacement.",
+  "version": "2026.11.27-4",
+  "buildVersion": "871",
+  "notes": "Added Import IPA pill in Settings (Files .ipa picker, URL handoff, and 1-tap latest Rock Motion IPA update).",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
