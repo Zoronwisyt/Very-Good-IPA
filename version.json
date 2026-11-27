@@ -1,5 +1,6 @@
 {
-  "version": "2026.11.27-2",
-  "notes": "Fix crash when creating/opening a project (load weak ProjectPreviewView.holder via swift_weakLoadStrong).",
+  "version": "2026.11.27-3",
+  "buildVersion": "870",
+  "notes": "Direct SideStore/AltStore update handoff + source versions metadata for in-place app replacement.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
