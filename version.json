@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-10",
-  "buildVersion": "877",
-  "notes": "Fixed HTTP 403 errors when importing YouTube/TikTok links by using an ephemeral NSURLSession, multi-tier client/mirror fallback, native iOS HLS export fallback, and on-device TikTok audio extraction.",
+  "version": "2026.11.27-11",
+  "buildVersion": "878",
+  "notes": "Added YouTube ANDROID (20.10.38) 3rd-tier client fallback and on-device M4A extraction from progressive MP4 when adaptive DASH streams return HTTP 403.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
