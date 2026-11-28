@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "884",
-      "versionDate": "2026-11-27T21:54:00-06:00",
-      "versionDescription": "2026.11.27-17: Added runtime Metal shader library & pipeline state caching (NSCache + persistent MTLBinaryArchive in Library/Caches/AMShaderArchive.metallib) and a zero-overhead-when-off GPU Frame-Time Profiler HUD toggle in Settings -> Shader Cache & GPU HUD.",
+      "buildVersion": "885",
+      "versionDate": "2026-11-27T22:42:00-06:00",
+      "versionDescription": "2026.11.27-18: Removed automatic Camera Null creation/linking when adding or opening Camera projects (preventing mid-load scene mutation crashes), and hardened Metal pipeline caching with full vertexDescriptor/writeMask/MRT keys plus automatic un-archived fallback.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127266466,
+      "size": 127265765,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "885",
+          "date": "2026-11-27T22:42:00-06:00",
+          "localizedDescription": "2026.11.27-18: Removed automatic Camera Null creation/linking when adding or opening Camera projects (preventing mid-load scene mutation crashes), and hardened Metal pipeline caching with full vertexDescriptor/writeMask/MRT keys plus automatic un-archived fallback.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-18/AlightMotion_Modded.ipa",
+          "size": 127265765,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "884",
