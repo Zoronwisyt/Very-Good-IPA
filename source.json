@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "888",
-      "versionDate": "2026-11-27T23:25:00-06:00",
-      "versionDescription": "2026.11.27-21: Added offline sign-in-free Project Package (.amproj) exporter via native Share -> Project Package and Settings -> Make Project Package (.amproj).",
+      "buildVersion": "889",
+      "versionDate": "2026-11-28T12:05:00-06:00",
+      "versionDescription": "2026.11.28-1: iPhone Engine Performance Optimization (Phases 0-4): auto T1/T2/T3 hardware profile, ProMotion frame pacing, library-only Metal shader cache, thermal/Low-Power preview ladder, RAM-aware bitrate governor, T1 proxy decode, flag-gated TBDR GPU toggles, telemetry, and Settings -> Engine Performance (iOS).",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127274548,
+      "size": 127482737,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "889",
+          "date": "2026-11-28T12:05:00-06:00",
+          "localizedDescription": "2026.11.28-1: iPhone Engine Performance Optimization (Phases 0-4): auto T1/T2/T3 hardware profile, ProMotion frame pacing, library-only Metal shader cache, thermal/Low-Power preview ladder, RAM-aware bitrate governor, T1 proxy decode, flag-gated TBDR GPU toggles, telemetry, and Settings -> Engine Performance (iOS).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-1/AlightMotion_Modded.ipa",
+          "size": 127482737,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "888",

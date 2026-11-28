@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-21",
-  "buildVersion": "888",
-  "notes": "Added offline sign-in-free Project Package (.amproj) exporter: tap Export -> Project Package in the native Share sheet (or Settings -> Make Project Package (.amproj)) to package local project XML, referenced media, custom fonts, and manifest.txt into a native .amproj archive and share via iOS Share Sheet with zero sign-in or cloud upload.",
+  "version": "2026.11.28-1",
+  "buildVersion": "889",
+  "notes": "iPhone Engine Performance Optimization (Phases 0-4): auto iPhone Tier profile (T1/T2/T3 by RAM, GPU family, ProMotion, thermal, Low Power), ProMotion CADisplayLink 60/30 Hz frame pacing, library-only Metal shader cache (no binary archive), thermal/Low-Power preview ladder, RAM-aware export bitrate governor, T1 proxy video decode, optional TBDR Private storage / in-flight GPU cap / T1 SDR 8-bit beta toggles, os_signpost + MetricKit diagnostics, and Settings -> Engine Performance (iOS) panel.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
