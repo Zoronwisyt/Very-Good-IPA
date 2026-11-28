@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-9",
-  "buildVersion": "897",
-  "notes": "Fix SIGBUS crash when adding a keyframe in Speed Control (corrected 0x100392588 editScene ABI registers w0=#4, x1=#0, w2=#2, x3=cb, x4=#0, x20=holder), removed extra Pace GUI bar for a pure native Volume-style rail + graph UI, and enabled easing-curve slope (de/du) fixed-length time remapping between any two keyframes.",
+  "version": "2026.11.28-10",
+  "buildVersion": "898",
+  "notes": "Fix Speed Control easing graph not applying to video/audio playback: replaced tracksWithMediaType: hooks with __attribute__((naked)) ARM64 trampolines so clang's prologue no longer clobbers SceneComp's x19 frame pointer, and normalized piecewise AVComposition CMTime math to timescale 60000 for smooth slow-mo/fast-ramp slices.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
