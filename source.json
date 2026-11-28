@@ -11,19 +11,19 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "879",
-      "versionDate": "2026-11-27T18:37:00-06:00",
-      "versionDescription": "2026.11.27-12: Added native Undo/Redo integration for all 3D Rotation & AE Lens edits, automatic Camera-to-Null linking with 3D camera control, and universal AE Lens compatibility across text, images, videos, shapes, and 3D layers.",
+      "buildVersion": "880",
+      "versionDate": "2026-11-27T19:06:00-06:00",
+      "versionDescription": "2026.11.27-13: Added world-space 3D Pos (X/Y/Z) tab in 3D Rotation so X always moves left/right, Y moves up/down, and Z moves in depth regardless of rotation angles; added High/Medium/Low video quality selector for YouTube and TikTok link imports.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127438350,
+      "size": 252486463,
       "versions": [
         {
           "version": "6.2.60",
-          "buildVersion": "879",
-          "date": "2026-11-27T18:37:00-06:00",
-          "localizedDescription": "2026.11.27-12: Added native Undo/Redo integration for all 3D Rotation & AE Lens edits, automatic Camera-to-Null linking with 3D camera control, and universal AE Lens compatibility across text, images, videos, shapes, and 3D layers.",
-          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-12/AlightMotion_Modded.ipa",
-          "size": 127438350,
+          "buildVersion": "880",
+          "date": "2026-11-27T19:06:00-06:00",
+          "localizedDescription": "2026.11.27-13: Added world-space 3D Pos (X/Y/Z) tab in 3D Rotation so X always moves left/right, Y moves up/down, and Z moves in depth regardless of rotation angles; added High/Medium/Low video quality selector for YouTube and TikTok link imports.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-13/AlightMotion_Modded.ipa",
+          "size": 252486463,
           "minOSVersion": "14.0"
         },
         {
