@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-15",
-  "buildVersion": "882",
-  "notes": "Fixed clear-cut rectangle clipping when decreasing Z axis: expanded AMRenderer effect surface bounds (0x0048E160) to full scene (0, 0, sceneW, sceneH) so zoomed-in 3D media is never clipped to its Z=0 layer/overdraw rectangle.",
+  "version": "2026.11.27-16",
+  "buildVersion": "883",
+  "notes": "Fixed Hollow Box / 3D effect cropping when decreasing Z axis into negatives: reverted broken 0x0048E160 rect override, patched AMRenderer overdraw (0x0048DFEC) to clamp(maxOverdraw, 0.0, 1.0) instead of Z=0 2D overflow, and raised maxOverdraw to 1.0 in Hollow Box / 3D Box / Cube.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }

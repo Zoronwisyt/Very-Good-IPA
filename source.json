@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "882",
-      "versionDate": "2026-11-27T19:56:00-06:00",
-      "versionDescription": "2026.11.27-15: Fixed clear-cut rectangle clipping when decreasing Z axis by expanding AMRenderer effect surface bounds to full scene (0, 0, sceneW, sceneH).",
+      "buildVersion": "883",
+      "versionDate": "2026-11-27T20:27:00-06:00",
+      "versionDescription": "2026.11.27-16: Fixed Hollow Box / 3D effect cropping when decreasing Z axis into negatives (reverted 0x0048E160, patched AMRenderer overdraw at 0x0048DFEC to clamp(maxOverdraw, 0.0, 1.0), raised maxOverdraw to 1.0 in Hollow Box / 3D Box / Cube).",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 252672393,
+      "size": 127253848,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "883",
+          "date": "2026-11-27T20:27:00-06:00",
+          "localizedDescription": "2026.11.27-16: Fixed Hollow Box / 3D effect cropping when decreasing Z axis into negatives (reverted 0x0048E160, patched AMRenderer overdraw at 0x0048DFEC to clamp(maxOverdraw, 0.0, 1.0), raised maxOverdraw to 1.0 in Hollow Box / 3D Box / Cube).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-16/AlightMotion_Modded.ipa",
+          "size": 127253848,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "882",
