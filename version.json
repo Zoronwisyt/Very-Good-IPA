@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-11",
-  "buildVersion": "899",
-  "notes": "Removed the Speed Ramp (Time Remap) feature from Speed Control while preserving Audio Layer Speed Scaling + Varispeed Pitch Shifting.",
+  "version": "2026.11.28-12",
+  "buildVersion": "900",
+  "notes": "Fixed exported videos being 1 ms shorter than project duration via AVAssetWriter endSessionAtSourceTime tracking, and added Export Color & Duration settings (Rec. 709, sRGB 2.2, Display P3, Video/Full range) to fix greyish exports caused by AM's BT.601 YCbCr matrix.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }

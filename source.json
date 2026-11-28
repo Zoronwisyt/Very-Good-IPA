@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "899",
-      "versionDate": "2026-11-28T16:52:00-06:00",
-      "versionDescription": "2026.11.28-11: Removed the Speed Ramp (Time Remap) feature from Speed Control while preserving Audio Layer Speed Scaling + Varispeed Pitch Shifting.",
+      "buildVersion": "900",
+      "versionDate": "2026-11-28T17:23:00-06:00",
+      "versionDescription": "2026.11.28-12: Fixed exported videos being 1 ms shorter than project duration via AVAssetWriter endSessionAtSourceTime tracking, and added Export Color & Duration settings (Rec. 709, sRGB 2.2, Display P3, Video/Full range) to fix greyish exports caused by AM's BT.601 YCbCr matrix.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127585907,
+      "size": 127590849,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "900",
+          "date": "2026-11-28T17:23:00-06:00",
+          "localizedDescription": "2026.11.28-12: Fixed exported videos being 1 ms shorter than project duration via AVAssetWriter endSessionAtSourceTime tracking, and added Export Color & Duration settings (Rec. 709, sRGB 2.2, Display P3, Video/Full range) to fix greyish exports caused by AM's BT.601 YCbCr matrix.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-12/AlightMotion_Modded.ipa",
+          "size": 127590849,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "899",
