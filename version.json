@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-13",
-  "buildVersion": "880",
-  "notes": "Added world-space 3D Pos (X/Y/Z) tab in 3D Rotation so X always moves left/right, Y moves up/down, and Z moves in depth regardless of rotation angles; added High/Medium/Low video quality selector for YouTube and TikTok link imports.",
+  "version": "2026.11.27-14",
+  "buildVersion": "881",
+  "notes": "Fixed Metal rendering/effects engine cutting out layers when decreasing the Z axis into negatives: zeroed NDC z-column in Blending LayerDraw1/LayerDraw2 to prevent Metal z<0 near-plane clipping and added w>0 guards to MSL texture2DCv & effect_fragment perspective divides.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
