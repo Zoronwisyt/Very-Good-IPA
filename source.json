@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "893",
-      "versionDate": "2026-11-28T14:03:00-06:00",
-      "versionDescription": "2026.11.28-5: Fix launch/preview/export ARC crashes (-[__NSDictionaryI newFunctionWithName:] & autorelease-pool UAF): converted all 4 init* C hooks (AVPlayer initWithPlayerItem:, AVAssetReaderAudioMixOutput initWithAudioTracks:audioSettings:, AVAssetWriterInput init*) to exact +1 void* ABI, added os_unfair_lock + MTLDevice-scoped keys + newFunctionWithName: validation to Metal shader cache, and synced CFBundleVersion to 893.",
+      "buildVersion": "894",
+      "versionDate": "2026-11-28T14:33:00-06:00",
+      "versionDescription": "2026.11.28-6: Fix instant 0.1s launch crash (NSException inside AMInstallCustomEffectCategoryIfNeeded -> EffectCategory.all before FIRApp configure): deferred custom effect category injection from constructor dispatch_async to UIApplicationDidFinishLaunchingNotification, gated on [FIRApp defaultApp] != nil, and wrapped in @try/@catch.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127565002,
+      "size": 127565561,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "894",
+          "date": "2026-11-28T14:33:00-06:00",
+          "localizedDescription": "2026.11.28-6: Fix instant 0.1s launch crash (NSException inside AMInstallCustomEffectCategoryIfNeeded -> EffectCategory.all before FIRApp configure): deferred custom effect category injection from constructor dispatch_async to UIApplicationDidFinishLaunchingNotification, gated on [FIRApp defaultApp] != nil, and wrapped in @try/@catch.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-6/AlightMotion_Modded.ipa",
+          "size": 127565561,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "893",
