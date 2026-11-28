@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "886",
-      "versionDate": "2026-11-27T22:55:00-06:00",
-      "versionDescription": "2026.11.27-19: Fixed crash on projects with video/audio inside Groups (embedScene): corrected SceneElementMeta stack offset in the 0x2F180C0 group video/audio time cave (site1 & site2 loaded [x29, #-0xD0] instead of [x29, #-0x70]).",
+      "buildVersion": "887",
+      "versionDate": "2026-11-27T23:02:00-06:00",
+      "versionDescription": "2026.11.27-20: Removed Module 12 Metal shader cache, MTLBinaryArchive, and GPU Profiler HUD + Settings pill while keeping the Camera Null removal and group video/audio cave stack offset crash fix.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127265698,
+      "size": 127252556,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "887",
+          "date": "2026-11-27T23:02:00-06:00",
+          "localizedDescription": "2026.11.27-20: Removed Module 12 Metal shader cache, MTLBinaryArchive, and GPU Profiler HUD + Settings pill while keeping the Camera Null removal and group video/audio cave stack offset crash fix.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-20/AlightMotion_Modded.ipa",
+          "size": 127252556,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "886",

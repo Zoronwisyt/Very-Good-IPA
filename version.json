@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-19",
-  "buildVersion": "886",
-  "notes": "Fixed crash on projects with video/audio inside Groups (embedScene): corrected SceneElementMeta stack offset in the 0x2F180C0 group video/audio time cave (site1 & site2 loaded [x29, #-0xD0] instead of [x29, #-0x70]).",
+  "version": "2026.11.27-20",
+  "buildVersion": "887",
+  "notes": "Removed Module 12 Metal shader cache, MTLBinaryArchive, and GPU Profiler HUD + Settings pill while keeping the Camera Null removal and group video/audio cave stack offset crash fix.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
