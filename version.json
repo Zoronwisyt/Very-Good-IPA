@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-8",
-  "buildVersion": "896",
-  "notes": "Fix crash when opening Speed Control on a layer: load Swift weak var EditSpeedControlPanelVC.holder via swift_weakLoadStrong (0x1025bba7c) instead of raw pointer deref + AMSwiftRetain, and use subclass-only class_addMethod swizzling so inherited UIViewController lifecycle methods are not replaced globally.",
+  "version": "2026.11.28-9",
+  "buildVersion": "897",
+  "notes": "Fix SIGBUS crash when adding a keyframe in Speed Control (corrected 0x100392588 editScene ABI registers w0=#4, x1=#0, w2=#2, x3=cb, x4=#0, x20=holder), removed extra Pace GUI bar for a pure native Volume-style rail + graph UI, and enabled easing-curve slope (de/du) fixed-length time remapping between any two keyframes.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
