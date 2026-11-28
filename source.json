@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "890",
-      "versionDate": "2026-11-28T12:28:00-06:00",
-      "versionDescription": "2026.11.28-2: Full Preview 1:1 Parity — locks Full preview to native resolution (no thermal/LPM divisor step-down or proxy decode), preserves RGBA16F intermediates, and tags untagged preview CVPixelBuffers with sRGB transfer/primaries to match frame screenshots (e.g. Edge Glow). Toggleable in Settings -> Engine Performance (iOS).",
+      "buildVersion": "891",
+      "versionDate": "2026-11-28T13:07:00-06:00",
+      "versionDescription": "2026.11.28-3: Background Project Export + Dynamic Island / Live Activity — keeps exports running via iOS 26 BGContinuedProcessingTask (with GPU resource request & iOS < 26 beginBackgroundTask fallback), displays live progress %, smoothed ETA, and status in Dynamic Island & Lock Screen via AMExportWidget.appex, and sends a local notification on completion or pause.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127483910,
+      "size": 127564928,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "891",
+          "date": "2026-11-28T13:07:00-06:00",
+          "localizedDescription": "2026.11.28-3: Background Project Export + Dynamic Island / Live Activity — keeps exports running via iOS 26 BGContinuedProcessingTask (with GPU resource request & iOS < 26 beginBackgroundTask fallback), displays live progress %, smoothed ETA, and status in Dynamic Island & Lock Screen via AMExportWidget.appex, and sends a local notification on completion or pause.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-3/AlightMotion_Modded.ipa",
+          "size": 127564928,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "890",
