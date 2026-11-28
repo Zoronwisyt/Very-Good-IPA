@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "894",
-      "versionDate": "2026-11-28T14:33:00-06:00",
-      "versionDescription": "2026.11.28-6: Fix instant 0.1s launch crash (NSException inside AMInstallCustomEffectCategoryIfNeeded -> EffectCategory.all before FIRApp configure): deferred custom effect category injection from constructor dispatch_async to UIApplicationDidFinishLaunchingNotification, gated on [FIRApp defaultApp] != nil, and wrapped in @try/@catch.",
+      "buildVersion": "895",
+      "versionDate": "2026-11-28T15:53:00-06:00",
+      "versionDescription": "2026.11.28-7: Keyframed Speed Ramp (Time Remap) in Speed Control: added Volume-style native keyframe rail (AMCompactKeyframeRailView) + native easing curve graph (AMEasingGraphPanelVC) + logarithmic Pace slider (0.05x-10x) + presets + timeline keyframe diamonds/snapping. Normalized integral mapping keeps layer length strictly fixed while remapping both video and varispeed audio in preview and export.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127565561,
+      "size": 127588775,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "895",
+          "date": "2026-11-28T15:53:00-06:00",
+          "localizedDescription": "2026.11.28-7: Keyframed Speed Ramp (Time Remap) in Speed Control: added Volume-style native keyframe rail (AMCompactKeyframeRailView) + native easing curve graph (AMEasingGraphPanelVC) + logarithmic Pace slider (0.05x-10x) + presets + timeline keyframe diamonds/snapping. Normalized integral mapping keeps layer length strictly fixed while remapping both video and varispeed audio in preview and export.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-7/AlightMotion_Modded.ipa",
+          "size": 127588775,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "894",
