@@ -11,19 +11,19 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "881",
-      "versionDate": "2026-11-27T19:28:00-06:00",
-      "versionDescription": "2026.11.27-14: Fixed Metal rendering/effects engine cutting out layers when decreasing the Z axis into negatives (zeroed NDC z-column in Blending LayerDraw1/LayerDraw2 + w-guards in MSL texture2DCv/effect_fragment).",
+      "buildVersion": "882",
+      "versionDate": "2026-11-27T19:56:00-06:00",
+      "versionDescription": "2026.11.27-15: Fixed clear-cut rectangle clipping when decreasing Z axis by expanding AMRenderer effect surface bounds to full scene (0, 0, sceneW, sceneH).",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 252672414,
+      "size": 252672393,
       "versions": [
         {
           "version": "6.2.60",
-          "buildVersion": "881",
-          "date": "2026-11-27T19:28:00-06:00",
-          "localizedDescription": "2026.11.27-14: Fixed Metal rendering/effects engine cutting out layers when decreasing the Z axis into negatives (zeroed NDC z-column in Blending LayerDraw1/LayerDraw2 + w-guards in MSL texture2DCv/effect_fragment).",
-          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-14/AlightMotion_Modded.ipa",
-          "size": 252672414,
+          "buildVersion": "882",
+          "date": "2026-11-27T19:56:00-06:00",
+          "localizedDescription": "2026.11.27-15: Fixed clear-cut rectangle clipping when decreasing Z axis by expanding AMRenderer effect surface bounds to full scene (0, 0, sceneW, sceneH).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-15/AlightMotion_Modded.ipa",
+          "size": 252672393,
           "minOSVersion": "14.0"
         },
         {

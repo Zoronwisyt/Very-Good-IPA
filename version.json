@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-14",
-  "buildVersion": "881",
-  "notes": "Fixed Metal rendering/effects engine cutting out layers when decreasing the Z axis into negatives: zeroed NDC z-column in Blending LayerDraw1/LayerDraw2 to prevent Metal z<0 near-plane clipping and added w>0 guards to MSL texture2DCv & effect_fragment perspective divides.",
+  "version": "2026.11.27-15",
+  "buildVersion": "882",
+  "notes": "Fixed clear-cut rectangle clipping when decreasing Z axis: expanded AMRenderer effect surface bounds (0x0048E160) to full scene (0, 0, sceneW, sceneH) so zoomed-in 3D media is never clipped to its Z=0 layer/overdraw rectangle.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
