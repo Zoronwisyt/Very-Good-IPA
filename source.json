@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "891",
-      "versionDate": "2026-11-28T13:07:00-06:00",
-      "versionDescription": "2026.11.28-3: Background Project Export + Dynamic Island / Live Activity — keeps exports running via iOS 26 BGContinuedProcessingTask (with GPU resource request & iOS < 26 beginBackgroundTask fallback), displays live progress %, smoothed ETA, and status in Dynamic Island & Lock Screen via AMExportWidget.appex, and sends a local notification on completion or pause.",
+      "buildVersion": "892",
+      "versionDate": "2026-11-28T13:30:00-06:00",
+      "versionDescription": "2026.11.28-4: Fix crash opening heavy/3D projects (EXC_BAD_ACCESS in NSCache objectForKey / AMHook_mtlNewLibSync): added NS_RETURNS_RETAINED to Metal newLibraryWithSource and newTextureWithDescriptor hooks so ARC returns +1 retained objects instead of over-releasing cached MTLLibrary instances.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127564928,
+      "size": 127564903,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "892",
+          "date": "2026-11-28T13:30:00-06:00",
+          "localizedDescription": "2026.11.28-4: Fix crash opening heavy/3D projects (EXC_BAD_ACCESS in NSCache objectForKey / AMHook_mtlNewLibSync): added NS_RETURNS_RETAINED to Metal newLibraryWithSource and newTextureWithDescriptor hooks so ARC returns +1 retained objects instead of over-releasing cached MTLLibrary instances.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-4/AlightMotion_Modded.ipa",
+          "size": 127564903,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "891",

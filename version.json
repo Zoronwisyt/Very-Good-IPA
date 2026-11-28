@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-3",
-  "buildVersion": "891",
-  "notes": "Background Project Export + Dynamic Island / Live Activity: keeps exports running via iOS 26 BGContinuedProcessingTask (with GPU resource request & iOS < 26 beginBackgroundTask fallback), displays live progress %, smoothed ETA, and status in Dynamic Island & Lock Screen via AMExportWidget.appex, and sends a local notification on completion or pause.",
+  "version": "2026.11.28-4",
+  "buildVersion": "892",
+  "notes": "Fix crash opening heavy/3D projects (EXC_BAD_ACCESS in NSCache objectForKey / AMHook_mtlNewLibSync): added NS_RETURNS_RETAINED to Metal newLibraryWithSource and newTextureWithDescriptor hooks so ARC returns +1 retained objects instead of over-releasing cached MTLLibrary instances.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
