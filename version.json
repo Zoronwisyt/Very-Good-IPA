@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-18",
-  "buildVersion": "885",
-  "notes": "Removed automatic Camera Null creation/linking when adding or opening Camera projects (preventing mid-load scene mutation crashes), and hardened Metal pipeline caching with full vertexDescriptor/writeMask/MRT keys plus automatic un-archived fallback.",
+  "version": "2026.11.27-19",
+  "buildVersion": "886",
+  "notes": "Fixed crash on projects with video/audio inside Groups (embedScene): corrected SceneElementMeta stack offset in the 0x2F180C0 group video/audio time cave (site1 & site2 loaded [x29, #-0xD0] instead of [x29, #-0x70]).",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
