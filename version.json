@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-1",
-  "buildVersion": "889",
-  "notes": "iPhone Engine Performance Optimization (Phases 0-4): auto iPhone Tier profile (T1/T2/T3 by RAM, GPU family, ProMotion, thermal, Low Power), ProMotion CADisplayLink 60/30 Hz frame pacing, library-only Metal shader cache (no binary archive), thermal/Low-Power preview ladder, RAM-aware export bitrate governor, T1 proxy video decode, optional TBDR Private storage / in-flight GPU cap / T1 SDR 8-bit beta toggles, os_signpost + MetricKit diagnostics, and Settings -> Engine Performance (iOS) panel.",
+  "version": "2026.11.28-2",
+  "buildVersion": "890",
+  "notes": "Full Preview 1:1 Parity: locks Full preview to native resolution (no thermal/LPM divisor step-down or proxy decode), preserves RGBA16F intermediates, and tags untagged preview CVPixelBuffers with sRGB transfer/primaries to match frame screenshots (e.g. Edge Glow). Toggleable in Settings -> Engine Performance (iOS).",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
