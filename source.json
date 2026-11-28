@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "898",
-      "versionDate": "2026-11-28T16:44:00-06:00",
-      "versionDescription": "2026.11.28-10: Fix Speed Control easing graph not applying to video/audio playback: replaced tracksWithMediaType: hooks with __attribute__((naked)) ARM64 trampolines so SceneComp's x19 frame pointer is preserved, and normalized piecewise AVComposition CMTime math to timescale 60000.",
+      "buildVersion": "899",
+      "versionDate": "2026-11-28T16:52:00-06:00",
+      "versionDescription": "2026.11.28-11: Removed the Speed Ramp (Time Remap) feature from Speed Control while preserving Audio Layer Speed Scaling + Varispeed Pitch Shifting.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
       "size": 127585907,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "899",
+          "date": "2026-11-28T16:52:00-06:00",
+          "localizedDescription": "2026.11.28-11: Removed the Speed Ramp (Time Remap) feature from Speed Control while preserving Audio Layer Speed Scaling + Varispeed Pitch Shifting.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-11/AlightMotion_Modded.ipa",
+          "size": 127585907,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "898",

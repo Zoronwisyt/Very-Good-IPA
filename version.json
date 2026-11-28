@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-10",
-  "buildVersion": "898",
-  "notes": "Fix Speed Control easing graph not applying to video/audio playback: replaced tracksWithMediaType: hooks with __attribute__((naked)) ARM64 trampolines so clang's prologue no longer clobbers SceneComp's x19 frame pointer, and normalized piecewise AVComposition CMTime math to timescale 60000 for smooth slow-mo/fast-ramp slices.",
+  "version": "2026.11.28-11",
+  "buildVersion": "899",
+  "notes": "Removed the Speed Ramp (Time Remap) feature from Speed Control while preserving Audio Layer Speed Scaling + Varispeed Pitch Shifting.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
