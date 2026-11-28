@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "887",
-      "versionDate": "2026-11-27T23:02:00-06:00",
-      "versionDescription": "2026.11.27-20: Removed Module 12 Metal shader cache, MTLBinaryArchive, and GPU Profiler HUD + Settings pill while keeping the Camera Null removal and group video/audio cave stack offset crash fix.",
+      "buildVersion": "888",
+      "versionDate": "2026-11-27T23:25:00-06:00",
+      "versionDescription": "2026.11.27-21: Added offline sign-in-free Project Package (.amproj) exporter via native Share -> Project Package and Settings -> Make Project Package (.amproj).",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127252556,
+      "size": 127274548,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "888",
+          "date": "2026-11-27T23:25:00-06:00",
+          "localizedDescription": "2026.11.27-21: Added offline sign-in-free Project Package (.amproj) exporter via native Share -> Project Package and Settings -> Make Project Package (.amproj).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-21/AlightMotion_Modded.ipa",
+          "size": 127274548,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "887",

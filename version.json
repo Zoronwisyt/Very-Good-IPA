@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-20",
-  "buildVersion": "887",
-  "notes": "Removed Module 12 Metal shader cache, MTLBinaryArchive, and GPU Profiler HUD + Settings pill while keeping the Camera Null removal and group video/audio cave stack offset crash fix.",
+  "version": "2026.11.27-21",
+  "buildVersion": "888",
+  "notes": "Added offline sign-in-free Project Package (.amproj) exporter: tap Export -> Project Package in the native Share sheet (or Settings -> Make Project Package (.amproj)) to package local project XML, referenced media, custom fonts, and manifest.txt into a native .amproj archive and share via iOS Share Sheet with zero sign-in or cloud upload.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
