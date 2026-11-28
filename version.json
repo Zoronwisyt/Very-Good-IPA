@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-7",
-  "buildVersion": "895",
-  "notes": "Keyframed Speed Ramp (Time Remap) in Speed Control: added Volume-style native keyframe rail (AMCompactKeyframeRailView) + native easing curve graph (AMEasingGraphPanelVC) + logarithmic Pace slider (0.05x-10x) + presets + timeline keyframe diamonds/snapping. Normalized integral mapping s(t) = S * (int_0^t p / int_0^D p) keeps layer length strictly fixed while remapping both video and varispeed audio in preview and export.",
+  "version": "2026.11.28-8",
+  "buildVersion": "896",
+  "notes": "Fix crash when opening Speed Control on a layer: load Swift weak var EditSpeedControlPanelVC.holder via swift_weakLoadStrong (0x1025bba7c) instead of raw pointer deref + AMSwiftRetain, and use subclass-only class_addMethod swizzling so inherited UIViewController lifecycle methods are not replaced globally.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
