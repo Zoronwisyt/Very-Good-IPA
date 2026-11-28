@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-4",
-  "buildVersion": "892",
-  "notes": "Fix crash opening heavy/3D projects (EXC_BAD_ACCESS in NSCache objectForKey / AMHook_mtlNewLibSync): added NS_RETURNS_RETAINED to Metal newLibraryWithSource and newTextureWithDescriptor hooks so ARC returns +1 retained objects instead of over-releasing cached MTLLibrary instances.",
+  "version": "2026.11.28-5",
+  "buildVersion": "893",
+  "notes": "Fix launch/preview/export ARC crashes (-[__NSDictionaryI newFunctionWithName:] & autorelease-pool UAF): converted all 4 init* C hooks (AVPlayer initWithPlayerItem:, AVAssetReaderAudioMixOutput initWithAudioTracks:audioSettings:, AVAssetWriterInput init*) to exact +1 void* ABI, added os_unfair_lock + MTLDevice-scoped keys + newFunctionWithName: validation to Metal shader cache, and synced CFBundleVersion to 893.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
