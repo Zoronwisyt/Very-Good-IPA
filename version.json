@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-11",
-  "buildVersion": "878",
-  "notes": "Added YouTube ANDROID (20.10.38) 3rd-tier client fallback and on-device M4A extraction from progressive MP4 when adaptive DASH streams return HTTP 403.",
+  "version": "2026.11.27-12",
+  "buildVersion": "879",
+  "notes": "Added native Undo/Redo integration for all 3D Rotation & AE Lens edits, automatic Camera-to-Null linking with 3D camera control, and universal AE Lens compatibility across text, images, videos, shapes, and 3D layers.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
