@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "876",
-      "versionDate": "2026-11-27T17:32:00-06:00",
-      "versionDescription": "2026.11.27-9: Matched 3D Rotation and Puppet Tool editing keyframe size to native Alight Motion media layer keyframes, and added Import via Link (YouTube/TikTok Video & Audio) inside the project + menu.",
+      "buildVersion": "877",
+      "versionDate": "2026-11-27T18:10:00-06:00",
+      "versionDescription": "2026.11.27-10: Fixed HTTP 403 errors when importing YouTube/TikTok links using an ephemeral NSURLSession, multi-tier fallback, native iOS HLS export, and TikTok mirror/audio extraction fallback.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127239069,
+      "size": 127245644,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "877",
+          "date": "2026-11-27T18:10:00-06:00",
+          "localizedDescription": "2026.11.27-10: Fixed HTTP 403 errors when importing YouTube/TikTok links using an ephemeral NSURLSession, multi-tier fallback, native iOS HLS export, and TikTok mirror/audio extraction fallback.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.27-10/AlightMotion_Modded.ipa",
+          "size": 127245644,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "876",

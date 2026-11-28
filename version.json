@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27-9",
-  "buildVersion": "876",
-  "notes": "Matched 3D Rotation and Puppet Tool editing keyframe size to native Alight Motion media layer keyframes, and added Import via Link (YouTube/TikTok Video & Audio) inside the project + menu.",
+  "version": "2026.11.27-10",
+  "buildVersion": "877",
+  "notes": "Fixed HTTP 403 errors when importing YouTube/TikTok links by using an ephemeral NSURLSession, multi-tier client/mirror fallback, native iOS HLS export fallback, and on-device TikTok audio extraction.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
