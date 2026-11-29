@@ -1,6 +1,7 @@
 {
-  "version": "2026.11.28-18",
-  "buildVersion": "906",
-  "notes": "Add Keep Parent popup when grouping parented layers (Group, Group & Mask, Group & Exclude): optionally keeps the new group parented to the original external parent while preserving all Move & Transform features on both the group and grouped layers.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
+  "version": "2026.11.28-19",
+  "buildVersion": "2026.11.28-19",
+  "notes": "Multiplayer: added in-project Get Media button for host & peers, plus host-controlled Instant (~80ms) vs 1s Delay sync toggle for performance.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-19/AlightMotion_Modded.ipa",
+  "size": 127592305
 }

@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "6.2.60",
-      "buildVersion": "906",
-      "versionDate": "2026-11-28T20:36:00-06:00",
-      "versionDescription": "2026.11.28-18: Add Keep Parent popup when grouping parented layers (Group, Group & Mask, Group & Exclude) to keep the new group parented to the original parent while preserving all Move & Transform features.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127585540,
+      "version": "2026.11.28-19",
+      "buildVersion": "2026.11.28-19",
+      "versionDate": "2026-11-28T20:51:00-06:00",
+      "versionDescription": "Multiplayer: added in-project Get Media button for host & peers, plus host-controlled Instant (~80ms) vs 1s Delay sync toggle for performance.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-19/AlightMotion_Modded.ipa",
+      "size": 127592305,
       "versions": [
+        {
+          "version": "2026.11.28-19",
+          "buildVersion": "2026.11.28-19",
+          "date": "2026-11-28T20:51:00-06:00",
+          "localizedDescription": "Multiplayer: added in-project Get Media button for host & peers, plus host-controlled Instant (~80ms) vs 1s Delay sync toggle for performance.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-19/AlightMotion_Modded.ipa",
+          "size": 127592305
+        },
         {
           "version": "6.2.60",
           "buildVersion": "906",
@@ -48,7 +56,7 @@
           "version": "6.2.60",
           "buildVersion": "903",
           "date": "2026-11-28T19:02:00-06:00",
-          "localizedDescription": "2026.11.28-15: Private Multiplayer Relay (Option 2) — Live peer presence with tap-to-jump playhead, server-authoritative per-layer locks, SHA-256 media-deduped project Push/Pull sync, Settings Multiplayer Room sheet, and Editor toolbar Live Collab HUD button.",
+          "localizedDescription": "2026.11.28-15: Private Multiplayer Relay (Option 2) \u2014 Live peer presence with tap-to-jump playhead, server-authoritative per-layer locks, SHA-256 media-deduped project Push/Pull sync, Settings Multiplayer Room sheet, and Editor toolbar Live Collab HUD button.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-15/AlightMotion_Modded.ipa",
           "size": 127580157,
           "minOSVersion": "14.0"
@@ -156,7 +164,7 @@
           "version": "6.2.60",
           "buildVersion": "891",
           "date": "2026-11-28T13:07:00-06:00",
-          "localizedDescription": "2026.11.28-3: Background Project Export + Dynamic Island / Live Activity — keeps exports running via iOS 26 BGContinuedProcessingTask (with GPU resource request & iOS < 26 beginBackgroundTask fallback), displays live progress %, smoothed ETA, and status in Dynamic Island & Lock Screen via AMExportWidget.appex, and sends a local notification on completion or pause.",
+          "localizedDescription": "2026.11.28-3: Background Project Export + Dynamic Island / Live Activity \u2014 keeps exports running via iOS 26 BGContinuedProcessingTask (with GPU resource request & iOS < 26 beginBackgroundTask fallback), displays live progress %, smoothed ETA, and status in Dynamic Island & Lock Screen via AMExportWidget.appex, and sends a local notification on completion or pause.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-3/AlightMotion_Modded.ipa",
           "size": 127564928,
           "minOSVersion": "14.0"
@@ -165,7 +173,7 @@
           "version": "6.2.60",
           "buildVersion": "890",
           "date": "2026-11-28T12:28:00-06:00",
-          "localizedDescription": "2026.11.28-2: Full Preview 1:1 Parity — locks Full preview to native resolution (no thermal/LPM divisor step-down or proxy decode), preserves RGBA16F intermediates, and tags untagged preview CVPixelBuffers with sRGB transfer/primaries to match frame screenshots (e.g. Edge Glow). Toggleable in Settings -> Engine Performance (iOS).",
+          "localizedDescription": "2026.11.28-2: Full Preview 1:1 Parity \u2014 locks Full preview to native resolution (no thermal/LPM divisor step-down or proxy decode), preserves RGBA16F intermediates, and tags untagged preview CVPixelBuffers with sRGB transfer/primaries to match frame screenshots (e.g. Edge Glow). Toggleable in Settings -> Engine Performance (iOS).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-2/AlightMotion_Modded.ipa",
           "size": 127483910,
           "minOSVersion": "14.0"
