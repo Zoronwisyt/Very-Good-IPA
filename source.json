@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-1",
-      "buildVersion": "2026.11.29-1",
-      "versionDate": "2026-11-29T00:26:00-06:00",
-      "versionDescription": "Add Flippy v5 ClipCutNet v3 Scene Cuts automatic scene-change bookmarks for video layers, plus smooth preview-identical sRGB export parity (prevents preview divisor leak into exports, tags export RGB buffers pre-YUV, enforces offline HighAutoLevel + 1s GOP + monotonic PTS guard + snapped exact frame duration).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-1/AlightMotion_Modded.ipa",
-      "size": 127648215,
+      "version": "2026.11.29-2",
+      "buildVersion": "2026.11.29-2",
+      "versionDate": "2026-11-29T00:40:00-06:00",
+      "versionDescription": "Fix Scene Cuts card visibility on video layers (remove elType == 2/3 restriction and probe video source URL for all non-audio layers).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-2/AlightMotion_Modded.ipa",
+      "size": 127648238,
       "versions": [
+        {
+          "version": "2026.11.29-2",
+          "buildVersion": "2026.11.29-2",
+          "date": "2026-11-29T00:40:00-06:00",
+          "localizedDescription": "Fix Scene Cuts card visibility on video layers (remove elType == 2/3 restriction and probe video source URL for all non-audio layers).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-2/AlightMotion_Modded.ipa",
+          "size": 127648238
+        },
         {
           "version": "2026.11.29-1",
           "buildVersion": "2026.11.29-1",
