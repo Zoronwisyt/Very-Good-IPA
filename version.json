@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-15",
+  "version": "2026.11.29-16",
   "buildVersion": "2026.11.29-11",
-  "notes": "Fixed live text-parent syncing by removing broken String Foundation bridge gate, syncing StyledText.text + SceneElement.label directly via Swift String VWT, and hooking post-commit EditTextPanelVC/EditNavPanelVC callbacks.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-15/AlightMotion_Modded.ipa",
+  "notes": "Fixed compositor text-cache invalidation on text-parent sync by assigning a strictly greater unique modificationSerial when syncing StyledText.text.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-16/AlightMotion_Modded.ipa",
   "size": 127720228
 }

@@ -10,13 +10,20 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-15",
+      "version": "2026.11.29-16",
       "buildVersion": "2026.11.29-11",
       "versionDate": "2026-11-29",
-      "versionDescription": "Fixed live text-parent syncing by removing broken String Foundation bridge gate, syncing StyledText.text + SceneElement.label directly via Swift String VWT, and hooking post-commit EditTextPanelVC/EditNavPanelVC callbacks.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-15/AlightMotion_Modded.ipa",
-      "size": 127729572,
+      "versionDescription": "Fixed compositor text-cache invalidation on text-parent sync by assigning a strictly greater unique modificationSerial when syncing StyledText.text.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-16/AlightMotion_Modded.ipa",
+      "size": 127729712,
       "versions": [
+        {
+          "version": "2026.11.29-16",
+          "date": "2026-11-29",
+          "localizedDescription": "Fixed compositor text-cache invalidation on text-parent sync by assigning a strictly greater unique modificationSerial when syncing StyledText.text.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-16/AlightMotion_Modded.ipa",
+          "size": 127729712
+        },
         {
           "version": "2026.11.29-15",
           "date": "2026-11-29",
