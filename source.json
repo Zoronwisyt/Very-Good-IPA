@@ -10,13 +10,20 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-14",
+      "version": "2026.11.29-15",
       "buildVersion": "2026.11.29-11",
       "versionDate": "2026-11-29",
-      "versionDescription": "Hooked iPhone top-right nav bar (EditNavPanelVC / parenButton) so the native Text Sync Parent button appears directly beside the Parent button when selecting a text layer.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-14/AlightMotion_Modded.ipa",
-      "size": 127729052,
+      "versionDescription": "Fixed live text-parent syncing by removing broken String Foundation bridge gate, syncing StyledText.text + SceneElement.label directly via Swift String VWT, and hooking post-commit EditTextPanelVC/EditNavPanelVC callbacks.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-15/AlightMotion_Modded.ipa",
+      "size": 127729572,
       "versions": [
+        {
+          "version": "2026.11.29-15",
+          "date": "2026-11-29",
+          "localizedDescription": "Fixed live text-parent syncing by removing broken String Foundation bridge gate, syncing StyledText.text + SceneElement.label directly via Swift String VWT, and hooking post-commit EditTextPanelVC/EditNavPanelVC callbacks.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-15/AlightMotion_Modded.ipa",
+          "size": 127729572
+        },
         {
           "version": "2026.11.29-14",
           "date": "2026-11-29",

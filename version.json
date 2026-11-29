@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-14",
+  "version": "2026.11.29-15",
   "buildVersion": "2026.11.29-11",
-  "notes": "Hooked iPhone top-right nav bar (EditNavPanelVC / parenButton) so the native Text Sync Parent button appears directly beside the Parent button when selecting a text layer.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-14/AlightMotion_Modded.ipa",
+  "notes": "Fixed live text-parent syncing by removing broken String Foundation bridge gate, syncing StyledText.text + SceneElement.label directly via Swift String VWT, and hooking post-commit EditTextPanelVC/EditNavPanelVC callbacks.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-15/AlightMotion_Modded.ipa",
   "size": 127720228
 }
