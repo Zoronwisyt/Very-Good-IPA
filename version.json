@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.28-19",
-  "buildVersion": "2026.11.28-19",
-  "notes": "Multiplayer: added in-project Get Media button for host & peers, plus host-controlled Instant (~80ms) vs 1s Delay sync toggle for performance.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-19/AlightMotion_Modded.ipa",
-  "size": 127592305
+  "version": "2026.11.28-21",
+  "buildVersion": "2026.11.28-21",
+  "notes": "Fix Tiles (tile.xml) & Hex Tile (hextile.xml) black gap when layer is moved off-screen: auto-detect missing overdraw pixels and seamlessly wrap tiling across the visible rendered span (preserving Mirror, Offset, Crop, Angle, and Z perspective).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-21/AlightMotion_Modded.ipa",
+  "size": 127610334
 }

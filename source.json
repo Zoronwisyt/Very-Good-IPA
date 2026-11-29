@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.28-19",
-      "buildVersion": "2026.11.28-19",
-      "versionDate": "2026-11-28T20:51:00-06:00",
-      "versionDescription": "Multiplayer: added in-project Get Media button for host & peers, plus host-controlled Instant (~80ms) vs 1s Delay sync toggle for performance.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-19/AlightMotion_Modded.ipa",
-      "size": 127592305,
+      "version": "2026.11.28-21",
+      "buildVersion": "2026.11.28-21",
+      "versionDate": "2026-11-28T23:40:00-06:00",
+      "versionDescription": "Fix Tiles (tile.xml) & Hex Tile (hextile.xml) black gap when layer is moved off-screen: auto-detect missing overdraw pixels and seamlessly wrap tiling across the visible rendered span (preserving Mirror, Offset, Crop, Angle, and Z perspective).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-21/AlightMotion_Modded.ipa",
+      "size": 127610334,
       "versions": [
+        {
+          "version": "2026.11.28-21",
+          "buildVersion": "2026.11.28-21",
+          "date": "2026-11-28T23:40:00-06:00",
+          "localizedDescription": "Fix Tiles (tile.xml) & Hex Tile (hextile.xml) black gap when layer is moved off-screen: auto-detect missing overdraw pixels and seamlessly wrap tiling across the visible rendered span (preserving Mirror, Offset, Crop, Angle, and Z perspective).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-21/AlightMotion_Modded.ipa",
+          "size": 127610334
+        },
         {
           "version": "2026.11.28-19",
           "buildVersion": "2026.11.28-19",
