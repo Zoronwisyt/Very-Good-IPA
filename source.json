@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "905",
-      "versionDate": "2026-11-28T19:53:00-06:00",
-      "versionDescription": "2026.11.28-17: Optimize all 28 3D effects in the Metal shader engine: 0-iteration analytic ray intersections (Cube, 3D Box, Hollow Box, Spherize, Ellipsoid, Cylinder, Ring, Plus, Hex/Tri Prism, Octahedron, Pyramid), O(1) symmetry folding (Star Poly/Prism), tighter AABBs, analytic Torus normals, Extrude blur skip, Flip/Page Curl/Tunnel/360/VR cleanups, plus fixes for Cylinder/Star clipping, smooth==0 & pow(l<0) NaNs, and missing Z perspective divides.",
+      "buildVersion": "906",
+      "versionDate": "2026-11-28T20:36:00-06:00",
+      "versionDescription": "2026.11.28-18: Add Keep Parent popup when grouping parented layers (Group, Group & Mask, Group & Exclude) to keep the new group parented to the original parent while preserving all Move & Transform features.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127583075,
+      "size": 127585540,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "906",
+          "date": "2026-11-28T20:36:00-06:00",
+          "localizedDescription": "2026.11.28-18: Add Keep Parent popup when grouping parented layers (Group, Group & Mask, Group & Exclude) to keep the new group parented to the original parent while preserving all Move & Transform features.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-18/AlightMotion_Modded.ipa",
+          "size": 127585540,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "905",

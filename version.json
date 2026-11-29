@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-17",
-  "buildVersion": "905",
-  "notes": "Optimize all 28 3D effects in Alight Motion's Metal shader engine with zero visual regressions: 0-iteration exact analytic ray-surface intersections for Cube, 3D Box, Hollow Box, Spherize, Ellipsoid, Cylinder, Ring, Plus, Hex Prism, Tri Prism, Octahedron, and Pyramid; O(1) machine-epsilon symmetry folding for Star Polyhedron & Star Prism; 10.6x tighter AABB for Heart; analytic Torus normal; skip redundant blurBuf reads in Raster Extrude; optimize Flip/Page Curl/Tunnel/360/VR; fix Cylinder radius clipping, Star Polyhedron pointLength clipping, smooth==0 division-by-zero NaNs, pow(l<0) Metal fast-math NaNs, and missing perspective divides.",
+  "version": "2026.11.28-18",
+  "buildVersion": "906",
+  "notes": "Add Keep Parent popup when grouping parented layers (Group, Group & Mask, Group & Exclude): optionally keeps the new group parented to the original external parent while preserving all Move & Transform features on both the group and grouped layers.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
