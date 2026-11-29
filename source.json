@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-8",
-      "buildVersion": "2026.11.29-8",
-      "versionDate": "2026-11-29T11:55:00-06:00",
-      "versionDescription": "Unlock Speed Control on Group layers (patch 0x6D4D00) so Time Remapping and Optical Flow work directly on Groups as well as video layers.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-8/AlightMotion_Modded.ipa",
-      "size": 127721218,
+      "version": "2026.11.29-9",
+      "buildVersion": "2026.11.29-9",
+      "versionDate": "2026-11-29T12:15:00-06:00",
+      "versionDescription": "Polish Speed | Time Remap header switcher: replace oversized iOS UISegmentedControl with a crisp 24pt flat native pill centered cleanly inside the Speed Control header bar.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-9/AlightMotion_Modded.ipa",
+      "size": 127722483,
       "versions": [
+        {
+          "version": "2026.11.29-9",
+          "buildVersion": "2026.11.29-9",
+          "date": "2026-11-29T12:15:00-06:00",
+          "localizedDescription": "Polish Speed | Time Remap header switcher: replace oversized iOS UISegmentedControl with a crisp 24pt flat native pill centered cleanly inside the Speed Control header bar.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-9/AlightMotion_Modded.ipa",
+          "size": 127722483
+        },
         {
           "version": "2026.11.29-8",
           "buildVersion": "2026.11.29-8",

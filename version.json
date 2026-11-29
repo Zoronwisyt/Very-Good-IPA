@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-8",
-  "buildVersion": "2026.11.29-8",
-  "notes": "Unlock Speed Control on Group layers (patch 0x6D4D00) so Time Remapping and Optical Flow work directly on Groups as well as video layers.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-8/AlightMotion_Modded.ipa",
-  "size": 127721218
+  "version": "2026.11.29-9",
+  "buildVersion": "2026.11.29-9",
+  "notes": "Polish Speed | Time Remap header switcher: replace oversized iOS UISegmentedControl with a crisp 24pt flat native pill centered cleanly inside the Speed Control header bar.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-9/AlightMotion_Modded.ipa",
+  "size": 127722483
 }
