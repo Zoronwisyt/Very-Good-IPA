@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-10",
-  "buildVersion": "2026.11.29-10",
-  "notes": "Fix video flashes in Optical Flow & Time Remapping: propagate exact Rec.709/sRGB CVBuffer color attachments onto synthesized/remapped frames, return decoded BGRA frame directly on exact-frame hits, clamp clip start/end boundaries, and enable alwaysCopiesSampleData.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-10/AlightMotion_Modded.ipa",
-  "size": 127722424
+  "version": "2026.11.29-11",
+  "buildVersion": "2026.11.29-11",
+  "notes": "Restyle Speed | Time Remap header switcher to match Alight Motion's native EditSpeedControlPanelVC & AMSegmentedControl design (dark inset #191B27 track, 6pt/4.5pt concentric corners, #3B3F54 active pill, #EFEFF4/#8C8E93 SF UI text, no harsh border).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-11/AlightMotion_Modded.ipa",
+  "size": 127720228
 }
