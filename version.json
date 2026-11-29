@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-13",
-  "buildVersion": "901",
-  "notes": "Fixed exported videos having unrendered/bugged frames when switching out of the app: gated non-main-thread Metal command buffer commits and AVAssetWriterInput sample appends on an NSCondition foreground GPU gate whenever iOS forbids background GPU (MTLCommandBufferErrorNotPermitted), auto-pausing cleanly on app switch and resuming on return without dropping frames, and updated the export banner to reflect real GPU background availability.",
+  "version": "2026.11.28-14",
+  "buildVersion": "902",
+  "notes": "Custom Effects Library export/import (.amfxlib packs with XMLs, thumbnails, and custom categories for easy sharing), removed 3D Rotate feature, decreased Puppet Tool number sizes by 20%, and fixed Tiles effect X/Y/Z movement layer clipping via maxOverdraw=1.0 and acLayerToScreen perspective division.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }

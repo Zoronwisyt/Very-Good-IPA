@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "901",
-      "versionDate": "2026-11-28T18:21:00-06:00",
-      "versionDescription": "2026.11.28-13: Fixed exported videos having unrendered/bugged frames when switching out of the app: gated Metal command buffer commits and AVAssetWriterInput appends on a foreground GPU pause gate whenever iOS forbids background GPU (MTLCommandBufferErrorNotPermitted), auto-pausing cleanly on app switch and resuming on return without corrupting frames.",
+      "buildVersion": "902",
+      "versionDate": "2026-11-28T18:41:00-06:00",
+      "versionDescription": "2026.11.28-14: Added Custom Effects Library export/import (.amfxlib packs with XMLs, thumbnails, and custom categories), removed 3D Rotate feature, decreased Puppet Tool number sizes by 20%, and fixed Tiles effect X/Y/Z movement layer clipping via maxOverdraw=1.0 and acLayerToScreen perspective division.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127592826,
+      "size": 127534939,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "902",
+          "date": "2026-11-28T18:41:00-06:00",
+          "localizedDescription": "2026.11.28-14: Added Custom Effects Library export/import (.amfxlib packs with XMLs, thumbnails, and custom categories), removed 3D Rotate feature, decreased Puppet Tool number sizes by 20%, and fixed Tiles effect X/Y/Z movement layer clipping via maxOverdraw=1.0 and acLayerToScreen perspective division.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-14/AlightMotion_Modded.ipa",
+          "size": 127534939,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "901",
