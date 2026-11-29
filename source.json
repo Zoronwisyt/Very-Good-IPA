@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "902",
-      "versionDate": "2026-11-28T18:41:00-06:00",
-      "versionDescription": "2026.11.28-14: Added Custom Effects Library export/import (.amfxlib packs with XMLs, thumbnails, and custom categories), removed 3D Rotate feature, decreased Puppet Tool number sizes by 20%, and fixed Tiles effect X/Y/Z movement layer clipping via maxOverdraw=1.0 and acLayerToScreen perspective division.",
+      "buildVersion": "903",
+      "versionDate": "2026-11-28T19:02:00-06:00",
+      "versionDescription": "2026.11.28-15: Private Multiplayer Relay (Option 2) — Live peer presence with tap-to-jump playhead, server-authoritative per-layer locks, SHA-256 media-deduped project Push/Pull sync, Settings Multiplayer Room sheet, and Editor toolbar Live Collab HUD button.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127534939,
+      "size": 127580157,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "903",
+          "date": "2026-11-28T19:02:00-06:00",
+          "localizedDescription": "2026.11.28-15: Private Multiplayer Relay (Option 2) — Live peer presence with tap-to-jump playhead, server-authoritative per-layer locks, SHA-256 media-deduped project Push/Pull sync, Settings Multiplayer Room sheet, and Editor toolbar Live Collab HUD button.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-15/AlightMotion_Modded.ipa",
+          "size": 127580157,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "902",

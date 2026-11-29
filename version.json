@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-14",
-  "buildVersion": "902",
-  "notes": "Custom Effects Library export/import (.amfxlib packs with XMLs, thumbnails, and custom categories for easy sharing), removed 3D Rotate feature, decreased Puppet Tool number sizes by 20%, and fixed Tiles effect X/Y/Z movement layer clipping via maxOverdraw=1.0 and acLayerToScreen perspective division.",
+  "version": "2026.11.28-15",
+  "buildVersion": "903",
+  "notes": "Private Multiplayer Relay (Option 2): Live peer presence with tap-to-jump playhead, server-authoritative per-layer locks, SHA-256 media-deduped project Push/Pull sync, Settings Multiplayer Room sheet, and Editor toolbar Live Collab HUD button.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
