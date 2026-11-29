@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-3",
-      "buildVersion": "2026.11.29-3",
-      "versionDate": "2026-11-29T00:46:00-06:00",
-      "versionDescription": "Fix Scene Cuts card not appearing next to Puppet on video layers: read SceneElement.fillVideo (elMeta+0x30) instead of audio-only src (elMeta+0x44).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-3/AlightMotion_Modded.ipa",
-      "size": 127647429,
+      "version": "2026.11.29-4",
+      "buildVersion": "2026.11.29-4",
+      "versionDate": "2026-11-29T01:12:00-06:00",
+      "versionDescription": "Add Metal GPU Optical Flow in Speed Control (videos & groups only): per-video/group On/Off toggle and 3 smoothness/accuracy presets (Low, Medium, High) powered by pyramidal Lucas-Kanade bidirectional Metal compute shaders.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-4/AlightMotion_Modded.ipa",
+      "size": 127676473,
       "versions": [
+        {
+          "version": "2026.11.29-4",
+          "buildVersion": "2026.11.29-4",
+          "date": "2026-11-29T01:12:00-06:00",
+          "localizedDescription": "Add Metal GPU Optical Flow in Speed Control (videos & groups only): per-video/group On/Off toggle and 3 smoothness/accuracy presets (Low, Medium, High) powered by pyramidal Lucas-Kanade bidirectional Metal compute shaders.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-4/AlightMotion_Modded.ipa",
+          "size": 127676473
+        },
         {
           "version": "2026.11.29-3",
           "buildVersion": "2026.11.29-3",
