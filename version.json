@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-6",
-  "buildVersion": "2026.11.29-6",
-  "notes": "Add After Effects-style Time Remapping with interactive Cubic Bezier Value Graph inside Speed Control for video and grouped layers: fixed layer length, draggable keyframes (Comp Time X / Source Time Y) and Bezier handles, slow/fast/S-curve ramps, freeze frames, reverse playback, piecewise varispeed audio sync, and seamless Optical Flow integration.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-6/AlightMotion_Modded.ipa",
-  "size": 127712326
+  "version": "2026.11.29-7",
+  "buildVersion": "2026.11.29-7",
+  "notes": "Full-dock native-style Time Remap Graph Editor (larger graph, 5 vector curve presets, white circular Bezier handles), clean header Speed|Time Remap switcher without overlapping Speed Control, and native Undo/Redo support for Time Remapping.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-7/AlightMotion_Modded.ipa",
+  "size": 127721230
 }
