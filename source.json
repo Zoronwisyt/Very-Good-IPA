@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "904",
-      "versionDate": "2026-11-28T19:22:00-06:00",
-      "versionDescription": "2026.11.28-16: Fix launch crash (SceneSummaryCache UUID force-unwrap on Library/MP_*.xml) with automatic startup migration + deterministic UUID room project files, and add Multiplayer Room Project UI flow (host on project entry + 1-tap Enter Project in UI).",
+      "buildVersion": "905",
+      "versionDate": "2026-11-28T19:53:00-06:00",
+      "versionDescription": "2026.11.28-17: Optimize all 28 3D effects in the Metal shader engine: 0-iteration analytic ray intersections (Cube, 3D Box, Hollow Box, Spherize, Ellipsoid, Cylinder, Ring, Plus, Hex/Tri Prism, Octahedron, Pyramid), O(1) symmetry folding (Star Poly/Prism), tighter AABBs, analytic Torus normals, Extrude blur skip, Flip/Page Curl/Tunnel/360/VR cleanups, plus fixes for Cylinder/Star clipping, smooth==0 & pow(l<0) NaNs, and missing Z perspective divides.",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127584773,
+      "size": 127583075,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "905",
+          "date": "2026-11-28T19:53:00-06:00",
+          "localizedDescription": "2026.11.28-17: Optimize all 28 3D effects in the Metal shader engine: 0-iteration analytic ray intersections (Cube, 3D Box, Hollow Box, Spherize, Ellipsoid, Cylinder, Ring, Plus, Hex/Tri Prism, Octahedron, Pyramid), O(1) symmetry folding (Star Poly/Prism), tighter AABBs, analytic Torus normals, Extrude blur skip, Flip/Page Curl/Tunnel/360/VR cleanups, plus fixes for Cylinder/Star clipping, smooth==0 & pow(l<0) NaNs, and missing Z perspective divides.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-17/AlightMotion_Modded.ipa",
+          "size": 127583075,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "904",

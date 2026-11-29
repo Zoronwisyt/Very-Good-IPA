@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-16",
-  "buildVersion": "904",
-  "notes": "Fix launch crash (SceneSummaryCache UUID force-unwrap on Library/MP_*.xml) with automatic startup migration + deterministic RFC 4122 UUID room project files, and add Multiplayer Room Project UI flow: one person opens a project to auto-host/host it, and the other person taps Enter Project in the UI to open that exact project.",
+  "version": "2026.11.28-17",
+  "buildVersion": "905",
+  "notes": "Optimize all 28 3D effects in Alight Motion's Metal shader engine with zero visual regressions: 0-iteration exact analytic ray-surface intersections for Cube, 3D Box, Hollow Box, Spherize, Ellipsoid, Cylinder, Ring, Plus, Hex Prism, Tri Prism, Octahedron, and Pyramid; O(1) machine-epsilon symmetry folding for Star Polyhedron & Star Prism; 10.6x tighter AABB for Heart; analytic Torus normal; skip redundant blurBuf reads in Raster Extrude; optimize Flip/Page Curl/Tunnel/360/VR; fix Cylinder radius clipping, Star Polyhedron pointLength clipping, smooth==0 division-by-zero NaNs, pow(l<0) Metal fast-math NaNs, and missing perspective divides.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
