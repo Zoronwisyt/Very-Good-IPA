@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-5",
-  "buildVersion": "2026.11.29-5",
-  "notes": "Fix Optical Flow Speed Control GUI layout and touch response: place compact Flow: ON/OFF pill and Low|Med|High selector inline beside 1.00x inside EditSpeedVC.view instead of overflowing containerStackView.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-5/AlightMotion_Modded.ipa",
-  "size": 127675554
+  "version": "2026.11.29-6",
+  "buildVersion": "2026.11.29-6",
+  "notes": "Add After Effects-style Time Remapping with interactive Cubic Bezier Value Graph inside Speed Control for video and grouped layers: fixed layer length, draggable keyframes (Comp Time X / Source Time Y) and Bezier handles, slow/fast/S-curve ramps, freeze frames, reverse playback, piecewise varispeed audio sync, and seamless Optical Flow integration.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-6/AlightMotion_Modded.ipa",
+  "size": 127712326
 }

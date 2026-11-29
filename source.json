@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-5",
-      "buildVersion": "2026.11.29-5",
-      "versionDate": "2026-11-29T01:21:00-06:00",
-      "versionDescription": "Fix Optical Flow Speed Control GUI layout and touch response: place compact Flow: ON/OFF pill and Low|Med|High selector inline beside 1.00x inside EditSpeedVC.view instead of overflowing containerStackView.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-5/AlightMotion_Modded.ipa",
-      "size": 127675554,
+      "version": "2026.11.29-6",
+      "buildVersion": "2026.11.29-6",
+      "versionDate": "2026-11-29T11:33:00-06:00",
+      "versionDescription": "Add After Effects-style Time Remapping with interactive Cubic Bezier Value Graph inside Speed Control for video and grouped layers: fixed layer length, draggable keyframes (Comp Time X / Source Time Y) and Bezier handles, slow/fast/S-curve ramps, freeze frames, reverse playback, piecewise varispeed audio sync, and seamless Optical Flow integration.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-6/AlightMotion_Modded.ipa",
+      "size": 127712326,
       "versions": [
+        {
+          "version": "2026.11.29-6",
+          "buildVersion": "2026.11.29-6",
+          "date": "2026-11-29T11:33:00-06:00",
+          "localizedDescription": "Add After Effects-style Time Remapping with interactive Cubic Bezier Value Graph inside Speed Control for video and grouped layers: fixed layer length, draggable keyframes (Comp Time X / Source Time Y) and Bezier handles, slow/fast/S-curve ramps, freeze frames, reverse playback, piecewise varispeed audio sync, and seamless Optical Flow integration.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-6/AlightMotion_Modded.ipa",
+          "size": 127712326
+        },
         {
           "version": "2026.11.29-5",
           "buildVersion": "2026.11.29-5",
