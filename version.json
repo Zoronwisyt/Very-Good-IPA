@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-12",
-  "buildVersion": "2026.11.29-12",
-  "notes": "Lossless Metal shader engine optimization across 26 BuiltinEffects used in heavy edits (exposure, tile, directional blur, motion blur 1/3/4, gaussian blur, linear/zoom/spin streaks, zoom blur, box blur, pinch/bulge, circular ripple, wave warp, fractal warp 3/4, turbulent displace, swirl, long shadow, glow, smooth edges, ridges): zero-strength early-outs, bilinear midpoint pair-tapping, analytic [iMin,iMax] ray clipping, incremental 2D rotation recurrence, vectorized vec4 FBM noise, tile overdraw probe short-circuiting, and hoisted uniform streak fast-paths with 0 visual loss.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-12/AlightMotion_Modded.ipa",
-  "size": 127719605
+  "version": "2026.11.29-11",
+  "buildVersion": "2026.11.29-11",
+  "notes": "Restyle Speed | Time Remap header switcher to match Alight Motion's native EditSpeedControlPanelVC & AMSegmentedControl design (dark inset #191B27 track, 6pt/4.5pt concentric corners, #3B3F54 active pill, #EFEFF4/#8C8E93 SF UI text, no harsh border).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-11/AlightMotion_Modded.ipa",
+  "size": 127720228
 }
