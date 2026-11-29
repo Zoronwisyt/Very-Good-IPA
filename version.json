@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-2",
-  "buildVersion": "2026.11.29-2",
-  "notes": "Fix Scene Cuts card visibility on video layers (remove elType == 2/3 restriction and probe video source URL for all non-audio layers).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-2/AlightMotion_Modded.ipa",
-  "size": 127648238
+  "version": "2026.11.29-3",
+  "buildVersion": "2026.11.29-3",
+  "notes": "Fix Scene Cuts card not appearing next to Puppet on video layers: read SceneElement.fillVideo (elMeta+0x30) instead of audio-only src (elMeta+0x44).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-3/AlightMotion_Modded.ipa",
+  "size": 127647429
 }
