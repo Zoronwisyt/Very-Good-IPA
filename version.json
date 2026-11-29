@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.28-21",
-  "buildVersion": "2026.11.28-21",
-  "notes": "Fix Tiles (tile.xml) & Hex Tile (hextile.xml) black gap when layer is moved off-screen: auto-detect missing overdraw pixels and seamlessly wrap tiling across the visible rendered span (preserving Mirror, Offset, Crop, Angle, and Z perspective).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-21/AlightMotion_Modded.ipa",
-  "size": 127610334
+  "version": "2026.11.29-1",
+  "buildVersion": "2026.11.29-1",
+  "notes": "Add Flippy v5 ClipCutNet v3 Scene Cuts automatic scene-change bookmarks for video layers, plus smooth preview-identical sRGB export parity (prevents preview divisor leak into exports, tags export RGB buffers pre-YUV, enforces offline HighAutoLevel + 1s GOP + monotonic PTS guard + snapped exact frame duration).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-1/AlightMotion_Modded.ipa",
+  "size": 127648215
 }
