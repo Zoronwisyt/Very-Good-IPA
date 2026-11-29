@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-12",
+  "version": "2026.11.29-13",
   "buildVersion": "2026.11.29-11",
-  "notes": "Added native top-right Text Sync Parent button for text layers: text-parented layers stay identical whenever any linked text is edited.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-12/AlightMotion_Modded.ipa",
+  "notes": "Fixed top-right Text Sync Parent button visibility/placement next to native Parent button on text layers and ensured bidirectional text sync.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-13/AlightMotion_Modded.ipa",
   "size": 127720228
 }
