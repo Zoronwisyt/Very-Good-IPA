@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-9",
-  "buildVersion": "2026.11.29-9",
-  "notes": "Polish Speed | Time Remap header switcher: replace oversized iOS UISegmentedControl with a crisp 24pt flat native pill centered cleanly inside the Speed Control header bar.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-9/AlightMotion_Modded.ipa",
-  "size": 127722483
+  "version": "2026.11.29-10",
+  "buildVersion": "2026.11.29-10",
+  "notes": "Fix video flashes in Optical Flow & Time Remapping: propagate exact Rec.709/sRGB CVBuffer color attachments onto synthesized/remapped frames, return decoded BGRA frame directly on exact-frame hits, clamp clip start/end boundaries, and enable alwaysCopiesSampleData.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-10/AlightMotion_Modded.ipa",
+  "size": 127722424
 }
