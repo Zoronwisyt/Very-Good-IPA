@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-15",
-  "buildVersion": "903",
-  "notes": "Private Multiplayer Relay (Option 2): Live peer presence with tap-to-jump playhead, server-authoritative per-layer locks, SHA-256 media-deduped project Push/Pull sync, Settings Multiplayer Room sheet, and Editor toolbar Live Collab HUD button.",
+  "version": "2026.11.28-16",
+  "buildVersion": "904",
+  "notes": "Fix launch crash (SceneSummaryCache UUID force-unwrap on Library/MP_*.xml) with automatic startup migration + deterministic RFC 4122 UUID room project files, and add Multiplayer Room Project UI flow: one person opens a project to auto-host/host it, and the other person taps Enter Project in the UI to open that exact project.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }

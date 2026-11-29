@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "903",
-      "versionDate": "2026-11-28T19:02:00-06:00",
-      "versionDescription": "2026.11.28-15: Private Multiplayer Relay (Option 2) — Live peer presence with tap-to-jump playhead, server-authoritative per-layer locks, SHA-256 media-deduped project Push/Pull sync, Settings Multiplayer Room sheet, and Editor toolbar Live Collab HUD button.",
+      "buildVersion": "904",
+      "versionDate": "2026-11-28T19:22:00-06:00",
+      "versionDescription": "2026.11.28-16: Fix launch crash (SceneSummaryCache UUID force-unwrap on Library/MP_*.xml) with automatic startup migration + deterministic UUID room project files, and add Multiplayer Room Project UI flow (host on project entry + 1-tap Enter Project in UI).",
       "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa",
-      "size": 127580157,
+      "size": 127584773,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "904",
+          "date": "2026-11-28T19:22:00-06:00",
+          "localizedDescription": "2026.11.28-16: Fix launch crash (SceneSummaryCache UUID force-unwrap on Library/MP_*.xml) with automatic startup migration + deterministic UUID room project files, and add Multiplayer Room Project UI flow (host on project entry + 1-tap Enter Project in UI).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-16/AlightMotion_Modded.ipa",
+          "size": 127584773,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "6.2.60",
           "buildVersion": "903",
