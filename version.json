@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-4",
-  "buildVersion": "2026.11.29-4",
-  "notes": "Add Metal GPU Optical Flow in Speed Control (videos & groups only): per-video/group On/Off toggle and 3 smoothness/accuracy presets (Low, Medium, High) powered by pyramidal Lucas-Kanade bidirectional Metal compute shaders.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-4/AlightMotion_Modded.ipa",
-  "size": 127676473
+  "version": "2026.11.29-5",
+  "buildVersion": "2026.11.29-5",
+  "notes": "Fix Optical Flow Speed Control GUI layout and touch response: place compact Flow: ON/OFF pill and Low|Med|High selector inline beside 1.00x inside EditSpeedVC.view instead of overflowing containerStackView.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-5/AlightMotion_Modded.ipa",
+  "size": 127675554
 }
