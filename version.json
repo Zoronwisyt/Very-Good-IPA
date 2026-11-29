@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.28-12",
-  "buildVersion": "900",
-  "notes": "Fixed exported videos being 1 ms shorter than project duration via AVAssetWriter endSessionAtSourceTime tracking, and added Export Color & Duration settings (Rec. 709, sRGB 2.2, Display P3, Video/Full range) to fix greyish exports caused by AM's BT.601 YCbCr matrix.",
+  "version": "2026.11.28-13",
+  "buildVersion": "901",
+  "notes": "Fixed exported videos having unrendered/bugged frames when switching out of the app: gated non-main-thread Metal command buffer commits and AVAssetWriterInput sample appends on an NSCondition foreground GPU gate whenever iOS forbids background GPU (MTLCommandBufferErrorNotPermitted), auto-pausing cleanly on app switch and resuming on return without dropping frames, and updated the export banner to reflect real GPU background availability.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/latest/download/AlightMotion_Modded.ipa"
 }
