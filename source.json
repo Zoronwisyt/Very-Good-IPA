@@ -10,13 +10,20 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-11",
+      "version": "2026.11.29-12",
       "buildVersion": "2026.11.29-11",
-      "versionDate": "2026-11-29T12:40:00-06:00",
-      "versionDescription": "Restyle Speed | Time Remap header switcher to match Alight Motion's native EditSpeedControlPanelVC & AMSegmentedControl design (dark inset #191B27 track, 6pt/4.5pt concentric corners, #3B3F54 active pill, #EFEFF4/#8C8E93 SF UI text, no harsh border).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-11/AlightMotion_Modded.ipa",
-      "size": 127720228,
+      "versionDate": "2026-11-29",
+      "versionDescription": "Added native top-right Text Sync Parent button for text layers: text-parented layers stay identical whenever any linked text is edited.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-12/AlightMotion_Modded.ipa",
+      "size": 127728871,
       "versions": [
+        {
+          "version": "2026.11.29-12",
+          "date": "2026-11-29",
+          "localizedDescription": "Added native top-right Text Sync Parent button for text layers: text-parented layers stay identical whenever any linked text is edited.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-12/AlightMotion_Modded.ipa",
+          "size": 127728871
+        },
         {
           "version": "2026.11.29-11",
           "buildVersion": "2026.11.29-11",
