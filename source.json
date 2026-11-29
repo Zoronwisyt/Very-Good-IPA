@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-7",
-      "buildVersion": "2026.11.29-7",
-      "versionDate": "2026-11-29T11:45:00-06:00",
-      "versionDescription": "Full-dock native-style Time Remap Graph Editor (larger graph, 5 vector curve presets, white circular Bezier handles), clean header Speed|Time Remap switcher without overlapping Speed Control, and native Undo/Redo support for Time Remapping.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-7/AlightMotion_Modded.ipa",
-      "size": 127721230,
+      "version": "2026.11.29-8",
+      "buildVersion": "2026.11.29-8",
+      "versionDate": "2026-11-29T11:55:00-06:00",
+      "versionDescription": "Unlock Speed Control on Group layers (patch 0x6D4D00) so Time Remapping and Optical Flow work directly on Groups as well as video layers.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-8/AlightMotion_Modded.ipa",
+      "size": 127721218,
       "versions": [
+        {
+          "version": "2026.11.29-8",
+          "buildVersion": "2026.11.29-8",
+          "date": "2026-11-29T11:55:00-06:00",
+          "localizedDescription": "Unlock Speed Control on Group layers (patch 0x6D4D00) so Time Remapping and Optical Flow work directly on Groups as well as video layers.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-8/AlightMotion_Modded.ipa",
+          "size": 127721218
+        },
         {
           "version": "2026.11.29-7",
           "buildVersion": "2026.11.29-7",
