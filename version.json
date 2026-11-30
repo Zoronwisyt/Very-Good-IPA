@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30-1",
-  "buildVersion": "2026.11.30-1",
-  "notes": "Set max video export bitrate to 75.0 Mbps across all codecs (H.264/AVC and H.265/HEVC) and all resolutions.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-1/AlightMotion_Modded.ipa",
-  "size": 252836676
+  "version": "2026.11.30-2",
+  "buildVersion": "2026.11.30-2",
+  "notes": "Optimized preview playback engine without editing XML effects or export paths: P-core DispatchQoS pinning, 1.0s CVMetalTextureCache lifetime, 12-slot MCGSurfaceCache, 7 redundant RPD colorAttachment0/clear skips, lossless MTLLibrary shader cache, preview AVPlayer buffer/resolution tuning, and ProMotion/thermal CADisplayLink pacing.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-2/AlightMotion_Modded.ipa",
+  "size": 127609380
 }
