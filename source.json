@@ -10,13 +10,20 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-19",
+      "version": "2026.11.29-20",
       "buildVersion": "2026.11.29-11",
       "versionDate": "2026-11-29",
-      "versionDescription": "Triggered native per-peer render-node rebuild (temporary selection + performEdit) during text-parent sync so linked text layers update in real time without exiting the project.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-19/AlightMotion_Modded.ipa",
-      "size": 127729788,
+      "versionDescription": "Wired AMForceImmediatePreviewRedraw (mutableCopy videoComposition + distinct live seek) and 25ms per-keystroke debounce so linked text layers update live in the preview as letters are typed or removed.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-20/AlightMotion_Modded.ipa",
+      "size": 127729753,
       "versions": [
+        {
+          "version": "2026.11.29-20",
+          "date": "2026-11-29",
+          "localizedDescription": "Wired AMForceImmediatePreviewRedraw (mutableCopy videoComposition + distinct live seek) and 25ms per-keystroke debounce so linked text layers update live in the preview as letters are typed or removed.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-20/AlightMotion_Modded.ipa",
+          "size": 127729753
+        },
         {
           "version": "2026.11.29-19",
           "date": "2026-11-29",
