@@ -10,13 +10,20 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-21",
-      "buildVersion": "2026.11.29-12",
+      "version": "2026.11.29-22",
+      "buildVersion": "2026.11.29-22",
       "versionDate": "2026-11-29",
-      "versionDescription": "Reverted all video export modifications (background export, Live Activity widget, export color/duration hooks, and 100 Mbps bitrate patch) back to Alight Motion's default export code.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-21/AlightMotion_Modded.ipa",
-      "size": 252856049,
+      "versionDescription": "Reverted all shader and engine performance optimizations (28 3D BuiltinEffects XMLs, Metal MSL template/fastMath/RPD/cache/QoS binary patches, and runtime shader cache & iPhone engine perf hooks) back to stock Alight Motion, while keeping the Preview Quality option.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-22/AlightMotion_Modded.ipa",
+      "size": 127603931,
       "versions": [
+        {
+          "version": "2026.11.29-22",
+          "date": "2026-11-29",
+          "localizedDescription": "Reverted all shader and engine performance optimizations (28 3D BuiltinEffects XMLs, Metal MSL template/fastMath/RPD/cache/QoS binary patches, and runtime shader cache & iPhone engine perf hooks) back to stock Alight Motion, while keeping the Preview Quality option.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-22/AlightMotion_Modded.ipa",
+          "size": 127603931
+        },
         {
           "version": "2026.11.29-21",
           "date": "2026-11-29",
