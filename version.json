@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-22",
-  "buildVersion": "2026.11.29-22",
-  "notes": "Reverted all shader and engine performance optimizations (28 3D BuiltinEffects XMLs, Metal MSL template/fastMath/RPD/cache/QoS binary patches, and runtime shader cache & iPhone engine perf hooks) back to stock Alight Motion, while keeping the Preview Quality option.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-22/AlightMotion_Modded.ipa",
-  "size": 127603931
+  "version": "2026.11.29-23",
+  "buildVersion": "2026.11.29-23",
+  "notes": "Fixed SceneComp.swift SIGTRAP crash (0x10021cdd4) when player.currentItem.customVideoCompositor is temporarily nil during seek, and fixed copied/pasted video layers resetting to the start of the source video due to stale trackID segments and loose TimeRemap assetKey matching.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-23/AlightMotion_Modded.ipa",
+  "size": 127604045
 }
