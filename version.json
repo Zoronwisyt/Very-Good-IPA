@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-23",
-  "buildVersion": "2026.11.29-23",
-  "notes": "Fixed SceneComp.swift SIGTRAP crash (0x10021cdd4) when player.currentItem.customVideoCompositor is temporarily nil during seek, and fixed copied/pasted video layers resetting to the start of the source video due to stale trackID segments and loose TimeRemap assetKey matching.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-23/AlightMotion_Modded.ipa",
-  "size": 127604045
+  "version": "2026.11.30-1",
+  "buildVersion": "2026.11.30-1",
+  "notes": "Set max video export bitrate to 75.0 Mbps across all codecs (H.264/AVC and H.265/HEVC) and all resolutions.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-1/AlightMotion_Modded.ipa",
+  "size": 252836676
 }
