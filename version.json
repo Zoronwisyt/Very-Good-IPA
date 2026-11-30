@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-16",
+  "version": "2026.11.29-17",
   "buildVersion": "2026.11.29-11",
-  "notes": "Fixed compositor text-cache invalidation on text-parent sync by assigning a strictly greater unique modificationSerial when syncing StyledText.text.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-16/AlightMotion_Modded.ipa",
+  "notes": "Matched EditTextPanelVC exact swift_bridgeObjectRetain/Release direct 16-byte StyledText.text assignment for text-parent sync.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-17/AlightMotion_Modded.ipa",
   "size": 127720228
 }
