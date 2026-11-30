@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-17",
+  "version": "2026.11.29-18",
   "buildVersion": "2026.11.29-11",
-  "notes": "Matched EditTextPanelVC exact swift_bridgeObjectRetain/Release direct 16-byte StyledText.text assignment for text-parent sync.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-17/AlightMotion_Modded.ipa",
+  "notes": "Forced immediate preview canvas redraw via AMPuppetSeekHolderToTimeMs after text-parent sync so updated text appears live without manual scrubbing.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-18/AlightMotion_Modded.ipa",
   "size": 127720228
 }
