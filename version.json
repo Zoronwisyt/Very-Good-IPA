@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.29-18",
+  "version": "2026.11.29-19",
   "buildVersion": "2026.11.29-11",
-  "notes": "Forced immediate preview canvas redraw via AMPuppetSeekHolderToTimeMs after text-parent sync so updated text appears live without manual scrubbing.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-18/AlightMotion_Modded.ipa",
+  "notes": "Triggered native per-peer render-node rebuild (temporary selection + performEdit) during text-parent sync so linked text layers update in real time without exiting the project.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-19/AlightMotion_Modded.ipa",
   "size": 127720228
 }

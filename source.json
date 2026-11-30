@@ -10,13 +10,20 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.29-18",
+      "version": "2026.11.29-19",
       "buildVersion": "2026.11.29-11",
       "versionDate": "2026-11-29",
-      "versionDescription": "Forced immediate preview canvas redraw via AMPuppetSeekHolderToTimeMs after text-parent sync so updated text appears live without manual scrubbing.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-18/AlightMotion_Modded.ipa",
-      "size": 127729741,
+      "versionDescription": "Triggered native per-peer render-node rebuild (temporary selection + performEdit) during text-parent sync so linked text layers update in real time without exiting the project.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-19/AlightMotion_Modded.ipa",
+      "size": 127729788,
       "versions": [
+        {
+          "version": "2026.11.29-19",
+          "date": "2026-11-29",
+          "localizedDescription": "Triggered native per-peer render-node rebuild (temporary selection + performEdit) during text-parent sync so linked text layers update in real time without exiting the project.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-19/AlightMotion_Modded.ipa",
+          "size": 127729788
+        },
         {
           "version": "2026.11.29-18",
           "date": "2026-11-29",
