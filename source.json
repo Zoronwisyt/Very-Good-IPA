@@ -10,13 +10,20 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.11.30-4",
-      "buildVersion": "2026.11.30-4",
-      "versionDate": "2026-11-30",
-      "versionDescription": "Fixed Full preview quality lag vs stock Alight Motion while preserving 1:1 export parity (zero XML edits): scoped AMRenderer overdraw patch (0x0048DF58/0x0048DFEC/0x02F182C0) to negative-Z layers only to eliminate 9x pixel blowup on Tiles and 1.44x on Blur/Glow, raised accumulatedWeight waitUntilCompleted threshold 4x (0x001F5858), stopped 1.0s AVPlayerItem compositor over-buffering, removed 48Hz Serious thermal DisplayLink judder cap, kept Full locked at 1x + sRGB parity, and added atomic fast-paths to AMNotifyCompositorRequestFinished and AMHook_mtlSetFragmentBytes.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-4/AlightMotion_Modded.ipa",
-      "size": 127538198,
+      "version": "2026.12.01-1",
+      "buildVersion": "2026.12.01-1",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Added hold-down Preview Quality menu with Manual (Full, 1/2, 1/3, 1/4) and live Adaptive Resolution (real-time frame-latency scaling with paused Full restore; exports stay 1:1 Full), plus replaced the white Alight Motion homepage GUI with a neutral grey theme.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-1/AlightMotion_Modded.ipa",
+      "size": 127545955,
       "versions": [
+        {
+          "version": "2026.12.01-1",
+          "date": "2026-12-01",
+          "localizedDescription": "Added hold-down Preview Quality menu with Manual (Full, 1/2, 1/3, 1/4) and live Adaptive Resolution (real-time frame-latency scaling with paused Full restore; exports stay 1:1 Full), plus replaced the white Alight Motion homepage GUI with a neutral grey theme.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-1/AlightMotion_Modded.ipa",
+          "size": 127545955
+        },
         {
           "version": "2026.11.30-4",
           "date": "2026-11-30",
