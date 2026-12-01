@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30-3",
-  "buildVersion": "2026.11.30-3",
-  "notes": "Removed Time Remapping and Optical Flow completely from Alight Motion (Metal optical flow engine, After Effects time remap graph/keyframe/audio/group engine, Speed Control UI switchers, undo/redo overrides, and group time-remap binary code cave).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-3/AlightMotion_Modded.ipa",
-  "size": 127538087
+  "version": "2026.11.30-4",
+  "buildVersion": "2026.11.30-4",
+  "notes": "Fixed Full preview quality lag vs stock Alight Motion while preserving 1:1 export parity (zero XML edits): scoped AMRenderer overdraw patch (0x0048DF58/0x0048DFEC/0x02F182C0) to negative-Z layers only to eliminate 9x pixel blowup on Tiles and 1.44x on Blur/Glow, raised accumulatedWeight waitUntilCompleted threshold 4x (0x001F5858), stopped 1.0s AVPlayerItem compositor over-buffering, removed 48Hz Serious thermal DisplayLink judder cap, kept Full locked at 1x + sRGB parity, and added atomic fast-paths to AMNotifyCompositorRequestFinished and AMHook_mtlSetFragmentBytes.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-4/AlightMotion_Modded.ipa",
+  "size": 127538198
 }
