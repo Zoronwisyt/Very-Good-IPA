@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.01-3",
-  "buildVersion": "2026.12.01-3",
-  "notes": "Added native Layer Panel buttons for AI Anime Upscale (Real-ESRGAN x4plus_anime_6B FP16 CoreML, seamless tiled 2x/4x with alpha preservation & Replace/New Layer modes) and AI Remove BG (BiRefNet-Lite 1024 + ISNet-Anime 1024 + Apple Vision fallback + automatic B&W Manga Panel ink-edge paper cleanup & white-halo decontamination) that extracts the exact current frame and creates a matching background-free cutout layer.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-3/AlightMotion_Modded.ipa",
-  "size": 127612852
+  "version": "2026.12.01-4",
+  "buildVersion": "2026.12.01-4",
+  "notes": "Reverted Alight Motion GUI colors back to the original homepage colors, and moved all extra layer-selection mod buttons (Puppet, Upscale, Remove BG, Scene Cuts / Auto Beats) onto a second tab in the same layer panel section switched via a native arrow button (and left/right swipe).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-4/AlightMotion_Modded.ipa",
+  "size": 127615296
 }
