@@ -10,13 +10,20 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.01-2",
-      "buildVersion": "2026.12.01-2",
+      "version": "2026.12.01-3",
+      "buildVersion": "2026.12.01-3",
       "versionDate": "2026-12-01",
-      "versionDescription": "Deep lossless Metal & engine smoothness optimization (zero XML effect edits, 100% export parity): routed GPU effect scratch textures off linear MCGSurfaceCache/CGBitmapContext into TBDR MTLStorageModePrivate + lossless compression + automatic MTLHeap sub-allocation, upgraded MTKTextureLoader image uploads to GPU-private tiled memory, added lossless MTLFunction + MTLRenderPipelineState caching, promoted 13 more engine/renderer/media/export/thumbnail DispatchQueues from unspecified to userInteractive/userInitiated, removed 2 more per-pass RPD colorAttachments[0] ObjC/ARC roundtrips, added memory-pressure CVMetalTextureCacheFlush, enabled dynamic ProMotion 120Hz editing / 60Hz playback pacing (CADisableMinimumFrameDurationOnPhone=true), and eliminated main-thread mod hook overhead inside the editor.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-2/AlightMotion_Modded.ipa",
-      "size": 127554067,
+      "versionDescription": "Added native Layer Panel buttons for AI Anime Upscale (Real-ESRGAN x4plus_anime_6B FP16 CoreML, seamless tiled 2x/4x with alpha preservation & Replace/New Layer modes) and AI Remove BG (BiRefNet-Lite 1024 + ISNet-Anime 1024 + Apple Vision fallback + automatic B&W Manga Panel ink-edge paper cleanup & white-halo decontamination) that extracts the exact current frame and creates a matching background-free cutout layer.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-3/AlightMotion_Modded.ipa",
+      "size": 127612852,
       "versions": [
+        {
+          "version": "2026.12.01-3",
+          "date": "2026-12-01",
+          "localizedDescription": "Added native Layer Panel buttons for AI Anime Upscale (Real-ESRGAN x4plus_anime_6B FP16 CoreML, seamless tiled 2x/4x with alpha preservation & Replace/New Layer modes) and AI Remove BG (BiRefNet-Lite 1024 + ISNet-Anime 1024 + Apple Vision fallback + automatic B&W Manga Panel ink-edge paper cleanup & white-halo decontamination) that extracts the exact current frame and creates a matching background-free cutout layer.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-3/AlightMotion_Modded.ipa",
+          "size": 127612852
+        },
         {
           "version": "2026.12.01-2",
           "date": "2026-12-01",
