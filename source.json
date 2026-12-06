@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.05-3",
-      "buildVersion": "2026.12.05-3",
-      "versionDate": "2026-12-01",
-      "versionDescription": "Reverted Alight Motion GUI colors back to the original homepage colors, and moved all extra layer-selection mod buttons (Puppet, Upscale, Remove BG, Scene Cuts / Auto Beats) onto a second tab in the same layer panel section switched via a native arrow button (and left/right swipe).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-3/AlightMotion_Modded.ipa",
-      "size": 127430994,
+      "version": "2026.12.05-4",
+      "buildVersion": "2026.12.05-4",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Upgraded YouTube/TikTok link import quality (4K/2160p High cap, HEVC/H.264 highest-bitrate & FPS stream selection) and added a configurable Video Bitrate slider up to 50 Mbps with hardware H.264 encoding.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-4/AlightMotion_Modded.ipa",
+      "size": 127625911,
       "versions": [
+        {
+          "version": "2026.12.05-4",
+          "buildVersion": "2026.12.05-4",
+          "date": "2026-12-05T22:18:00-06:00",
+          "localizedDescription": "Upgraded YouTube/TikTok link import quality (4K/2160p High cap, HEVC/H.264 highest-bitrate & FPS stream selection) and added a configurable Video Bitrate slider up to 50 Mbps with hardware H.264 encoding.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-4/AlightMotion_Modded.ipa",
+          "size": 127625911
+        },
         {
           "version": "2026.12.05-3",
           "buildVersion": "2026.12.05-3",

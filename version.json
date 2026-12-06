@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.05-3",
-  "buildVersion": "2026.12.05-3",
-  "notes": "Restored exact original 3-top / 4-bottom EditingPanelVC old GUI grid via gOrigEditingPanelSizeForItem and floated the mod-tab arrow pill cleanly above the bottom panel.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-3/com.alightcreative.motion.ipa",
-  "size": 127430994
+  "version": "2026.12.05-4",
+  "buildVersion": "2026.12.05-4",
+  "notes": "Upgraded YouTube/TikTok link import quality (4K/2160p High cap, HEVC/H.264 highest-bitrate & FPS stream selection) and added a configurable Video Bitrate slider up to 50 Mbps with hardware H.264 encoding.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-4/AlightMotion_Modded.ipa",
+  "size": 127625911
 }
