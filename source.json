@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.05-1",
-      "buildVersion": "2026.12.05-1",
+      "version": "2026.12.05-2",
+      "buildVersion": "2026.12.05-2",
       "versionDate": "2026-12-01",
       "versionDescription": "Reverted Alight Motion GUI colors back to the original homepage colors, and moved all extra layer-selection mod buttons (Puppet, Upscale, Remove BG, Scene Cuts / Auto Beats) onto a second tab in the same layer panel section switched via a native arrow button (and left/right swipe).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-1/AlightMotion_Modded.ipa",
-      "size": 127429070,
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-2/AlightMotion_Modded.ipa",
+      "size": 127429661,
       "versions": [
+        {
+          "version": "2026.12.05-2",
+          "buildVersion": "2026.12.05-2",
+          "date": "2026-12-05T21:48:30-06:00",
+          "localizedDescription": "Fixed AMReadHolderSelectedIds crash (0x8030000000000010 ldr x25,[x24,#0x10] when kind==1 rawVal is tagged/non-heap pointer).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-2/AlightMotion_Modded.ipa",
+          "size": 127429661
+        },
         {
           "version": "2026.12.05-1",
           "buildVersion": "2026.12.05-1",
