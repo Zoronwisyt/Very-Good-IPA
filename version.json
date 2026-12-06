@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.01-4",
-  "buildVersion": "2026.12.01-4",
-  "notes": "Reverted Alight Motion GUI colors back to the original homepage colors, and moved all extra layer-selection mod buttons (Puppet, Upscale, Remove BG, Scene Cuts / Auto Beats) onto a second tab in the same layer panel section switched via a native arrow button (and left/right swipe).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-4/AlightMotion_Modded.ipa",
-  "size": 127615296
+  "version": "2026.12.05-1",
+  "buildVersion": "2026.12.05-1",
+  "notes": "Fixed AMLoadInspectorHolder crash (0x8030000000000010 tagged/weak pointer dereference) and restored EditingPanelVC old GUI full-width layout with a compact top-right arrow pill.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-1/AlightMotion_Modded.ipa",
+  "size": 127429070
 }
