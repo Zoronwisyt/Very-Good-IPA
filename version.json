@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.05-6",
-  "buildVersion": "2026.12.05-6",
-  "notes": "Added iOS-optimized Real-ESRGAN Anime 6B cut-video upscaler: upscales only the active trimmed/cut video segment (inTime..outTime/endTime) with audio preserved, reusable CoreML MLMultiArray workspace, direct Float32/FP16 pointer loops, vImage Lanczos scaling, anime duplicate-frame skip, thermal-safe IOSurface pooling, live cancel/ETA, and Replace Cut / New Layer apply.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-6/com.alightcreative.motion.ipa",
-  "size": 127648960
+  "version": "2026.12.05-7",
+  "buildVersion": "2026.12.05-7",
+  "notes": "Fixed AVAssetWriter 'Cannot Encode Media' during cut-video Real-ESRGAN upscaling: enforced strict monotonic non-negative video/audio PTS from trimmed AVMutableComposition, switched >2048px outputs to HEVC with VideoToolbox auto profile level, and normalized audio to 48kHz with explicit Mono/Stereo AudioChannelLayout.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-7/com.alightcreative.motion.ipa",
+  "size": 127649213
 }
