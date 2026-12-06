@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.05-4",
-      "buildVersion": "2026.12.05-4",
+      "version": "2026.12.05-5",
+      "buildVersion": "2026.12.05-5",
       "versionDate": "2026-12-05",
-      "versionDescription": "Upgraded YouTube/TikTok link import quality (4K/2160p High cap, HEVC/H.264 highest-bitrate & FPS stream selection) and added a configurable Video Bitrate slider up to 50 Mbps with hardware H.264 encoding.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-4/AlightMotion_Modded.ipa",
-      "size": 127625911,
+      "versionDescription": "Fixed link-import download/encode hang (single shared serial queue for AVAssetReader/Writer, disabled slow moov rewrite, added live download progress) and restored com.alightcreative.motion.ipa release asset for SideStore.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-5/AlightMotion_Modded.ipa",
+      "size": 127627697,
       "versions": [
+        {
+          "version": "2026.12.05-5",
+          "buildVersion": "2026.12.05-5",
+          "date": "2026-12-05T22:32:00-06:00",
+          "localizedDescription": "Fixed link-import download/encode hang (single shared serial queue for AVAssetReader/Writer, disabled slow moov rewrite, added live download progress) and restored com.alightcreative.motion.ipa release asset for SideStore.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-5/AlightMotion_Modded.ipa",
+          "size": 127627697
+        },
         {
           "version": "2026.12.05-4",
           "buildVersion": "2026.12.05-4",
