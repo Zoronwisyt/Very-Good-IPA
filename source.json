@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.05-5",
-      "buildVersion": "2026.12.05-5",
+      "version": "2026.12.05-6",
+      "buildVersion": "2026.12.05-6",
       "versionDate": "2026-12-05",
-      "versionDescription": "Fixed link-import download/encode hang (single shared serial queue for AVAssetReader/Writer, disabled slow moov rewrite, added live download progress) and restored com.alightcreative.motion.ipa release asset for SideStore.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-5/AlightMotion_Modded.ipa",
-      "size": 127627697,
+      "versionDescription": "Added iOS-optimized Real-ESRGAN Anime 6B cut-video upscaler: upscales only the active trimmed/cut video segment (inTime..outTime/endTime) with audio preserved, reusable CoreML MLMultiArray workspace, direct Float32/FP16 pointer loops, vImage Lanczos scaling, anime duplicate-frame skip, thermal-safe IOSurface pooling, live cancel/ETA, and Replace Cut / New Layer apply.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-6/AlightMotion_Modded.ipa",
+      "size": 127648960,
       "versions": [
+        {
+          "version": "2026.12.05-6",
+          "buildVersion": "2026.12.05-6",
+          "date": "2026-12-05T22:50:00-06:00",
+          "localizedDescription": "Added iOS-optimized Real-ESRGAN Anime 6B cut-video upscaler: upscales only the active trimmed/cut video segment (inTime..outTime/endTime) with audio preserved, reusable CoreML MLMultiArray workspace, direct Float32/FP16 pointer loops, vImage Lanczos scaling, anime duplicate-frame skip, thermal-safe IOSurface pooling, live cancel/ETA, and Replace Cut / New Layer apply.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-6/AlightMotion_Modded.ipa",
+          "size": 127648960
+        },
         {
           "version": "2026.12.05-5",
           "buildVersion": "2026.12.05-5",

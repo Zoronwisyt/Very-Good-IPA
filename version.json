@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.05-5",
-  "buildVersion": "2026.12.05-5",
-  "notes": "Fixed link-import download/encode hang (single shared serial queue for AVAssetReader/Writer, disabled slow moov rewrite, added live download progress) and restored com.alightcreative.motion.ipa release asset for SideStore.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-5/com.alightcreative.motion.ipa",
-  "size": 127627697
+  "version": "2026.12.05-6",
+  "buildVersion": "2026.12.05-6",
+  "notes": "Added iOS-optimized Real-ESRGAN Anime 6B cut-video upscaler: upscales only the active trimmed/cut video segment (inTime..outTime/endTime) with audio preserved, reusable CoreML MLMultiArray workspace, direct Float32/FP16 pointer loops, vImage Lanczos scaling, anime duplicate-frame skip, thermal-safe IOSurface pooling, live cancel/ETA, and Replace Cut / New Layer apply.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-6/com.alightcreative.motion.ipa",
+  "size": 127648960
 }
