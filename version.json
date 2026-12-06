@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.05-2",
-  "buildVersion": "2026.12.05-2",
-  "notes": "Fixed AMReadHolderSelectedIds crash (0x8030000000000010 ldr x25,[x24,#0x10] when kind==1 rawVal is tagged/non-heap pointer).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-2/AlightMotion_Modded.ipa",
-  "size": 127429661
+  "version": "2026.12.05-3",
+  "buildVersion": "2026.12.05-3",
+  "notes": "Restored exact original 3-top / 4-bottom EditingPanelVC old GUI grid via gOrigEditingPanelSizeForItem and floated the mod-tab arrow pill cleanly above the bottom panel.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-3/AlightMotion_Modded.ipa",
+  "size": 127430994
 }

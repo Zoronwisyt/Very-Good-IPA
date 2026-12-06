@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.05-2",
-      "buildVersion": "2026.12.05-2",
+      "version": "2026.12.05-3",
+      "buildVersion": "2026.12.05-3",
       "versionDate": "2026-12-01",
       "versionDescription": "Reverted Alight Motion GUI colors back to the original homepage colors, and moved all extra layer-selection mod buttons (Puppet, Upscale, Remove BG, Scene Cuts / Auto Beats) onto a second tab in the same layer panel section switched via a native arrow button (and left/right swipe).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-2/AlightMotion_Modded.ipa",
-      "size": 127429661,
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-3/AlightMotion_Modded.ipa",
+      "size": 127430994,
       "versions": [
+        {
+          "version": "2026.12.05-3",
+          "buildVersion": "2026.12.05-3",
+          "date": "2026-12-05T21:59:10-06:00",
+          "localizedDescription": "Restored exact original 3-top / 4-bottom EditingPanelVC old GUI grid via gOrigEditingPanelSizeForItem and floated the mod-tab arrow pill cleanly above the bottom panel.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-3/AlightMotion_Modded.ipa",
+          "size": 127430994
+        },
         {
           "version": "2026.12.05-2",
           "buildVersion": "2026.12.05-2",
