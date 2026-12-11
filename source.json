@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.05-7",
-      "buildVersion": "2026.12.05-7",
-      "versionDate": "2026-12-05",
-      "versionDescription": "Fixed AVAssetWriter 'Cannot Encode Media' during cut-video Real-ESRGAN upscaling: enforced strict monotonic non-negative video/audio PTS from trimmed AVMutableComposition, switched >2048px outputs to HEVC with VideoToolbox auto profile level, and normalized audio to 48kHz with explicit Mono/Stereo AudioChannelLayout.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-7/AlightMotion_Modded.ipa",
-      "size": 127649213,
+      "version": "2026.12.10-1",
+      "buildVersion": "2026.12.10-1",
+      "versionDate": "2026-12-10",
+      "versionDescription": "Increased playback responsiveness and Metal effect engine smoothness: coalesced AMCompositor preview requests + cancelAllPendingVideoCompositionRequests (exports untouched), expanded Metal command queue capacity (256), cached MTLComputePipelineState + MTLSamplerState, scaled private TBDR MTLHeap to 80 MB on 6 GB+ devices, unlocked 30-120 Hz ProMotion touch responsiveness during playback, and paused editor homepage poll timer during playback.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.10-1/AlightMotion_Modded.ipa",
+      "size": 127653212,
       "versions": [
+        {
+          "version": "2026.12.10-1",
+          "buildVersion": "2026.12.10-1",
+          "date": "2026-12-10T19:00:00-06:00",
+          "localizedDescription": "Increased playback responsiveness and Metal effect engine smoothness: coalesced AMCompositor preview requests + cancelAllPendingVideoCompositionRequests (exports untouched), expanded Metal command queue capacity (256), cached MTLComputePipelineState + MTLSamplerState, scaled private TBDR MTLHeap to 80 MB on 6 GB+ devices, unlocked 30-120 Hz ProMotion touch responsiveness during playback, and paused editor homepage poll timer during playback.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.10-1/AlightMotion_Modded.ipa",
+          "size": 127653212
+        },
         {
           "version": "2026.12.05-7",
           "buildVersion": "2026.12.05-7",
