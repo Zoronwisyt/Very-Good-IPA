@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.11-5",
-      "buildVersion": "2026.12.11-5",
+      "version": "2026.12.11-6",
+      "buildVersion": "919",
       "versionDate": "2026-12-11",
-      "versionDescription": "Added native Twitch (AE) (Video Copilot twitch.aex port: Slide + RGB Split + Motion Blur, Scale, Light, Blur, Color) and S_Shake (AE) (Sapphire S_Shake.aex port: Amplitude, Frequency, Z Dist, X/Y/Tilt/Z Shake, Octaves 1..8, Persistence, Motion Blur, Wrap X/Y) to the AE Plugins category.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-5/AlightMotion_Modded.ipa",
-      "size": 127684834,
+      "versionDescription": "Updated Drop Shadow (AE), Twitch (AE), and S_Shake (AE) XML shaders with exact disassembled math from Drop_Shadow.aex, twitch.aex, and sapphire_ae.dll (box blur sigma 0.5/2.71, jittered impulse knots, 160px Slide, 0.4 RGB split, 0.03 Scale, 0.25 1/(1+x) Light, 0.1 sin/cos sqrt(2) Blur, VC luma weights, and Sapphire x+shift -> rotate -> *z_dist + forward motion blur).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-6/AlightMotion_Modded.ipa",
+      "size": 127685215,
       "versions": [
+        {
+          "version": "2026.12.11-6",
+          "buildVersion": "919",
+          "date": "2026-12-11T21:45:00-06:00",
+          "localizedDescription": "Updated Drop Shadow (AE), Twitch (AE), and S_Shake (AE) XML shaders with exact disassembled math from Drop_Shadow.aex, twitch.aex, and sapphire_ae.dll (box blur sigma 0.5/2.71, jittered impulse knots, 160px Slide, 0.4 RGB split, 0.03 Scale, 0.25 1/(1+x) Light, 0.1 sin/cos sqrt(2) Blur, VC luma weights, and Sapphire x+shift -> rotate -> *z_dist + forward motion blur).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-6/AlightMotion_Modded.ipa",
+          "size": 127685215
+        },
         {
           "version": "2026.12.11-5",
           "buildVersion": "2026.12.11-5",
