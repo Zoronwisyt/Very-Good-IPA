@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.11-3",
-  "buildVersion": "2026.12.11-3",
-  "notes": "Added dedicated 'AE Plugins' effect category (id 114, customizable in Edit Categories) housing Deep Glow Fast and the new TimeSlice Fast (native Metal GPU ring-buffer port of AE TimeSliceFast / S_TimeSlice with exact linear slice gradient, causal windowing, frame interpolation, and All Opaque/Normal/As Premult opacity modes).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-3/com.alightcreative.motion.ipa",
-  "size": 127678376
+  "version": "2026.12.11-4",
+  "buildVersion": "2026.12.11-4",
+  "notes": "Added native Drop Shadow (AE) effect (Drop_Shadow.aex port) to the AE Plugins category: Shadow Color, Opacity, Direction, Distance, Softness (paired-tap separable Gaussian blur), and Shadow Only.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-4/com.alightcreative.motion.ipa",
+  "size": 127680002
 }
