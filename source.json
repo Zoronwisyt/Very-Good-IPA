@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.11-2",
-      "buildVersion": "2026.12.11-2",
+      "version": "2026.12.11-3",
+      "buildVersion": "2026.12.11-3",
       "versionDate": "2026-12-11",
-      "versionDescription": "Ported AE DeepGlowFast plugin (Deep Glow Fast) to native Metal GPU engine in Rock Motion: exact multi-scale RGBA16Float mip pyramid, inverse-square octave schedule, fused vertical-blur + accumulate compute passes, pooled MTLStorageModePrivate textures, Screen/Add blend, Threshold/Smooth, Gamma 2.222, Aspect Ratio/Angle, Chromatic Aberration, Tint (Multiply/Overlay/Soft Light), Dither, Glow Input view, Source Opacity, Unmult, and all 4 Edge Behaviours.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-2/AlightMotion_Modded.ipa",
-      "size": 127669224,
+      "versionDescription": "Added dedicated 'AE Plugins' effect category (id 114, customizable in Edit Categories) housing Deep Glow Fast and the new TimeSlice Fast (native Metal GPU ring-buffer port of AE TimeSliceFast / S_TimeSlice with exact linear slice gradient, causal windowing, frame interpolation, and All Opaque/Normal/As Premult opacity modes).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-3/AlightMotion_Modded.ipa",
+      "size": 127678376,
       "versions": [
+        {
+          "version": "2026.12.11-3",
+          "buildVersion": "2026.12.11-3",
+          "date": "2026-12-11T21:12:00-06:00",
+          "localizedDescription": "Added dedicated 'AE Plugins' effect category (id 114, customizable in Edit Categories) housing Deep Glow Fast and the new TimeSlice Fast (native Metal GPU ring-buffer port of AE TimeSliceFast / S_TimeSlice with exact linear slice gradient, causal windowing, frame interpolation, and All Opaque/Normal/As Premult opacity modes).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-3/AlightMotion_Modded.ipa",
+          "size": 127678376
+        },
         {
           "version": "2026.12.11-2",
           "buildVersion": "2026.12.11-2",
