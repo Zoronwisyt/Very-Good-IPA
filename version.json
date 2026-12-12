@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.11-4",
-  "buildVersion": "2026.12.11-4",
-  "notes": "Added native Drop Shadow (AE) effect (Drop_Shadow.aex port) to the AE Plugins category: Shadow Color, Opacity, Direction, Distance, Softness (paired-tap separable Gaussian blur), and Shadow Only.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-4/com.alightcreative.motion.ipa",
-  "size": 127680002
+  "version": "2026.12.11-5",
+  "buildVersion": "2026.12.11-5",
+  "notes": "Added native Twitch (AE) (Video Copilot twitch.aex port: Slide + RGB Split + Motion Blur, Scale, Light, Blur, Color) and S_Shake (AE) (Sapphire S_Shake.aex port: Amplitude, Frequency, Z Dist, X/Y/Tilt/Z Shake, Octaves 1..8, Persistence, Motion Blur, Wrap X/Y) to the AE Plugins category.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-5/com.alightcreative.motion.ipa",
+  "size": 127684834
 }
