@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.11-6",
-  "buildVersion": "919",
-  "notes": "Updated Drop Shadow (AE), Twitch (AE), and S_Shake (AE) XML shaders with exact disassembled math from Drop_Shadow.aex, twitch.aex, and sapphire_ae.dll (box blur sigma 0.5/2.71, jittered impulse knots, 160px Slide, 0.4 RGB split, 0.03 Scale, 0.25 1/(1+x) Light, 0.1 sin/cos sqrt(2) Blur, VC luma weights, and Sapphire x+shift -> rotate -> *z_dist + forward motion blur).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-6/com.alightcreative.motion.ipa",
-  "size": 127685215
+  "version": "2026.12.11-7",
+  "buildVersion": "920",
+  "notes": "Added native AE Plugins category thumbnail (BuiltinCategory/thumb/ic_category_thumbnail_aeplugins.png) wired in AlightMotionMods.dylib and matching effect thumbnail (BuiltinEffects/thumb/ae_plugins.webp) across all 5 AE Plugins (Deep Glow Fast, TimeSlice Fast, Drop Shadow, Twitch, S_Shake).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-7/com.alightcreative.motion.ipa",
+  "size": 127789390
 }
