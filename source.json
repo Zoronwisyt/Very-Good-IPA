@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.10-1",
-      "buildVersion": "2026.12.10-1",
-      "versionDate": "2026-12-10",
-      "versionDescription": "Increased playback responsiveness and Metal effect engine smoothness: coalesced AMCompositor preview requests + cancelAllPendingVideoCompositionRequests (exports untouched), expanded Metal command queue capacity (256), cached MTLComputePipelineState + MTLSamplerState, scaled private TBDR MTLHeap to 80 MB on 6 GB+ devices, unlocked 30-120 Hz ProMotion touch responsiveness during playback, and paused editor homepage poll timer during playback.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.10-1/AlightMotion_Modded.ipa",
-      "size": 127653212,
+      "version": "2026.12.11-2",
+      "buildVersion": "2026.12.11-2",
+      "versionDate": "2026-12-11",
+      "versionDescription": "Ported AE DeepGlowFast plugin (Deep Glow Fast) to native Metal GPU engine in Rock Motion: exact multi-scale RGBA16Float mip pyramid, inverse-square octave schedule, fused vertical-blur + accumulate compute passes, pooled MTLStorageModePrivate textures, Screen/Add blend, Threshold/Smooth, Gamma 2.222, Aspect Ratio/Angle, Chromatic Aberration, Tint (Multiply/Overlay/Soft Light), Dither, Glow Input view, Source Opacity, Unmult, and all 4 Edge Behaviours.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-2/AlightMotion_Modded.ipa",
+      "size": 127669224,
       "versions": [
+        {
+          "version": "2026.12.11-2",
+          "buildVersion": "2026.12.11-2",
+          "date": "2026-12-11T20:31:00-06:00",
+          "localizedDescription": "Ported AE DeepGlowFast plugin (Deep Glow Fast) to native Metal GPU engine in Rock Motion: exact multi-scale RGBA16Float mip pyramid, inverse-square octave schedule, fused vertical-blur + accumulate compute passes, pooled MTLStorageModePrivate textures, Screen/Add blend, Threshold/Smooth, Gamma 2.222, Aspect Ratio/Angle, Chromatic Aberration, Tint (Multiply/Overlay/Soft Light), Dither, Glow Input view, Source Opacity, Unmult, and all 4 Edge Behaviours.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-2/AlightMotion_Modded.ipa",
+          "size": 127669224
+        },
         {
           "version": "2026.12.10-1",
           "buildVersion": "2026.12.10-1",
