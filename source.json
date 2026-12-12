@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.12-1",
-      "buildVersion": "923",
+      "version": "2026.12.12-2",
+      "buildVersion": "924",
       "versionDate": "2026-12-12",
-      "versionDescription": "Ported CycoreFX HD CC Light Sweep (ae-cc-light-sweep.xml) and RE:Vision ReelSmart Motion Blur (ae-rsmb.xml + Module 30 Metal 5-level optical flow & motion blur engine) into AE Plugins.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-1/AlightMotion_Modded.ipa",
-      "size": 127882955,
+      "versionDescription": "Magic Bullet Looks 1:1 AE accuracy & UI overhaul: DXIL-matched math across all 39 tools (IEC sRGB/Linear pipeline, Kodak Cineon, 42 embedded AE .cube/.lbo 3D LUTs in 144x504 RGBA16F atlas), native Alight Motion dark-slate + emerald-green Looks Builder theme, 4-column tool grid, manual color editor (2D Hue/Sat bar, #RRGGBB hex input, iOS UIColorPickerViewController), and interactive graphical S-Curve editor.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-2/AlightMotion_Modded.ipa",
+      "size": 128090063,
       "versions": [
+        {
+          "version": "2026.12.12-2",
+          "buildVersion": "924",
+          "date": "2026-12-12T15:30:00-06:00",
+          "localizedDescription": "Magic Bullet Looks 1:1 AE accuracy & UI overhaul: DXIL-matched math across all 39 tools (IEC sRGB/Linear pipeline, Kodak Cineon, 42 embedded AE .cube/.lbo 3D LUTs in 144x504 RGBA16F atlas), native Alight Motion dark-slate + emerald-green Looks Builder theme, 4-column tool grid, manual color editor (2D Hue/Sat bar, #RRGGBB hex input, iOS UIColorPickerViewController), and interactive graphical S-Curve editor.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-2/AlightMotion_Modded.ipa",
+          "size": 128090063
+        },
         {
           "version": "2026.12.12-1",
           "buildVersion": "923",

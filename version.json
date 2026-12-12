@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.12-1",
-  "buildVersion": "923",
-  "notes": "Ported CycoreFX HD CC Light Sweep (ae-cc-light-sweep.xml: Center, Direction, Linear/Smooth/Sharp Shape, Width, Sweep/Edge Intensity, Edge Thickness, Light Color, Add/Composite/Cutout Reception) and RE:Vision ReelSmart Motion Blur (ae-rsmb.xml + Module 30 Metal 5-level coarse-to-fine optical flow & directional motion blur/sharpen engine) into AE Plugins.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-1/com.alightcreative.motion.ipa",
-  "size": 127882955
+  "version": "2026.12.12-2",
+  "buildVersion": "924",
+  "notes": "Magic Bullet Looks 1:1 AE accuracy & UI overhaul: DXIL-matched math across all 39 tools (IEC sRGB/Linear pipeline, Kodak Cineon, 42 embedded AE .cube/.lbo 3D LUTs in 144x504 RGBA16F atlas), native Alight Motion dark-slate + emerald-green Looks Builder theme, 4-column tool grid, manual color editor (2D Hue/Sat bar, #RRGGBB hex input, iOS UIColorPickerViewController), and interactive graphical S-Curve editor.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-2/com.alightcreative.motion.ipa",
+  "size": 128090063
 }
