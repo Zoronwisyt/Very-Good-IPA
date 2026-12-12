@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.11-8",
-  "buildVersion": "921",
-  "notes": "Organized Recently Used effects grid in Add Effect: centered 2-line titles aligned under thumbnails, no hyphenation, rounded native-bordered thumbnails; no size/layout changes",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-8/com.alightcreative.motion.ipa",
-  "size": 127791406
+  "version": "2026.12.11-9",
+  "buildVersion": "922",
+  "notes": "Ported Magic Bullet Looks (AE Plugins -> Magic Bullet Looks): native AE-style Look -> Edit... modal Looks Builder popup (Split/Full canvas preview, Look 1..32 slots, Hold-to-Compare, 12 presets + AE .rgx/.json import, Tool Chain reorder/bypass/reset) and Apple Silicon Metal engine covering all 39 Selective, Camera (incl. Haze/Flare), Color Correction, and Film tools.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-9/com.alightcreative.motion.ipa",
+  "size": 127868666
 }
