@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.11-7",
-  "buildVersion": "920",
-  "notes": "Added native AE Plugins category thumbnail (BuiltinCategory/thumb/ic_category_thumbnail_aeplugins.png) wired in AlightMotionMods.dylib and matching effect thumbnail (BuiltinEffects/thumb/ae_plugins.webp) across all 5 AE Plugins (Deep Glow Fast, TimeSlice Fast, Drop Shadow, Twitch, S_Shake).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-7/com.alightcreative.motion.ipa",
-  "size": 127789390
+  "version": "2026.12.11-8",
+  "buildVersion": "921",
+  "notes": "Organized Recently Used effects grid in Add Effect: centered 2-line titles aligned under thumbnails, no hyphenation, rounded native-bordered thumbnails; no size/layout changes",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-8/com.alightcreative.motion.ipa",
+  "size": 127791406
 }

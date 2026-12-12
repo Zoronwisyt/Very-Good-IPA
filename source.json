@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.11-7",
-      "buildVersion": "920",
+      "version": "2026.12.11-8",
+      "buildVersion": "921",
       "versionDate": "2026-12-11",
-      "versionDescription": "Added native AE Plugins category thumbnail (BuiltinCategory/thumb/ic_category_thumbnail_aeplugins.png) wired in AlightMotionMods.dylib and matching effect thumbnail (BuiltinEffects/thumb/ae_plugins.webp) across all 5 AE Plugins (Deep Glow Fast, TimeSlice Fast, Drop Shadow, Twitch, S_Shake).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-7/AlightMotion_Modded.ipa",
-      "size": 127789390,
+      "versionDescription": "Organized Recently Used effects grid in Add Effect: centered 2-line titles aligned under thumbnails, no hyphenation, rounded native-bordered thumbnails; no size/layout changes",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-8/AlightMotion_Modded.ipa",
+      "size": 127791406,
       "versions": [
+        {
+          "version": "2026.12.11-8",
+          "buildVersion": "921",
+          "date": "2026-12-11T22:38:00-06:00",
+          "localizedDescription": "Organized Recently Used effects grid in Add Effect: centered 2-line titles aligned under thumbnails, no hyphenation, rounded native-bordered thumbnails; no size/layout changes",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-8/AlightMotion_Modded.ipa",
+          "size": 127791406
+        },
         {
           "version": "2026.12.11-7",
           "buildVersion": "920",
