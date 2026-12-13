@@ -1,7 +1,7 @@
 {
   "version": "2026.12.13-2",
   "buildVersion": "929",
-  "notes": "Fixed Deep Glow Fast export crash: capped internal glow pyramid to 1920px, deferred pool return to MTLCommandBuffer completedHandler, fixed Metal read/write texture aliasing, and switched compute dispatch to dispatchThreadgroups.",
+  "notes": "Fixed Deep Glow Fast export crash and moved Export ETA label cleanly below progress percentage.",
   "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-2/AlightMotion_Modded.ipa",
-  "size": 128132651
+  "size": 128132530
 }
