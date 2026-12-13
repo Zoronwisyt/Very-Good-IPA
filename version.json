@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.12-3",
-  "buildVersion": "925",
-  "notes": "Ported CSpice Glitchify 1.0.0 (Glitchify_1.0.0.aex) 1:1 into AE Plugins -> Glitchify (AE) (ae-glitchify.xml + Module 31 Metal compute engine): dual-seed fBm Noise Engine, 12-tap Transform Wiggle, Channel Split (9 color spaces), Channel Scale (8 channels + sigmoidal/quantized steps), Color Glitch signed-byte wrapping shift, Pixel Sort/Streak, Glitch Slice, Glitch Block, Compression Dither (8x8 Bayer) & 8x8 DCT JPEG, and 9-channel Transition wipe.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-3/AlightMotion_Modded.ipa",
-  "size": 128112246
+  "version": "2026.12.12-4",
+  "buildVersion": "926",
+  "notes": "1:1 Video Copilot Twitch (AE) parity audit from twitch.aex disassembly: exact parameter bounds/defaults across 47 controls (Master 0..500%, Behaviour Ease In/Out/Border/Show Twitch Only/Seed/Randomize Min, Blur Tint/Holdout/Boost/Opacity/Transfer Mode/Lens Blur, Color Randomize + energy-preserving tint, Light 0.03x contrast curve, Scale Origin/Randomize 0.25x clamp, Slide Tendency/Spread/RGB Split/Motion Blur) and 3-pass GLSL pipeline.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-4/AlightMotion_Modded.ipa",
+  "size": 128115071
 }
