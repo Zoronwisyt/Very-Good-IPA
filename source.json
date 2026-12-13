@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.12-4",
-      "buildVersion": "926",
+      "version": "2026.12.12-5",
+      "buildVersion": "927",
       "versionDate": "2026-12-12",
-      "versionDescription": "1:1 Video Copilot Twitch (AE) parity audit from twitch.aex disassembly: exact parameter bounds/defaults across 47 controls and 3-pass GLSL pipeline.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-4/AlightMotion_Modded.ipa",
-      "size": 128115071,
+      "versionDescription": "Added AE-style Adjustment Layer, Linked Compositions (auto-sync across duplicates), and distinct Pre-Comp button in multi-layer selection bar.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-5/AlightMotion_Modded.ipa",
+      "size": 126130007,
       "versions": [
+        {
+          "version": "2026.12.12-5",
+          "buildVersion": "927",
+          "date": "2026-12-12T21:50:00-06:00",
+          "localizedDescription": "Added AE-style Adjustment Layer, Linked Compositions (auto-sync across duplicates), and distinct Pre-Comp button in multi-layer selection bar.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-5/AlightMotion_Modded.ipa",
+          "size": 126130007
+        },
         {
           "version": "2026.12.12-4",
           "buildVersion": "926",

@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.12-4",
-  "buildVersion": "926",
-  "notes": "1:1 Video Copilot Twitch (AE) parity audit from twitch.aex disassembly: exact parameter bounds/defaults across 47 controls (Master 0..500%, Behaviour Ease In/Out/Border/Show Twitch Only/Seed/Randomize Min, Blur Tint/Holdout/Boost/Opacity/Transfer Mode/Lens Blur, Color Randomize + energy-preserving tint, Light 0.03x contrast curve, Scale Origin/Randomize 0.25x clamp, Slide Tendency/Spread/RGB Split/Motion Blur) and 3-pass GLSL pipeline.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-4/AlightMotion_Modded.ipa",
-  "size": 128115071
+  "version": "2026.12.12-5",
+  "buildVersion": "927",
+  "notes": "Added AE-style Adjustment Layer, Linked Compositions (auto-sync across duplicates), and distinct Pre-Comp button in multi-layer selection bar.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-5/AlightMotion_Modded.ipa",
+  "size": 126130007
 }
