@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.13-1",
-  "buildVersion": "928",
-  "notes": "Added live Estimated Time Remaining (ETA) countdown on the video export screen.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-1/AlightMotion_Modded.ipa",
-  "size": 128132286
+  "version": "2026.12.13-2",
+  "buildVersion": "929",
+  "notes": "Fixed Deep Glow Fast export crash: capped internal glow pyramid to 1920px, deferred pool return to MTLCommandBuffer completedHandler, fixed Metal read/write texture aliasing, and switched compute dispatch to dispatchThreadgroups.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-2/AlightMotion_Modded.ipa",
+  "size": 128132651
 }
