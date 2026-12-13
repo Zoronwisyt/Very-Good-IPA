@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.13-2",
-      "buildVersion": "929",
+      "version": "2026.12.13-3",
+      "buildVersion": "930",
       "versionDate": "2026-12-13",
       "versionDescription": "Fixed Deep Glow Fast export crash and moved Export ETA label cleanly below progress percentage.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-2/AlightMotion_Modded.ipa",
-      "size": 128132530,
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-3/AlightMotion_Modded.ipa",
+      "size": 128132528,
       "versions": [
+        {
+          "version": "2026.12.13-3",
+          "buildVersion": "930",
+          "date": "2026-12-13T11:58:00-06:00",
+          "localizedDescription": "Fixed Deep Glow Fast export crash and moved Export ETA label cleanly below progress percentage.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-3/AlightMotion_Modded.ipa",
+          "size": 128132528
+        },
         {
           "version": "2026.12.13-2",
           "buildVersion": "929",

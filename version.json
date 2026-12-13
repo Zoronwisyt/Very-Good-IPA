@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.13-2",
-  "buildVersion": "929",
+  "version": "2026.12.13-3",
+  "buildVersion": "930",
   "notes": "Fixed Deep Glow Fast export crash and moved Export ETA label cleanly below progress percentage.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-2/AlightMotion_Modded.ipa",
-  "size": 128132530
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-3/AlightMotion_Modded.ipa",
+  "size": 128132528
 }
