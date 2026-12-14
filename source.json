@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.14-1",
-      "buildVersion": "932",
+      "version": "2026.12.14-2",
+      "buildVersion": "933",
       "versionDate": "2026-12-14",
-      "versionDescription": "Ported Plugin Everything Deep Glow.aex 1:1 into AE Plugins -> Deep Glow (deepglow.xml, 8-pass GLSL ES 1.00 pipeline with CA, smooth threshold, gamma 2.222222, aspect/angle, tint, dither, unmult), alongside Deep Glow Fast.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-1/AlightMotion_Modded.ipa",
-      "size": 128136591,
+      "versionDescription": "Fixed Deep Glow (deepglow.xml) UITableView crash on add/open (removed mismatched enableTargets causing inverted ClosedRange trap at 0x10067829c).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-2/AlightMotion_Modded.ipa",
+      "size": 128136568,
       "versions": [
+        {
+          "version": "2026.12.14-2",
+          "buildVersion": "933",
+          "date": "2026-12-14T17:20:00-06:00",
+          "localizedDescription": "Fixed Deep Glow (deepglow.xml) UITableView crash on add/open (removed mismatched enableTargets causing inverted ClosedRange trap at 0x10067829c).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-2/AlightMotion_Modded.ipa",
+          "size": 128136568
+        },
         {
           "version": "2026.12.14-1",
           "buildVersion": "932",
