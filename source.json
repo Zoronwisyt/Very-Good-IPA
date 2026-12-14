@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.13-3",
-      "buildVersion": "930",
+      "version": "2026.12.13-4",
+      "buildVersion": "931",
       "versionDate": "2026-12-13",
-      "versionDescription": "Fixed Deep Glow Fast export crash and moved Export ETA label cleanly below progress percentage.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-3/AlightMotion_Modded.ipa",
-      "size": 128132528,
+      "versionDescription": "Fixed 3D effect (Hollow Box, Flip Layer, etc.) pixel streaks at large scale or far X/Y/Z: bypassed pre-effect 2D viewport crop for layers with effects, added lossless clamp_to_zero + guarded perspective divides in Metal effect shaders, and updated 23 3D BuiltinEffects XMLs.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-4/AlightMotion_Modded.ipa",
+      "size": 128133215,
       "versions": [
+        {
+          "version": "2026.12.13-4",
+          "buildVersion": "931",
+          "date": "2026-12-13T18:08:00-06:00",
+          "localizedDescription": "Fixed 3D effect (Hollow Box, Flip Layer, etc.) pixel streaks at large scale or far X/Y/Z: bypassed pre-effect 2D viewport crop for layers with effects, added lossless clamp_to_zero + guarded perspective divides in Metal effect shaders, and updated 23 3D BuiltinEffects XMLs.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-4/AlightMotion_Modded.ipa",
+          "size": 128133215
+        },
         {
           "version": "2026.12.13-3",
           "buildVersion": "930",
