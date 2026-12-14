@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.13-4",
-  "buildVersion": "931",
-  "notes": "Fixed 3D effect (Hollow Box, Flip Layer, etc.) pixel streaks at large scale or far X/Y/Z: bypassed pre-effect 2D viewport crop for layers with effects, added lossless clamp_to_zero + guarded perspective divides in Metal effect shaders, and updated 23 3D BuiltinEffects XMLs.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-4/AlightMotion_Modded.ipa",
-  "size": 128133215
+  "version": "2026.12.14-1",
+  "buildVersion": "932",
+  "notes": "Ported Plugin Everything Deep Glow.aex 1:1 into AE Plugins -> Deep Glow (deepglow.xml, 8-pass GLSL ES 1.00 pipeline with CA, smooth threshold, gamma 2.222222, aspect/angle, tint, dither, unmult), alongside Deep Glow Fast.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-1/AlightMotion_Modded.ipa",
+  "size": 128136591
 }
