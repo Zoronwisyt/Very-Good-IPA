@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.14-3",
-      "buildVersion": "934",
+      "version": "2026.12.14-4",
+      "buildVersion": "935",
       "versionDate": "2026-12-14",
-      "versionDescription": "Fixed Hollow Box (s3d-hollowbox.xml) black cutoff spaces when moved far on X or Y axis: captured un-clipped layer texture in Metal encoder hook (bound at texture(1) via AMFixEffectShaderMSL) with visible-span fallback.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-3/AlightMotion_Modded.ipa",
-      "size": 128140198,
+      "versionDescription": "Reverted all 3D effects (Flip Layer, Hollow Box, Cube, Spherize, Page Curl, Tunnel, s3d-* shapes) back to their original stock XMLs and removed 3D shader/viewport-crop hooks.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-4/AlightMotion_Modded.ipa",
+      "size": 128126733,
       "versions": [
+        {
+          "version": "2026.12.14-4",
+          "buildVersion": "935",
+          "date": "2026-12-14T19:08:00-06:00",
+          "localizedDescription": "Reverted all 3D effects (Flip Layer, Hollow Box, Cube, Spherize, Page Curl, Tunnel, s3d-* shapes) back to their original stock XMLs and removed 3D shader/viewport-crop hooks.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-4/AlightMotion_Modded.ipa",
+          "size": 128126733
+        },
         {
           "version": "2026.12.14-3",
           "buildVersion": "934",
