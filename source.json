@@ -10,13 +10,21 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.14-2",
-      "buildVersion": "933",
+      "version": "2026.12.14-3",
+      "buildVersion": "934",
       "versionDate": "2026-12-14",
-      "versionDescription": "Fixed Deep Glow (deepglow.xml) UITableView crash on add/open (removed mismatched enableTargets causing inverted ClosedRange trap at 0x10067829c).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-2/AlightMotion_Modded.ipa",
-      "size": 128136568,
+      "versionDescription": "Fixed Hollow Box (s3d-hollowbox.xml) black cutoff spaces when moved far on X or Y axis: captured un-clipped layer texture in Metal encoder hook (bound at texture(1) via AMFixEffectShaderMSL) with visible-span fallback.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-3/AlightMotion_Modded.ipa",
+      "size": 128140198,
       "versions": [
+        {
+          "version": "2026.12.14-3",
+          "buildVersion": "934",
+          "date": "2026-12-14T18:36:00-06:00",
+          "localizedDescription": "Fixed Hollow Box (s3d-hollowbox.xml) black cutoff spaces when moved far on X or Y axis: captured un-clipped layer texture in Metal encoder hook (bound at texture(1) via AMFixEffectShaderMSL) with visible-span fallback.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-3/AlightMotion_Modded.ipa",
+          "size": 128140198
+        },
         {
           "version": "2026.12.14-2",
           "buildVersion": "933",
