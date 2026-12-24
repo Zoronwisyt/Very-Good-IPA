@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.24-2",
-  "buildVersion": "944",
-  "notes": "Fixed group exit time restoration: exiting a group or nested group now restores the exact millisecond timestamp where the playhead was before entering that group (supports nested groups, root jump, and stale-entry overwrite).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-2/AlightMotion_Modded.ipa",
-  "size": 128205899
+  "version": "2026.12.24-3",
+  "buildVersion": "945",
+  "notes": "Fixed group exit jumping to 0:00:00: replaced UI-VC enter/exit hooks with direct ProjectHolder enterNested/popNested/exitToRoot __TEXT code cave state (0x103539000), restored playerTime/constrainedPlayerTime/seekTime/constrainedSeekTime before delegates run, and broadcast time change to ProjectHolder delegates (+0x40) so timeline scroll, ruler, and preview snap to the exact saved timestamp.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-3/AlightMotion_Modded.ipa",
+  "size": 128205080
 }

@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "944",
+      "buildVersion": "945",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.24-2: Fixed group exit time restoration — exiting a group or nested group now restores the exact millisecond timestamp where the playhead was before entering it.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-2/AlightMotion_Modded.ipa",
-      "size": 128205899,
+      "versionDescription": "2026.12.24-3: Fixed group exit jumping to 0:00:00 — moved enter/exit timestamp capture into direct ProjectHolder __TEXT code caves (enterNested, popNested, exitToRoot), fixed playerTime offset, and broadcast restored time to all ProjectHolder delegates (+0x40).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-3/AlightMotion_Modded.ipa",
+      "size": 128205080,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "945",
+          "date": "2026-12-24T13:59:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.24-3: Fixed group exit jumping to 0:00:00 — moved enter/exit timestamp capture into direct ProjectHolder __TEXT code caves (enterNested, popNested, exitToRoot), fixed playerTime offset, and broadcast restored time to all ProjectHolder delegates (+0x40).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-3/AlightMotion_Modded.ipa",
+          "size": 128205080
+        },
         {
           "version": "6.2.60",
           "buildVersion": "944",
