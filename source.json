@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "943",
+      "buildVersion": "944",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.24-1: Fixed long-playback UI freeze and sustained playback lag (QoS tiering so UI touches preempt render queues, balanced GPU backpressure, periodic CVMetalTextureCache flush, 32 MB 4 GB heap tier, lockless KeyframeView fast-path).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-1/AlightMotion_Modded.ipa",
-      "size": 128204166,
+      "versionDescription": "2026.12.24-2: Fixed group exit time restoration — exiting a group or nested group now restores the exact millisecond timestamp where the playhead was before entering it.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-2/AlightMotion_Modded.ipa",
+      "size": 128205899,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "944",
+          "date": "2026-12-24T13:26:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.24-2: Fixed group exit time restoration — exiting a group or nested group now restores the exact millisecond timestamp where the playhead was before entering it.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-2/AlightMotion_Modded.ipa",
+          "size": 128205899
+        },
         {
           "version": "6.2.60",
           "buildVersion": "943",
