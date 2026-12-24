@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "937",
+      "buildVersion": "938",
       "versionDate": "2026-12-23",
-      "versionDescription": "2026.12.23-2: Added quick Copy & Paste Properties button next to Preview Quality with native popup UI for Color & Fill, Border & Shadow, Blending & Opacity, Move & Transform, and Effects (independent slots, undo/redo, live redraw).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-2/AlightMotion_Modded.ipa",
-      "size": 128162971,
+      "versionDescription": "2026.12.23-3: Fixed Copy & Paste Properties popup crash when opening with a layer selected (passed Swift metadata accessor pointers and used verified Optional<Element> copy/destroy helpers 0x100019a4c / 0x100019f70).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-3/AlightMotion_Modded.ipa",
+      "size": 128162901,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "938",
+          "date": "2026-12-23T21:40:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.23-3: Fixed Copy & Paste Properties popup crash when opening with a layer selected (passed Swift metadata accessor pointers and used verified Optional<Element> copy/destroy helpers 0x100019a4c / 0x100019f70).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-3/AlightMotion_Modded.ipa",
+          "size": 128162901
+        },
         {
           "version": "6.2.60",
           "buildVersion": "937",

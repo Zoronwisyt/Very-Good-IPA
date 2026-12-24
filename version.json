@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.23-2",
-  "buildVersion": "937",
-  "notes": "Added quick Copy & Paste Properties button next to Preview Quality with native popup UI for Color & Fill, Border & Shadow, Blending & Opacity, Move & Transform, and Effects (independent slots, undo/redo, live redraw).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-2/AlightMotion_Modded.ipa",
-  "size": 128162971
+  "version": "2026.12.23-3",
+  "buildVersion": "938",
+  "notes": "Fixed Copy & Paste Properties popup crash when opening with a layer selected (passed Swift metadata accessor pointers and used verified Optional<Element> copy/destroy helpers 0x100019a4c / 0x100019f70).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-3/AlightMotion_Modded.ipa",
+  "size": 128162901
 }
