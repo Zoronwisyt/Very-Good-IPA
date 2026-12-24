@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.23-7",
-  "buildVersion": "942",
-  "notes": "Fixed Align & Distribute Comp math to use project resolution canvas bounds [0, width] x [0, height] (with exportWidth/exportHeight fallback) instead of [-width/2, +width/2].",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-7/AlightMotion_Modded.ipa",
-  "size": 128203856
+  "version": "2026.12.24-1",
+  "buildVersion": "943",
+  "notes": "Fixed long-playback UI freeze and sustained playback lag: demoted 15 engine/render/media/export queues to userInitiated and 4 timeline thumbnail/waveform queues to utility (Main Thread UI stays highest priority), balanced GPU command queue (128) and commit threshold (2x), trimmed MCGSurfaceCache (8) and CVMetalTextureCache age (0.25s) with periodic flush every 60 preview frames, lowered 4 GB heap tier to 32 MB, and added lockless KeyframeView draw fast-path.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-1/AlightMotion_Modded.ipa",
+  "size": 128204166
 }
