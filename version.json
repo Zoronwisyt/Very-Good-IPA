@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.24-3",
-  "buildVersion": "945",
-  "notes": "Fixed group exit jumping to 0:00:00: replaced UI-VC enter/exit hooks with direct ProjectHolder enterNested/popNested/exitToRoot __TEXT code cave state (0x103539000), restored playerTime/constrainedPlayerTime/seekTime/constrainedSeekTime before delegates run, and broadcast time change to ProjectHolder delegates (+0x40) so timeline scroll, ruler, and preview snap to the exact saved timestamp.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-3/AlightMotion_Modded.ipa",
-  "size": 128205080
+  "version": "2026.12.24-4",
+  "buildVersion": "946",
+  "notes": "Fixed group exit preview still showing 0:00:00 while Play started at the saved timestamp: invalidated ScenePlayer cached lastSeekTimeMs (+0x80) before calling 0x10021c7dc, notified ProjectHolder delegates with state=0 so TimelineVC scrolls/updates cached currentTime, and re-seeked newly swapped AVPlayerItem in AMHook_replaceCurrentItem until ReadyToPlay.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-4/AlightMotion_Modded.ipa",
+  "size": 128206339
 }
