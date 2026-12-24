@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.14-4",
-  "buildVersion": "935",
-  "notes": "Reverted all 3D effects (Flip Layer, Hollow Box, Cube, Spherize, Page Curl, Tunnel, s3d-* shapes) back to their original stock XMLs and removed 3D shader/viewport-crop hooks.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-4/AlightMotion_Modded.ipa",
-  "size": 128126733
+  "version": "2026.12.23-1",
+  "buildVersion": "936",
+  "notes": "Fixed project-open crash (AMSwizzleMethod global UIViewController hook + strong holder swift_weakLoadStrong corruption) and fixed constant update loop (fresh dylib build check + SideStore 6.2.60/buildVersion alignment).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-1/AlightMotion_Modded.ipa",
+  "size": 128133908
 }

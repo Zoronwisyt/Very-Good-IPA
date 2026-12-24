@@ -10,472 +10,561 @@
       "developerName": "Zoronwisyt",
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
-      "version": "2026.12.14-4",
-      "buildVersion": "935",
-      "versionDate": "2026-12-14",
-      "versionDescription": "Reverted all 3D effects (Flip Layer, Hollow Box, Cube, Spherize, Page Curl, Tunnel, s3d-* shapes) back to their original stock XMLs and removed 3D shader/viewport-crop hooks.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-4/AlightMotion_Modded.ipa",
-      "size": 128126733,
+      "version": "6.2.60",
+      "buildVersion": "936",
+      "versionDate": "2026-12-23",
+      "versionDescription": "2026.12.23-1: Fixed project-open crash (AMSwizzleMethod global UIViewController hook + strong holder swift_weakLoadStrong corruption) and fixed constant update loop (fresh dylib build check + SideStore 6.2.60/buildVersion alignment).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-1/AlightMotion_Modded.ipa",
+      "size": 128133908,
       "versions": [
         {
-          "version": "2026.12.14-4",
+          "version": "6.2.60",
+          "buildVersion": "936",
+          "date": "2026-12-23T20:15:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.23-1: Fixed project-open crash (AMSwizzleMethod global UIViewController hook + strong holder swift_weakLoadStrong corruption) and fixed constant update loop (fresh dylib build check + SideStore 6.2.60/buildVersion alignment).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-1/AlightMotion_Modded.ipa",
+          "size": 128133908
+        },
+        {
+          "version": "6.2.60",
           "buildVersion": "935",
           "date": "2026-12-14T19:08:00-06:00",
-          "localizedDescription": "Reverted all 3D effects (Flip Layer, Hollow Box, Cube, Spherize, Page Curl, Tunnel, s3d-* shapes) back to their original stock XMLs and removed 3D shader/viewport-crop hooks.",
+          "localizedDescription": "2026.12.14-4: Reverted all 3D effects (Flip Layer, Hollow Box, Cube, Spherize, Page Curl, Tunnel, s3d-* shapes) back to their original stock XMLs and removed 3D shader/viewport-crop hooks.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-4/AlightMotion_Modded.ipa",
-          "size": 128126733
+          "size": 128126733,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.14-3",
+          "version": "6.2.60",
           "buildVersion": "934",
           "date": "2026-12-14T18:36:00-06:00",
-          "localizedDescription": "Fixed Hollow Box (s3d-hollowbox.xml) black cutoff spaces when moved far on X or Y axis: captured un-clipped layer texture in Metal encoder hook (bound at texture(1) via AMFixEffectShaderMSL) with visible-span fallback.",
+          "localizedDescription": "2026.12.14-3: Fixed Hollow Box (s3d-hollowbox.xml) black cutoff spaces when moved far on X or Y axis: captured un-clipped layer texture in Metal encoder hook (bound at texture(1) via AMFixEffectShaderMSL) with visible-span fallback.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-3/AlightMotion_Modded.ipa",
-          "size": 128140198
+          "size": 128140198,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.14-2",
+          "version": "6.2.60",
           "buildVersion": "933",
           "date": "2026-12-14T17:20:00-06:00",
-          "localizedDescription": "Fixed Deep Glow (deepglow.xml) UITableView crash on add/open (removed mismatched enableTargets causing inverted ClosedRange trap at 0x10067829c).",
+          "localizedDescription": "2026.12.14-2: Fixed Deep Glow (deepglow.xml) UITableView crash on add/open (removed mismatched enableTargets causing inverted ClosedRange trap at 0x10067829c).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-2/AlightMotion_Modded.ipa",
-          "size": 128136568
+          "size": 128136568,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.14-1",
+          "version": "6.2.60",
           "buildVersion": "932",
           "date": "2026-12-14T16:34:00-06:00",
-          "localizedDescription": "Ported Plugin Everything Deep Glow.aex 1:1 into AE Plugins -> Deep Glow (deepglow.xml, 8-pass GLSL ES 1.00 pipeline with CA, smooth threshold, gamma 2.222222, aspect/angle, tint, dither, unmult), alongside Deep Glow Fast.",
+          "localizedDescription": "2026.12.14-1: Ported Plugin Everything Deep Glow.aex 1:1 into AE Plugins -> Deep Glow (deepglow.xml, 8-pass GLSL ES 1.00 pipeline with CA, smooth threshold, gamma 2.222222, aspect/angle, tint, dither, unmult), alongside Deep Glow Fast.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.14-1/AlightMotion_Modded.ipa",
-          "size": 128136591
+          "size": 128136591,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.13-4",
+          "version": "6.2.60",
           "buildVersion": "931",
           "date": "2026-12-13T18:08:00-06:00",
-          "localizedDescription": "Fixed 3D effect (Hollow Box, Flip Layer, etc.) pixel streaks at large scale or far X/Y/Z: bypassed pre-effect 2D viewport crop for layers with effects, added lossless clamp_to_zero + guarded perspective divides in Metal effect shaders, and updated 23 3D BuiltinEffects XMLs.",
+          "localizedDescription": "2026.12.13-4: Fixed 3D effect (Hollow Box, Flip Layer, etc.) pixel streaks at large scale or far X/Y/Z: bypassed pre-effect 2D viewport crop for layers with effects, added lossless clamp_to_zero + guarded perspective divides in Metal effect shaders, and updated 23 3D BuiltinEffects XMLs.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-4/AlightMotion_Modded.ipa",
-          "size": 128133215
+          "size": 128133215,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.13-3",
+          "version": "6.2.60",
           "buildVersion": "930",
           "date": "2026-12-13T11:58:00-06:00",
-          "localizedDescription": "Fixed Deep Glow Fast export crash and moved Export ETA label cleanly below progress percentage.",
+          "localizedDescription": "2026.12.13-3: Fixed Deep Glow Fast export crash and moved Export ETA label cleanly below progress percentage.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-3/AlightMotion_Modded.ipa",
-          "size": 128132528
+          "size": 128132528,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.13-2",
+          "version": "6.2.60",
           "buildVersion": "929",
           "date": "2026-12-13T11:30:00-06:00",
-          "localizedDescription": "Fixed Deep Glow Fast export crash and moved Export ETA label cleanly below progress percentage.",
+          "localizedDescription": "2026.12.13-2: Fixed Deep Glow Fast export crash and moved Export ETA label cleanly below progress percentage.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-2/AlightMotion_Modded.ipa",
-          "size": 128132530
+          "size": 128132530,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.13-1",
+          "version": "6.2.60",
           "buildVersion": "928",
           "date": "2026-12-13T10:45:00-06:00",
-          "localizedDescription": "Added live Estimated Time Remaining (ETA) countdown on the video export screen.",
+          "localizedDescription": "2026.12.13-1: Added live Estimated Time Remaining (ETA) countdown on the video export screen.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.13-1/AlightMotion_Modded.ipa",
-          "size": 128132286
+          "size": 128132286,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.12-5",
+          "version": "6.2.60",
           "buildVersion": "927",
           "date": "2026-12-12T21:50:00-06:00",
-          "localizedDescription": "Added AE-style Adjustment Layer, Linked Compositions (auto-sync across duplicates), and distinct Pre-Comp button in multi-layer selection bar.",
+          "localizedDescription": "2026.12.12-5: Added AE-style Adjustment Layer, Linked Compositions (auto-sync across duplicates), and distinct Pre-Comp button in multi-layer selection bar.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-5/AlightMotion_Modded.ipa",
-          "size": 128125958
+          "size": 128125958,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.12-4",
+          "version": "6.2.60",
           "buildVersion": "926",
           "date": "2026-12-12T20:00:00-06:00",
-          "localizedDescription": "1:1 Video Copilot Twitch (AE) parity audit from twitch.aex disassembly: exact parameter bounds/defaults across 47 controls and 3-pass GLSL pipeline.",
+          "localizedDescription": "2026.12.12-4: 1:1 Video Copilot Twitch (AE) parity audit from twitch.aex disassembly: exact parameter bounds/defaults across 47 controls and 3-pass GLSL pipeline.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-4/AlightMotion_Modded.ipa",
-          "size": 128115071
+          "size": 128115071,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.12-3",
+          "version": "6.2.60",
           "buildVersion": "925",
           "date": "2026-12-12T19:30:00-06:00",
-          "localizedDescription": "Ported CSpice Glitchify 1.0.0 (Glitchify_1.0.0.aex) 1:1 into AE Plugins -> Glitchify (AE) (ae-glitchify.xml + Module 31 Metal compute engine): dual-seed fBm Noise Engine, 12-tap Transform Wiggle, Channel Split (9 color spaces), Channel Scale (8 channels + sigmoidal/quantized steps), Color Glitch signed-byte wrapping shift, Pixel Sort/Streak, Glitch Slice, Glitch Block, Compression Dither (8x8 Bayer) & 8x8 DCT JPEG, and 9-channel Transition wipe.",
+          "localizedDescription": "2026.12.12-3: Ported CSpice Glitchify 1.0.0 (Glitchify_1.0.0.aex) 1:1 into AE Plugins -> Glitchify (AE) (ae-glitchify.xml + Module 31 Metal compute engine): dual-seed fBm Noise Engine, 12-tap Transform Wiggle, Channel Split (9 color spaces), Channel Scale (8 channels + sigmoidal/quantized steps), Color Glitch signed-byte wrapping shift, Pixel Sort/Streak, Glitch Slice, Glitch Block, Compression Dither (8x8 Bayer) & 8x8 DCT JPEG, and 9-channel Transition wipe.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-3/AlightMotion_Modded.ipa",
-          "size": 128112246
+          "size": 128112246,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.12-2",
+          "version": "6.2.60",
           "buildVersion": "924",
           "date": "2026-12-12T15:30:00-06:00",
-          "localizedDescription": "Magic Bullet Looks 1:1 AE accuracy & UI overhaul: DXIL-matched math across all 39 tools (IEC sRGB/Linear pipeline, Kodak Cineon, 42 embedded AE .cube/.lbo 3D LUTs in 144x504 RGBA16F atlas), native Alight Motion dark-slate + emerald-green Looks Builder theme, 4-column tool grid, manual color editor (2D Hue/Sat bar, #RRGGBB hex input, iOS UIColorPickerViewController), and interactive graphical S-Curve editor.",
+          "localizedDescription": "2026.12.12-2: Magic Bullet Looks 1:1 AE accuracy & UI overhaul: DXIL-matched math across all 39 tools (IEC sRGB/Linear pipeline, Kodak Cineon, 42 embedded AE .cube/.lbo 3D LUTs in 144x504 RGBA16F atlas), native Alight Motion dark-slate + emerald-green Looks Builder theme, 4-column tool grid, manual color editor (2D Hue/Sat bar, #RRGGBB hex input, iOS UIColorPickerViewController), and interactive graphical S-Curve editor.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-2/AlightMotion_Modded.ipa",
-          "size": 128090063
+          "size": 128090063,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.12-1",
+          "version": "6.2.60",
           "buildVersion": "923",
           "date": "2026-12-12T13:02:00-06:00",
-          "localizedDescription": "Ported CycoreFX HD CC Light Sweep (ae-cc-light-sweep.xml) and RE:Vision ReelSmart Motion Blur (ae-rsmb.xml + Module 30 Metal 5-level optical flow & motion blur engine) into AE Plugins.",
+          "localizedDescription": "2026.12.12-1: Ported CycoreFX HD CC Light Sweep (ae-cc-light-sweep.xml) and RE:Vision ReelSmart Motion Blur (ae-rsmb.xml + Module 30 Metal 5-level optical flow & motion blur engine) into AE Plugins.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.12-1/AlightMotion_Modded.ipa",
-          "size": 127882955
+          "size": 127882955,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.11-9",
+          "version": "6.2.60",
           "buildVersion": "922",
           "date": "2026-12-11T23:46:00-06:00",
-          "localizedDescription": "Ported Magic Bullet Looks (AE Plugins -> Magic Bullet Looks): native AE-style Look -> Edit... modal Looks Builder popup (Split/Full canvas preview, Look 1..32 slots, Hold-to-Compare, 12 presets + AE .rgx/.json import, Tool Chain reorder/bypass/reset) and Apple Silicon Metal engine covering all 39 Selective, Camera (incl. Haze/Flare), Color Correction, and Film tools.",
+          "localizedDescription": "2026.12.11-9: Ported Magic Bullet Looks (AE Plugins -> Magic Bullet Looks): native AE-style Look -> Edit... modal Looks Builder popup (Split/Full canvas preview, Look 1..32 slots, Hold-to-Compare, 12 presets + AE .rgx/.json import, Tool Chain reorder/bypass/reset) and Apple Silicon Metal engine covering all 39 Selective, Camera (incl. Haze/Flare), Color Correction, and Film tools.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-9/AlightMotion_Modded.ipa",
-          "size": 127868666
+          "size": 127868666,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.11-8",
+          "version": "6.2.60",
           "buildVersion": "921",
           "date": "2026-12-11T22:38:00-06:00",
-          "localizedDescription": "Organized Recently Used effects grid in Add Effect: centered 2-line titles aligned under thumbnails, no hyphenation, rounded native-bordered thumbnails; no size/layout changes",
+          "localizedDescription": "2026.12.11-8: Organized Recently Used effects grid in Add Effect: centered 2-line titles aligned under thumbnails, no hyphenation, rounded native-bordered thumbnails; no size/layout changes",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-8/AlightMotion_Modded.ipa",
-          "size": 127791406
+          "size": 127791406,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.11-7",
+          "version": "6.2.60",
           "buildVersion": "920",
           "date": "2026-12-11T22:08:00-06:00",
-          "localizedDescription": "Added native AE Plugins category thumbnail (BuiltinCategory/thumb/ic_category_thumbnail_aeplugins.png) wired in AlightMotionMods.dylib and matching effect thumbnail (BuiltinEffects/thumb/ae_plugins.webp) across all 5 AE Plugins (Deep Glow Fast, TimeSlice Fast, Drop Shadow, Twitch, S_Shake).",
+          "localizedDescription": "2026.12.11-7: Added native AE Plugins category thumbnail (BuiltinCategory/thumb/ic_category_thumbnail_aeplugins.png) wired in AlightMotionMods.dylib and matching effect thumbnail (BuiltinEffects/thumb/ae_plugins.webp) across all 5 AE Plugins (Deep Glow Fast, TimeSlice Fast, Drop Shadow, Twitch, S_Shake).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-7/AlightMotion_Modded.ipa",
-          "size": 127789390
+          "size": 127789390,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.11-6",
+          "version": "6.2.60",
           "buildVersion": "919",
           "date": "2026-12-11T21:45:00-06:00",
-          "localizedDescription": "Updated Drop Shadow (AE), Twitch (AE), and S_Shake (AE) XML shaders with exact disassembled math from Drop_Shadow.aex, twitch.aex, and sapphire_ae.dll (box blur sigma 0.5/2.71, jittered impulse knots, 160px Slide, 0.4 RGB split, 0.03 Scale, 0.25 1/(1+x) Light, 0.1 sin/cos sqrt(2) Blur, VC luma weights, and Sapphire x+shift -> rotate -> *z_dist + forward motion blur).",
+          "localizedDescription": "2026.12.11-6: Updated Drop Shadow (AE), Twitch (AE), and S_Shake (AE) XML shaders with exact disassembled math from Drop_Shadow.aex, twitch.aex, and sapphire_ae.dll (box blur sigma 0.5/2.71, jittered impulse knots, 160px Slide, 0.4 RGB split, 0.03 Scale, 0.25 1/(1+x) Light, 0.1 sin/cos sqrt(2) Blur, VC luma weights, and Sapphire x+shift -> rotate -> *z_dist + forward motion blur).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-6/AlightMotion_Modded.ipa",
-          "size": 127685215
+          "size": 127685215,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.11-5",
-          "buildVersion": "2026.12.11-5",
+          "version": "6.2.60",
+          "buildVersion": "906.43",
           "date": "2026-12-11T21:29:00-06:00",
-          "localizedDescription": "Added native Twitch (AE) (Video Copilot twitch.aex port: Slide + RGB Split + Motion Blur, Scale, Light, Blur, Color) and S_Shake (AE) (Sapphire S_Shake.aex port: Amplitude, Frequency, Z Dist, X/Y/Tilt/Z Shake, Octaves 1..8, Persistence, Motion Blur, Wrap X/Y) to the AE Plugins category.",
+          "localizedDescription": "2026.12.11-5: Added native Twitch (AE) (Video Copilot twitch.aex port: Slide + RGB Split + Motion Blur, Scale, Light, Blur, Color) and S_Shake (AE) (Sapphire S_Shake.aex port: Amplitude, Frequency, Z Dist, X/Y/Tilt/Z Shake, Octaves 1..8, Persistence, Motion Blur, Wrap X/Y) to the AE Plugins category.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-5/AlightMotion_Modded.ipa",
-          "size": 127684834
+          "size": 127684834,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.11-4",
-          "buildVersion": "2026.12.11-2",
+          "version": "6.2.60",
+          "buildVersion": "906.42",
           "date": "2026-12-11T20:31:00-06:00",
-          "localizedDescription": "Ported AE DeepGlowFast plugin (Deep Glow Fast) to native Metal GPU engine in Rock Motion: exact multi-scale RGBA16Float mip pyramid, inverse-square octave schedule, fused vertical-blur + accumulate compute passes, pooled MTLStorageModePrivate textures, Screen/Add blend, Threshold/Smooth, Gamma 2.222, Aspect Ratio/Angle, Chromatic Aberration, Tint (Multiply/Overlay/Soft Light), Dither, Glow Input view, Source Opacity, Unmult, and all 4 Edge Behaviours.",
+          "localizedDescription": "2026.12.11-4: Ported AE DeepGlowFast plugin (Deep Glow Fast) to native Metal GPU engine in Rock Motion: exact multi-scale RGBA16Float mip pyramid, inverse-square octave schedule, fused vertical-blur + accumulate compute passes, pooled MTLStorageModePrivate textures, Screen/Add blend, Threshold/Smooth, Gamma 2.222, Aspect Ratio/Angle, Chromatic Aberration, Tint (Multiply/Overlay/Soft Light), Dither, Glow Input view, Source Opacity, Unmult, and all 4 Edge Behaviours.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.11-2/AlightMotion_Modded.ipa",
-          "size": 127669224
+          "size": 127669224,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.10-1",
-          "buildVersion": "2026.12.10-1",
+          "version": "6.2.60",
+          "buildVersion": "906.41",
           "date": "2026-12-10T19:00:00-06:00",
-          "localizedDescription": "Increased playback responsiveness and Metal effect engine smoothness: coalesced AMCompositor preview requests + cancelAllPendingVideoCompositionRequests (exports untouched), expanded Metal command queue capacity (256), cached MTLComputePipelineState + MTLSamplerState, scaled private TBDR MTLHeap to 80 MB on 6 GB+ devices, unlocked 30-120 Hz ProMotion touch responsiveness during playback, and paused editor homepage poll timer during playback.",
+          "localizedDescription": "2026.12.10-1: Increased playback responsiveness and Metal effect engine smoothness: coalesced AMCompositor preview requests + cancelAllPendingVideoCompositionRequests (exports untouched), expanded Metal command queue capacity (256), cached MTLComputePipelineState + MTLSamplerState, scaled private TBDR MTLHeap to 80 MB on 6 GB+ devices, unlocked 30-120 Hz ProMotion touch responsiveness during playback, and paused editor homepage poll timer during playback.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.10-1/AlightMotion_Modded.ipa",
-          "size": 127653212
+          "size": 127653212,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.05-7",
-          "buildVersion": "2026.12.05-7",
+          "version": "6.2.60",
+          "buildVersion": "906.40",
           "date": "2026-12-05T22:56:00-06:00",
-          "localizedDescription": "Fixed AVAssetWriter 'Cannot Encode Media' during cut-video Real-ESRGAN upscaling: enforced strict monotonic non-negative video/audio PTS from trimmed AVMutableComposition, switched >2048px outputs to HEVC with VideoToolbox auto profile level, and normalized audio to 48kHz with explicit Mono/Stereo AudioChannelLayout.",
+          "localizedDescription": "2026.12.05-7: Fixed AVAssetWriter 'Cannot Encode Media' during cut-video Real-ESRGAN upscaling: enforced strict monotonic non-negative video/audio PTS from trimmed AVMutableComposition, switched >2048px outputs to HEVC with VideoToolbox auto profile level, and normalized audio to 48kHz with explicit Mono/Stereo AudioChannelLayout.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-7/AlightMotion_Modded.ipa",
-          "size": 127649213
+          "size": 127649213,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.05-6",
-          "buildVersion": "2026.12.05-6",
+          "version": "6.2.60",
+          "buildVersion": "906.39",
           "date": "2026-12-05T22:50:00-06:00",
-          "localizedDescription": "Added iOS-optimized Real-ESRGAN Anime 6B cut-video upscaler: upscales only the active trimmed/cut video segment (inTime..outTime/endTime) with audio preserved, reusable CoreML MLMultiArray workspace, direct Float32/FP16 pointer loops, vImage Lanczos scaling, anime duplicate-frame skip, thermal-safe IOSurface pooling, live cancel/ETA, and Replace Cut / New Layer apply.",
+          "localizedDescription": "2026.12.05-6: Added iOS-optimized Real-ESRGAN Anime 6B cut-video upscaler: upscales only the active trimmed/cut video segment (inTime..outTime/endTime) with audio preserved, reusable CoreML MLMultiArray workspace, direct Float32/FP16 pointer loops, vImage Lanczos scaling, anime duplicate-frame skip, thermal-safe IOSurface pooling, live cancel/ETA, and Replace Cut / New Layer apply.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-6/AlightMotion_Modded.ipa",
-          "size": 127648960
+          "size": 127648960,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.05-5",
-          "buildVersion": "2026.12.05-5",
+          "version": "6.2.60",
+          "buildVersion": "906.38",
           "date": "2026-12-05T22:32:00-06:00",
-          "localizedDescription": "Fixed link-import download/encode hang (single shared serial queue for AVAssetReader/Writer, disabled slow moov rewrite, added live download progress) and restored com.alightcreative.motion.ipa release asset for SideStore.",
+          "localizedDescription": "2026.12.05-5: Fixed link-import download/encode hang (single shared serial queue for AVAssetReader/Writer, disabled slow moov rewrite, added live download progress) and restored com.alightcreative.motion.ipa release asset for SideStore.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-5/AlightMotion_Modded.ipa",
-          "size": 127627697
+          "size": 127627697,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.05-4",
-          "buildVersion": "2026.12.05-4",
+          "version": "6.2.60",
+          "buildVersion": "906.37",
           "date": "2026-12-05T22:18:00-06:00",
-          "localizedDescription": "Upgraded YouTube/TikTok link import quality (4K/2160p High cap, HEVC/H.264 highest-bitrate & FPS stream selection) and added a configurable Video Bitrate slider up to 50 Mbps with hardware H.264 encoding.",
+          "localizedDescription": "2026.12.05-4: Upgraded YouTube/TikTok link import quality (4K/2160p High cap, HEVC/H.264 highest-bitrate & FPS stream selection) and added a configurable Video Bitrate slider up to 50 Mbps with hardware H.264 encoding.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-4/AlightMotion_Modded.ipa",
-          "size": 127625911
+          "size": 127625911,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.05-3",
-          "buildVersion": "2026.12.05-3",
+          "version": "6.2.60",
+          "buildVersion": "906.36",
           "date": "2026-12-05T21:59:10-06:00",
-          "localizedDescription": "Restored exact original 3-top / 4-bottom EditingPanelVC old GUI grid via gOrigEditingPanelSizeForItem and floated the mod-tab arrow pill cleanly above the bottom panel.",
+          "localizedDescription": "2026.12.05-3: Restored exact original 3-top / 4-bottom EditingPanelVC old GUI grid via gOrigEditingPanelSizeForItem and floated the mod-tab arrow pill cleanly above the bottom panel.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-3/AlightMotion_Modded.ipa",
-          "size": 127430994
+          "size": 127430994,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.05-2",
-          "buildVersion": "2026.12.05-2",
+          "version": "6.2.60",
+          "buildVersion": "906.35",
           "date": "2026-12-05T21:48:30-06:00",
-          "localizedDescription": "Fixed AMReadHolderSelectedIds crash (0x8030000000000010 ldr x25,[x24,#0x10] when kind==1 rawVal is tagged/non-heap pointer).",
+          "localizedDescription": "2026.12.05-2: Fixed AMReadHolderSelectedIds crash (0x8030000000000010 ldr x25,[x24,#0x10] when kind==1 rawVal is tagged/non-heap pointer).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-2/AlightMotion_Modded.ipa",
-          "size": 127429661
+          "size": 127429661,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.05-1",
-          "buildVersion": "2026.12.05-1",
+          "version": "6.2.60",
+          "buildVersion": "906.34",
           "date": "2026-12-05T21:42:00-06:00",
-          "localizedDescription": "Fixed AMLoadInspectorHolder crash and restored EditingPanelVC old GUI full-width layout with a compact top-right arrow pill.",
+          "localizedDescription": "2026.12.05-1: Fixed AMLoadInspectorHolder crash and restored EditingPanelVC old GUI full-width layout with a compact top-right arrow pill.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.05-1/AlightMotion_Modded.ipa",
-          "size": 127429070
+          "size": 127429070,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.12.01-4",
+          "version": "6.2.60",
           "date": "2026-12-01",
-          "localizedDescription": "Reverted Alight Motion GUI colors back to the original homepage colors, and moved all extra layer-selection mod buttons (Puppet, Upscale, Remove BG, Scene Cuts / Auto Beats) onto a second tab in the same layer panel section switched via a native arrow button (and left/right swipe).",
+          "localizedDescription": "2026.12.01-4: Reverted Alight Motion GUI colors back to the original homepage colors, and moved all extra layer-selection mod buttons (Puppet, Upscale, Remove BG, Scene Cuts / Auto Beats) onto a second tab in the same layer panel section switched via a native arrow button (and left/right swipe).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-4/AlightMotion_Modded.ipa",
-          "size": 127615296
+          "size": 127615296,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.33"
         },
         {
-          "version": "2026.12.01-3",
+          "version": "6.2.60",
           "date": "2026-12-01",
-          "localizedDescription": "Added native Layer Panel buttons for AI Anime Upscale (Real-ESRGAN x4plus_anime_6B FP16 CoreML, seamless tiled 2x/4x with alpha preservation & Replace/New Layer modes) and AI Remove BG (BiRefNet-Lite 1024 + ISNet-Anime 1024 + Apple Vision fallback + automatic B&W Manga Panel ink-edge paper cleanup & white-halo decontamination) that extracts the exact current frame and creates a matching background-free cutout layer.",
+          "localizedDescription": "2026.12.01-3: Added native Layer Panel buttons for AI Anime Upscale (Real-ESRGAN x4plus_anime_6B FP16 CoreML, seamless tiled 2x/4x with alpha preservation & Replace/New Layer modes) and AI Remove BG (BiRefNet-Lite 1024 + ISNet-Anime 1024 + Apple Vision fallback + automatic B&W Manga Panel ink-edge paper cleanup & white-halo decontamination) that extracts the exact current frame and creates a matching background-free cutout layer.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-3/AlightMotion_Modded.ipa",
-          "size": 127612852
+          "size": 127612852,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.32"
         },
         {
-          "version": "2026.12.01-2",
+          "version": "6.2.60",
           "date": "2026-12-01",
-          "localizedDescription": "Deep lossless Metal & engine smoothness optimization (zero XML effect edits, 100% export parity): routed GPU effect scratch textures off linear MCGSurfaceCache/CGBitmapContext into TBDR MTLStorageModePrivate + lossless compression + automatic MTLHeap sub-allocation, upgraded MTKTextureLoader image uploads to GPU-private tiled memory, added lossless MTLFunction + MTLRenderPipelineState caching, promoted 13 more engine/renderer/media/export/thumbnail DispatchQueues from unspecified to userInteractive/userInitiated, removed 2 more per-pass RPD colorAttachments[0] ObjC/ARC roundtrips, added memory-pressure CVMetalTextureCacheFlush, enabled dynamic ProMotion 120Hz editing / 60Hz playback pacing (CADisableMinimumFrameDurationOnPhone=true), and eliminated main-thread mod hook overhead inside the editor.",
+          "localizedDescription": "2026.12.01-2: Deep lossless Metal & engine smoothness optimization (zero XML effect edits, 100% export parity): routed GPU effect scratch textures off linear MCGSurfaceCache/CGBitmapContext into TBDR MTLStorageModePrivate + lossless compression + automatic MTLHeap sub-allocation, upgraded MTKTextureLoader image uploads to GPU-private tiled memory, added lossless MTLFunction + MTLRenderPipelineState caching, promoted 13 more engine/renderer/media/export/thumbnail DispatchQueues from unspecified to userInteractive/userInitiated, removed 2 more per-pass RPD colorAttachments[0] ObjC/ARC roundtrips, added memory-pressure CVMetalTextureCacheFlush, enabled dynamic ProMotion 120Hz editing / 60Hz playback pacing (CADisableMinimumFrameDurationOnPhone=true), and eliminated main-thread mod hook overhead inside the editor.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-2/AlightMotion_Modded.ipa",
-          "size": 127554067
+          "size": 127554067,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.31"
         },
         {
-          "version": "2026.12.01-1",
+          "version": "6.2.60",
           "date": "2026-12-01",
-          "localizedDescription": "Added hold-down Preview Quality menu with Manual (Full, 1/2, 1/3, 1/4) and live Adaptive Resolution (real-time frame-latency scaling with paused Full restore; exports stay 1:1 Full), plus replaced the white Alight Motion homepage GUI with a neutral grey theme.",
+          "localizedDescription": "2026.12.01-1: Added hold-down Preview Quality menu with Manual (Full, 1/2, 1/3, 1/4) and live Adaptive Resolution (real-time frame-latency scaling with paused Full restore; exports stay 1:1 Full), plus replaced the white Alight Motion homepage GUI with a neutral grey theme.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.01-1/AlightMotion_Modded.ipa",
-          "size": 127545955
+          "size": 127545955,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.30"
         },
         {
-          "version": "2026.11.30-4",
+          "version": "6.2.60",
           "date": "2026-11-30",
-          "localizedDescription": "Fixed Full preview quality lag vs stock Alight Motion while preserving 1:1 export parity (zero XML edits): scoped AMRenderer overdraw patch (0x0048DF58/0x0048DFEC/0x02F182C0) to negative-Z layers only to eliminate 9x pixel blowup on Tiles and 1.44x on Blur/Glow, raised accumulatedWeight waitUntilCompleted threshold 4x (0x001F5858), stopped 1.0s AVPlayerItem compositor over-buffering, removed 48Hz Serious thermal DisplayLink judder cap, kept Full locked at 1x + sRGB parity, and added atomic fast-paths to AMNotifyCompositorRequestFinished and AMHook_mtlSetFragmentBytes.",
+          "localizedDescription": "2026.11.30-4: Fixed Full preview quality lag vs stock Alight Motion while preserving 1:1 export parity (zero XML edits): scoped AMRenderer overdraw patch (0x0048DF58/0x0048DFEC/0x02F182C0) to negative-Z layers only to eliminate 9x pixel blowup on Tiles and 1.44x on Blur/Glow, raised accumulatedWeight waitUntilCompleted threshold 4x (0x001F5858), stopped 1.0s AVPlayerItem compositor over-buffering, removed 48Hz Serious thermal DisplayLink judder cap, kept Full locked at 1x + sRGB parity, and added atomic fast-paths to AMNotifyCompositorRequestFinished and AMHook_mtlSetFragmentBytes.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-4/AlightMotion_Modded.ipa",
-          "size": 127538198
+          "size": 127538198,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.29"
         },
         {
-          "version": "2026.11.30-3",
+          "version": "6.2.60",
           "date": "2026-11-30",
-          "localizedDescription": "Removed Time Remapping and Optical Flow completely from Alight Motion (Metal optical flow engine, After Effects time remap graph/keyframe/audio/group engine, Speed Control UI switchers, undo/redo overrides, and group time-remap binary code cave).",
+          "localizedDescription": "2026.11.30-3: Removed Time Remapping and Optical Flow completely from Alight Motion (Metal optical flow engine, After Effects time remap graph/keyframe/audio/group engine, Speed Control UI switchers, undo/redo overrides, and group time-remap binary code cave).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-3/AlightMotion_Modded.ipa",
-          "size": 127538087
+          "size": 127538087,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.28"
         },
         {
-          "version": "2026.11.30-2",
+          "version": "6.2.60",
           "date": "2026-11-30",
-          "localizedDescription": "Optimized preview playback engine without editing XML effects or export paths: P-core DispatchQoS pinning, 1.0s CVMetalTextureCache lifetime, 12-slot MCGSurfaceCache, 7 redundant RPD colorAttachment0/clear skips, lossless MTLLibrary shader cache, preview AVPlayer buffer/resolution tuning, and ProMotion/thermal CADisplayLink pacing.",
+          "localizedDescription": "2026.11.30-2: Optimized preview playback engine without editing XML effects or export paths: P-core DispatchQoS pinning, 1.0s CVMetalTextureCache lifetime, 12-slot MCGSurfaceCache, 7 redundant RPD colorAttachment0/clear skips, lossless MTLLibrary shader cache, preview AVPlayer buffer/resolution tuning, and ProMotion/thermal CADisplayLink pacing.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-2/AlightMotion_Modded.ipa",
-          "size": 127609380
+          "size": 127609380,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.27"
         },
         {
-          "version": "2026.11.30-1",
+          "version": "6.2.60",
           "date": "2026-11-30",
-          "localizedDescription": "Set max video export bitrate to 75.0 Mbps across all codecs (H.264/AVC and H.265/HEVC) and all resolutions.",
+          "localizedDescription": "2026.11.30-1: Set max video export bitrate to 75.0 Mbps across all codecs (H.264/AVC and H.265/HEVC) and all resolutions.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.30-1/AlightMotion_Modded.ipa",
-          "size": 252836676
+          "size": 252836676,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.26"
         },
         {
-          "version": "2026.11.29-23",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Fixed SceneComp.swift SIGTRAP crash (0x10021cdd4) when player.currentItem.customVideoCompositor is temporarily nil during seek, and fixed copied/pasted video layers resetting to the start of the source video due to stale trackID segments and loose TimeRemap assetKey matching.",
+          "localizedDescription": "2026.11.29-23: Fixed SceneComp.swift SIGTRAP crash (0x10021cdd4) when player.currentItem.customVideoCompositor is temporarily nil during seek, and fixed copied/pasted video layers resetting to the start of the source video due to stale trackID segments and loose TimeRemap assetKey matching.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-23/AlightMotion_Modded.ipa",
-          "size": 127604045
+          "size": 127604045,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.25"
         },
         {
-          "version": "2026.11.29-22",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Reverted all shader and engine performance optimizations (28 3D BuiltinEffects XMLs, Metal MSL template/fastMath/RPD/cache/QoS binary patches, and runtime shader cache & iPhone engine perf hooks) back to stock Alight Motion, while keeping the Preview Quality option.",
+          "localizedDescription": "2026.11.29-22: Reverted all shader and engine performance optimizations (28 3D BuiltinEffects XMLs, Metal MSL template/fastMath/RPD/cache/QoS binary patches, and runtime shader cache & iPhone engine perf hooks) back to stock Alight Motion, while keeping the Preview Quality option.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-22/AlightMotion_Modded.ipa",
-          "size": 127603931
+          "size": 127603931,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.24"
         },
         {
-          "version": "2026.11.29-21",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Reverted all video export modifications (background export, Live Activity widget, export color/duration hooks, and 100 Mbps bitrate patch) back to Alight Motion's default export code.",
+          "localizedDescription": "2026.11.29-21: Reverted all video export modifications (background export, Live Activity widget, export color/duration hooks, and 100 Mbps bitrate patch) back to Alight Motion's default export code.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-21/AlightMotion_Modded.ipa",
-          "size": 252856049
+          "size": 252856049,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.23"
         },
         {
-          "version": "2026.11.29-20",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Wired AMForceImmediatePreviewRedraw (mutableCopy videoComposition + distinct live seek) and 25ms per-keystroke debounce so linked text layers update live in the preview as letters are typed or removed.",
+          "localizedDescription": "2026.11.29-20: Wired AMForceImmediatePreviewRedraw (mutableCopy videoComposition + distinct live seek) and 25ms per-keystroke debounce so linked text layers update live in the preview as letters are typed or removed.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-20/AlightMotion_Modded.ipa",
-          "size": 127729753
+          "size": 127729753,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.22"
         },
         {
-          "version": "2026.11.29-19",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Triggered native per-peer render-node rebuild (temporary selection + performEdit) during text-parent sync so linked text layers update in real time without exiting the project.",
+          "localizedDescription": "2026.11.29-19: Triggered native per-peer render-node rebuild (temporary selection + performEdit) during text-parent sync so linked text layers update in real time without exiting the project.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-19/AlightMotion_Modded.ipa",
-          "size": 127729788
+          "size": 127729788,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.21"
         },
         {
-          "version": "2026.11.29-18",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Forced immediate preview canvas redraw via AMPuppetSeekHolderToTimeMs after text-parent sync so updated text appears live without manual scrubbing.",
+          "localizedDescription": "2026.11.29-18: Forced immediate preview canvas redraw via AMPuppetSeekHolderToTimeMs after text-parent sync so updated text appears live without manual scrubbing.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-18/AlightMotion_Modded.ipa",
-          "size": 127729741
+          "size": 127729741,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.20"
         },
         {
-          "version": "2026.11.29-17",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Matched EditTextPanelVC exact swift_bridgeObjectRetain/Release direct 16-byte StyledText.text assignment for text-parent sync.",
+          "localizedDescription": "2026.11.29-17: Matched EditTextPanelVC exact swift_bridgeObjectRetain/Release direct 16-byte StyledText.text assignment for text-parent sync.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-17/AlightMotion_Modded.ipa",
-          "size": 127729721
+          "size": 127729721,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.19"
         },
         {
-          "version": "2026.11.29-16",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Fixed compositor text-cache invalidation on text-parent sync by assigning a strictly greater unique modificationSerial when syncing StyledText.text.",
+          "localizedDescription": "2026.11.29-16: Fixed compositor text-cache invalidation on text-parent sync by assigning a strictly greater unique modificationSerial when syncing StyledText.text.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-16/AlightMotion_Modded.ipa",
-          "size": 127729712
+          "size": 127729712,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.18"
         },
         {
-          "version": "2026.11.29-15",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Fixed live text-parent syncing by removing broken String Foundation bridge gate, syncing StyledText.text + SceneElement.label directly via Swift String VWT, and hooking post-commit EditTextPanelVC/EditNavPanelVC callbacks.",
+          "localizedDescription": "2026.11.29-15: Fixed live text-parent syncing by removing broken String Foundation bridge gate, syncing StyledText.text + SceneElement.label directly via Swift String VWT, and hooking post-commit EditTextPanelVC/EditNavPanelVC callbacks.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-15/AlightMotion_Modded.ipa",
-          "size": 127729572
+          "size": 127729572,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.17"
         },
         {
-          "version": "2026.11.29-14",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Hooked iPhone top-right nav bar (EditNavPanelVC / parenButton) so the native Text Sync Parent button appears directly beside the Parent button when selecting a text layer.",
+          "localizedDescription": "2026.11.29-14: Hooked iPhone top-right nav bar (EditNavPanelVC / parenButton) so the native Text Sync Parent button appears directly beside the Parent button when selecting a text layer.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-14/AlightMotion_Modded.ipa",
-          "size": 127729052
+          "size": 127729052,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.16"
         },
         {
-          "version": "2026.11.29-13",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Fixed top-right Text Sync Parent button visibility/placement next to native Parent button on text layers and ensured bidirectional text sync.",
+          "localizedDescription": "2026.11.29-13: Fixed top-right Text Sync Parent button visibility/placement next to native Parent button on text layers and ensured bidirectional text sync.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-13/AlightMotion_Modded.ipa",
-          "size": 127728728
+          "size": 127728728,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.15"
         },
         {
-          "version": "2026.11.29-12",
+          "version": "6.2.60",
           "date": "2026-11-29",
-          "localizedDescription": "Added native top-right Text Sync Parent button for text layers: text-parented layers stay identical whenever any linked text is edited.",
+          "localizedDescription": "2026.11.29-12: Added native top-right Text Sync Parent button for text layers: text-parented layers stay identical whenever any linked text is edited.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-12/AlightMotion_Modded.ipa",
-          "size": 127728871
+          "size": 127728871,
+          "minOSVersion": "14.4",
+          "buildVersion": "906.14"
         },
         {
-          "version": "2026.11.29-11",
-          "buildVersion": "2026.11.29-11",
+          "version": "6.2.60",
+          "buildVersion": "906.13",
           "date": "2026-11-29T12:40:00-06:00",
-          "localizedDescription": "Restyle Speed | Time Remap header switcher to match Alight Motion's native EditSpeedControlPanelVC & AMSegmentedControl design (dark inset #191B27 track, 6pt/4.5pt concentric corners, #3B3F54 active pill, #EFEFF4/#8C8E93 SF UI text, no harsh border).",
+          "localizedDescription": "2026.11.29-11: Restyle Speed | Time Remap header switcher to match Alight Motion's native EditSpeedControlPanelVC & AMSegmentedControl design (dark inset #191B27 track, 6pt/4.5pt concentric corners, #3B3F54 active pill, #EFEFF4/#8C8E93 SF UI text, no harsh border).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-11/AlightMotion_Modded.ipa",
-          "size": 127720228
+          "size": 127720228,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-10",
-          "buildVersion": "2026.11.29-10",
+          "version": "6.2.60",
+          "buildVersion": "906.12",
           "date": "2026-11-29T12:24:00-06:00",
-          "localizedDescription": "Fix video flashes in Optical Flow & Time Remapping: propagate exact Rec.709/sRGB CVBuffer color attachments onto synthesized/remapped frames, return decoded BGRA frame directly on exact-frame hits, clamp clip start/end boundaries, and enable alwaysCopiesSampleData.",
+          "localizedDescription": "2026.11.29-10: Fix video flashes in Optical Flow & Time Remapping: propagate exact Rec.709/sRGB CVBuffer color attachments onto synthesized/remapped frames, return decoded BGRA frame directly on exact-frame hits, clamp clip start/end boundaries, and enable alwaysCopiesSampleData.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-10/AlightMotion_Modded.ipa",
-          "size": 127722424
+          "size": 127722424,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-9",
-          "buildVersion": "2026.11.29-9",
+          "version": "6.2.60",
+          "buildVersion": "906.11",
           "date": "2026-11-29T12:15:00-06:00",
-          "localizedDescription": "Polish Speed | Time Remap header switcher: replace oversized iOS UISegmentedControl with a crisp 24pt flat native pill centered cleanly inside the Speed Control header bar.",
+          "localizedDescription": "2026.11.29-9: Polish Speed | Time Remap header switcher: replace oversized iOS UISegmentedControl with a crisp 24pt flat native pill centered cleanly inside the Speed Control header bar.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-9/AlightMotion_Modded.ipa",
-          "size": 127722483
+          "size": 127722483,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-8",
-          "buildVersion": "2026.11.29-8",
+          "version": "6.2.60",
+          "buildVersion": "906.10",
           "date": "2026-11-29T11:55:00-06:00",
-          "localizedDescription": "Unlock Speed Control on Group layers (patch 0x6D4D00) so Time Remapping and Optical Flow work directly on Groups as well as video layers.",
+          "localizedDescription": "2026.11.29-8: Unlock Speed Control on Group layers (patch 0x6D4D00) so Time Remapping and Optical Flow work directly on Groups as well as video layers.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-8/AlightMotion_Modded.ipa",
-          "size": 127721218
+          "size": 127721218,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-7",
-          "buildVersion": "2026.11.29-7",
+          "version": "6.2.60",
+          "buildVersion": "906.9",
           "date": "2026-11-29T11:45:00-06:00",
-          "localizedDescription": "Full-dock native-style Time Remap Graph Editor (larger graph, 5 vector curve presets, white circular Bezier handles), clean header Speed|Time Remap switcher without overlapping Speed Control, and native Undo/Redo support for Time Remapping.",
+          "localizedDescription": "2026.11.29-7: Full-dock native-style Time Remap Graph Editor (larger graph, 5 vector curve presets, white circular Bezier handles), clean header Speed|Time Remap switcher without overlapping Speed Control, and native Undo/Redo support for Time Remapping.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-7/AlightMotion_Modded.ipa",
-          "size": 127721230
+          "size": 127721230,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-6",
-          "buildVersion": "2026.11.29-6",
+          "version": "6.2.60",
+          "buildVersion": "906.8",
           "date": "2026-11-29T11:33:00-06:00",
-          "localizedDescription": "Add After Effects-style Time Remapping with interactive Cubic Bezier Value Graph inside Speed Control for video and grouped layers: fixed layer length, draggable keyframes (Comp Time X / Source Time Y) and Bezier handles, slow/fast/S-curve ramps, freeze frames, reverse playback, piecewise varispeed audio sync, and seamless Optical Flow integration.",
+          "localizedDescription": "2026.11.29-6: Add After Effects-style Time Remapping with interactive Cubic Bezier Value Graph inside Speed Control for video and grouped layers: fixed layer length, draggable keyframes (Comp Time X / Source Time Y) and Bezier handles, slow/fast/S-curve ramps, freeze frames, reverse playback, piecewise varispeed audio sync, and seamless Optical Flow integration.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-6/AlightMotion_Modded.ipa",
-          "size": 127712326
+          "size": 127712326,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-5",
-          "buildVersion": "2026.11.29-5",
+          "version": "6.2.60",
+          "buildVersion": "906.7",
           "date": "2026-11-29T01:21:00-06:00",
-          "localizedDescription": "Fix Optical Flow Speed Control GUI layout and touch response: place compact Flow: ON/OFF pill and Low|Med|High selector inline beside 1.00x inside EditSpeedVC.view instead of overflowing containerStackView.",
+          "localizedDescription": "2026.11.29-5: Fix Optical Flow Speed Control GUI layout and touch response: place compact Flow: ON/OFF pill and Low|Med|High selector inline beside 1.00x inside EditSpeedVC.view instead of overflowing containerStackView.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-5/AlightMotion_Modded.ipa",
-          "size": 127675554
+          "size": 127675554,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-4",
-          "buildVersion": "2026.11.29-4",
+          "version": "6.2.60",
+          "buildVersion": "906.6",
           "date": "2026-11-29T01:12:00-06:00",
-          "localizedDescription": "Add Metal GPU Optical Flow in Speed Control (videos & groups only): per-video/group On/Off toggle and 3 smoothness/accuracy presets (Low, Medium, High) powered by pyramidal Lucas-Kanade bidirectional Metal compute shaders.",
+          "localizedDescription": "2026.11.29-4: Add Metal GPU Optical Flow in Speed Control (videos & groups only): per-video/group On/Off toggle and 3 smoothness/accuracy presets (Low, Medium, High) powered by pyramidal Lucas-Kanade bidirectional Metal compute shaders.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-4/AlightMotion_Modded.ipa",
-          "size": 127676473
+          "size": 127676473,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-3",
-          "buildVersion": "2026.11.29-3",
+          "version": "6.2.60",
+          "buildVersion": "906.5",
           "date": "2026-11-29T00:46:00-06:00",
-          "localizedDescription": "Fix Scene Cuts card not appearing next to Puppet on video layers: read SceneElement.fillVideo (elMeta+0x30) instead of audio-only src (elMeta+0x44).",
+          "localizedDescription": "2026.11.29-3: Fix Scene Cuts card not appearing next to Puppet on video layers: read SceneElement.fillVideo (elMeta+0x30) instead of audio-only src (elMeta+0x44).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-3/AlightMotion_Modded.ipa",
-          "size": 127647429
+          "size": 127647429,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-2",
-          "buildVersion": "2026.11.29-2",
+          "version": "6.2.60",
+          "buildVersion": "906.4",
           "date": "2026-11-29T00:40:00-06:00",
-          "localizedDescription": "Fix Scene Cuts card visibility on video layers (remove elType == 2/3 restriction and probe video source URL for all non-audio layers).",
+          "localizedDescription": "2026.11.29-2: Fix Scene Cuts card visibility on video layers (remove elType == 2/3 restriction and probe video source URL for all non-audio layers).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-2/AlightMotion_Modded.ipa",
-          "size": 127648238
+          "size": 127648238,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.29-1",
-          "buildVersion": "2026.11.29-1",
+          "version": "6.2.60",
+          "buildVersion": "906.3",
           "date": "2026-11-29T00:26:00-06:00",
-          "localizedDescription": "Add Flippy v5 ClipCutNet v3 Scene Cuts automatic scene-change bookmarks for video layers, plus smooth preview-identical sRGB export parity (prevents preview divisor leak into exports, tags export RGB buffers pre-YUV, enforces offline HighAutoLevel + 1s GOP + monotonic PTS guard + snapped exact frame duration).",
+          "localizedDescription": "2026.11.29-1: Add Flippy v5 ClipCutNet v3 Scene Cuts automatic scene-change bookmarks for video layers, plus smooth preview-identical sRGB export parity (prevents preview divisor leak into exports, tags export RGB buffers pre-YUV, enforces offline HighAutoLevel + 1s GOP + monotonic PTS guard + snapped exact frame duration).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.29-1/AlightMotion_Modded.ipa",
-          "size": 127648215
+          "size": 127648215,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.28-21",
-          "buildVersion": "2026.11.28-21",
+          "version": "6.2.60",
+          "buildVersion": "906.2",
           "date": "2026-11-28T23:40:00-06:00",
-          "localizedDescription": "Fix Tiles (tile.xml) & Hex Tile (hextile.xml) black gap when layer is moved off-screen: auto-detect missing overdraw pixels and seamlessly wrap tiling across the visible rendered span (preserving Mirror, Offset, Crop, Angle, and Z perspective).",
+          "localizedDescription": "2026.11.28-21: Fix Tiles (tile.xml) & Hex Tile (hextile.xml) black gap when layer is moved off-screen: auto-detect missing overdraw pixels and seamlessly wrap tiling across the visible rendered span (preserving Mirror, Offset, Crop, Angle, and Z perspective).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-21/AlightMotion_Modded.ipa",
-          "size": 127610334
+          "size": 127610334,
+          "minOSVersion": "14.4"
         },
         {
-          "version": "2026.11.28-19",
-          "buildVersion": "2026.11.28-19",
+          "version": "6.2.60",
+          "buildVersion": "906.1",
           "date": "2026-11-28T20:51:00-06:00",
-          "localizedDescription": "Multiplayer: added in-project Get Media button for host & peers, plus host-controlled Instant (~80ms) vs 1s Delay sync toggle for performance.",
+          "localizedDescription": "2026.11.28-19: Multiplayer: added in-project Get Media button for host & peers, plus host-controlled Instant (~80ms) vs 1s Delay sync toggle for performance.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.11.28-19/AlightMotion_Modded.ipa",
-          "size": 127592305
+          "size": 127592305,
+          "minOSVersion": "14.4"
         },
         {
           "version": "6.2.60",
