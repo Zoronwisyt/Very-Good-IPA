@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.23-1",
-  "buildVersion": "936",
-  "notes": "Fixed project-open crash (AMSwizzleMethod global UIViewController hook + strong holder swift_weakLoadStrong corruption) and fixed constant update loop (fresh dylib build check + SideStore 6.2.60/buildVersion alignment).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-1/AlightMotion_Modded.ipa",
-  "size": 128133908
+  "version": "2026.12.23-2",
+  "buildVersion": "937",
+  "notes": "Added quick Copy & Paste Properties button next to Preview Quality with native popup UI for Color & Fill, Border & Shadow, Blending & Opacity, Move & Transform, and Effects (independent slots, undo/redo, live redraw).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-2/AlightMotion_Modded.ipa",
+  "size": 128162971
 }
