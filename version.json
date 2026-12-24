@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.23-5",
-  "buildVersion": "940",
-  "notes": "Upgraded Copy & Paste popup to 3 native tabs (Style | Align | Markers): After Effects Align & Distribute (Selection/Comp), Marker Mass Duplicate (Every Marker & Alternating A/B + Fit Gap), and Mass Ungroup (Keep Length).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-5/AlightMotion_Modded.ipa",
-  "size": 128202465
+  "version": "2026.12.23-6",
+  "buildVersion": "941",
+  "notes": "Fixed tab overlap in Copy & Paste / Align / Markers popup when switching tabs or duplicate patterns (replaced UIStackView hidden toggling with single-child clipped host containers).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-6/AlightMotion_Modded.ipa",
+  "size": 128203929
 }

@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "940",
+      "buildVersion": "941",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.23-5: Upgraded Copy & Paste popup to 3 native tabs (Style | Align | Markers): After Effects Align & Distribute (Selection/Comp), Marker Mass Duplicate (Every Marker & Alternating A/B + Fit Gap), and Mass Ungroup (Keep Length).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-5/AlightMotion_Modded.ipa",
-      "size": 128202465,
+      "versionDescription": "2026.12.23-6: Fixed tab overlap in Copy & Paste / Align / Markers popup when switching tabs or duplicate patterns (replaced UIStackView hidden toggling with single-child clipped host containers).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-6/AlightMotion_Modded.ipa",
+      "size": 128203929,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "941",
+          "date": "2026-12-24T11:08:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.23-6: Fixed tab overlap in Copy & Paste / Align / Markers popup when switching tabs or duplicate patterns (replaced UIStackView hidden toggling with single-child clipped host containers).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-6/AlightMotion_Modded.ipa",
+          "size": 128203929
+        },
         {
           "version": "6.2.60",
           "buildVersion": "940",
