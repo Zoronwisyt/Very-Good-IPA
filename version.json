@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.23-4",
-  "buildVersion": "939",
-  "notes": "Removed the multiplayer button from the editor preview toolbar.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-4/AlightMotion_Modded.ipa",
-  "size": 128162034
+  "version": "2026.12.23-5",
+  "buildVersion": "940",
+  "notes": "Upgraded Copy & Paste popup to 3 native tabs (Style | Align | Markers): After Effects Align & Distribute (Selection/Comp), Marker Mass Duplicate (Every Marker & Alternating A/B + Fit Gap), and Mass Ungroup (Keep Length).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-5/AlightMotion_Modded.ipa",
+  "size": 128202465
 }

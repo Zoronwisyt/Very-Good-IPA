@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "939",
-      "versionDate": "2026-12-23",
-      "versionDescription": "2026.12.23-4: Removed the multiplayer button from the editor preview toolbar.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-4/AlightMotion_Modded.ipa",
-      "size": 128162034,
+      "buildVersion": "940",
+      "versionDate": "2026-12-24",
+      "versionDescription": "2026.12.23-5: Upgraded Copy & Paste popup to 3 native tabs (Style | Align | Markers): After Effects Align & Distribute (Selection/Comp), Marker Mass Duplicate (Every Marker & Alternating A/B + Fit Gap), and Mass Ungroup (Keep Length).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-5/AlightMotion_Modded.ipa",
+      "size": 128202465,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "940",
+          "date": "2026-12-24T10:35:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.23-5: Upgraded Copy & Paste popup to 3 native tabs (Style | Align | Markers): After Effects Align & Distribute (Selection/Comp), Marker Mass Duplicate (Every Marker & Alternating A/B + Fit Gap), and Mass Ungroup (Keep Length).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-5/AlightMotion_Modded.ipa",
+          "size": 128202465
+        },
         {
           "version": "6.2.60",
           "buildVersion": "939",
