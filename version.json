@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.23-6",
-  "buildVersion": "941",
-  "notes": "Fixed tab overlap in Copy & Paste / Align / Markers popup when switching tabs or duplicate patterns (replaced UIStackView hidden toggling with single-child clipped host containers).",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-6/AlightMotion_Modded.ipa",
-  "size": 128203929
+  "version": "2026.12.23-7",
+  "buildVersion": "942",
+  "notes": "Fixed Align & Distribute Comp math to use project resolution canvas bounds [0, width] x [0, height] (with exportWidth/exportHeight fallback) instead of [-width/2, +width/2].",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.23-7/AlightMotion_Modded.ipa",
+  "size": 128203856
 }
