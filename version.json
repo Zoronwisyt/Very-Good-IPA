@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.24-6",
-  "buildVersion": "948",
-  "notes": "Added on-device lazy MTLBinaryArchive disk cache (Library/Caches/AMShaderArchive.metallib, stamped per build+OS, 128 MB cap, atomic debounced serialize), project-scoped async shader prewarming (Library/Caches/AMProjectShaders/<projectUUID>.plist on ProjectEditVC open with RAM/thermal/LPM guards and O(1) RAM cache dedup), and a FigCraft-designed non-intrusive click-through prewarm progress bar HUD inside ProjectEditVC.view.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-6/AlightMotion_Modded.ipa",
-  "size": 128236049
+  "version": "2026.12.24-7",
+  "buildVersion": "949",
+  "notes": "Fixed playback UI freeze where timeline bar stopped and taps locked up while video/audio kept playing (removed re-entrant sceneRenderQueue compositor queueing, removed illegal MTLPurgeableStateEmpty on active MTLHeaps, reverted 4 timeline DispatchQueue.sync utility QoS patches + 2x accumulatedWeight, capped 4 GB devices to 96 CBs & 48 MB scratch heaps, debounced memory-pressure purges, synced gAMInProjectEditor immediately). Upgraded non-intrusive effects loading HUD to clearly show live compiles, archive prewarming, and warm RAM cache status. Added Files-visible daily LOGS/YYYY-MM-DD/ folder logging everything + background Main-Thread Hang Watchdog & crash/exception logger.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-7/AlightMotion_Modded.ipa",
+  "size": 128255542
 }

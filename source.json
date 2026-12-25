@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "948",
+      "buildVersion": "949",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.24-6: Added on-device lazy MTLBinaryArchive disk cache (AMShaderArchive.metallib), project-scoped async shader prewarming on project open (with RAM/thermal/LPM guards and O(1) RAM dedup), and a FigCraft-designed non-intrusive click-through prewarm progress bar HUD.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-6/AlightMotion_Modded.ipa",
-      "size": 128236049,
+      "versionDescription": "2026.12.24-7: Fixed playback UI freeze (removed re-entrant compositor queueing & illegal active MTLHeap purge, reverted 4 timeline sync QoS patches + 2x accumulatedWeight, tighter 4 GB command/heap limits, debounced memory pressure), upgraded live effects loading HUD (live compiles, prewarm & cached states), and added daily Files-visible LOGS/YYYY-MM-DD/ folder with Main-Thread Hang Watchdog & crash logger.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-7/AlightMotion_Modded.ipa",
+      "size": 128255542,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "949",
+          "date": "2026-12-24T20:30:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.24-7: Fixed playback UI freeze (removed re-entrant compositor queueing & illegal active MTLHeap purge, reverted 4 timeline sync QoS patches + 2x accumulatedWeight, tighter 4 GB command/heap limits, debounced memory pressure), upgraded live effects loading HUD (live compiles, prewarm & cached states), and added daily Files-visible LOGS/YYYY-MM-DD/ folder with Main-Thread Hang Watchdog & crash logger.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-7/AlightMotion_Modded.ipa",
+          "size": 128255542
+        },
         {
           "version": "6.2.60",
           "buildVersion": "948",
