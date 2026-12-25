@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "957",
+      "buildVersion": "958",
       "versionDate": "2026-12-25",
-      "versionDescription": "2026.12.25-3: Add Flip Layer+ (flip-plus.xml, com.alightcreative.effects.flip_plus) under 3D: 5x overdraw margin (maxOverdraw=1.0) and expandable Border Expand parameter (0.25-5.0, default 1.0) so rotation, pivot, and Z-distance are not clipped to the layer mask border.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.25-3/AlightMotion_Modded.ipa",
-      "size": 128276206,
+      "versionDescription": "2026.12.25-4: Homepage GUI exact-math & native transition fix (audited from Main.storyboardc + FigCraft): match native 30x30 settingButton/accountButton diameter and centerY (safeTop+28pt, 0pt vertical delta), mirror-symmetric 8pt/8pt/13pt horizontal spacing (6.5pt on 375pt iPhones, zero logo collision), attach top-bar buttons inside MainVC.topBar and folder views inside MainVC.mainView below topBar so everything slides at 120fps with Settings drawer and tucks cleanly under topBar on scroll, hook MainVC.viewDidLayoutSubviews/viewWillAppear: + ProjectsVC.scrollViewDidScroll: for 0ms layout/scroll sync, and add smooth fade/spring transitions + tactile press states.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.25-4/AlightMotion_Modded.ipa",
+      "size": 128282831,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "958",
+          "date": "2026-12-25T17:12:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.25-4: Homepage GUI exact-math & native transition fix (audited from Main.storyboardc + FigCraft): match native 30x30 settingButton/accountButton diameter and centerY (safeTop+28pt, 0pt vertical delta), mirror-symmetric 8pt/8pt/13pt horizontal spacing (6.5pt on 375pt iPhones, zero logo collision), attach top-bar buttons inside MainVC.topBar and folder views inside MainVC.mainView below topBar so everything slides at 120fps with Settings drawer and tucks cleanly under topBar on scroll, hook MainVC.viewDidLayoutSubviews/viewWillAppear: + ProjectsVC.scrollViewDidScroll: for 0ms layout/scroll sync, and add smooth fade/spring transitions + tactile press states.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.25-4/AlightMotion_Modded.ipa",
+          "size": 128282831
+        },
         {
           "version": "6.2.60",
           "buildVersion": "957",
