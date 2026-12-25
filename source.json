@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "953",
+      "buildVersion": "954",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.24-11: Added FigCraft-designed Home Page Tweaks / Safe Mode toggle (sliders icon next to Backup Vault; amber power icon when in Safe Mode). Disabling tweaks skips all runtime swizzles, Metal hooks, CADisplayLink pacing, timers, and overlays after restart; re-enable anytime from the same button.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-11/AlightMotion_Modded.ipa",
-      "size": 128259453,
+      "versionDescription": "2026.12.24-12: Applied lag fixes 1 and 2: GPU-backpressure Adaptive Resolution (normalized inter-frame delivery delta against target frameDuration) + preview decode resolution cap via AMCurrentEffectivePreviewDivisor(), and persistent MTLBinaryArchive across mod updates (stamped by CFBundleShortVersionString|OS|device instead of kAMModBuildVersion) + newest-manifest shader prewarm fallback for new projects (capped at 32 PSOs, never pollutes new project manifest).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-12/AlightMotion_Modded.ipa",
+      "size": 128264064,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "954",
+          "date": "2026-12-24T23:41:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.24-12: Applied lag fixes 1 and 2: GPU-backpressure Adaptive Resolution (normalized inter-frame delivery delta against target frameDuration) + preview decode resolution cap via AMCurrentEffectivePreviewDivisor(), and persistent MTLBinaryArchive across mod updates (stamped by CFBundleShortVersionString|OS|device instead of kAMModBuildVersion) + newest-manifest shader prewarm fallback for new projects (capped at 32 PSOs, never pollutes new project manifest).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-12/AlightMotion_Modded.ipa",
+          "size": 128264064
+        },
         {
           "version": "6.2.60",
           "buildVersion": "953",
