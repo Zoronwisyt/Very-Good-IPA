@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "951",
+      "buildVersion": "952",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.24-9: Removed alightmotion and com.alightcreative.motion URL schemes from Info.plist CFBundleURLTypes so tapped Alight Motion / alight.link / Firebase Dynamic Links open the regular App Store Alight Motion app instead of the sideloaded IPA.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-9/AlightMotion_Modded.ipa",
-      "size": 128255534,
+      "versionDescription": "2026.12.24-10: Applied 6.2.63 preview/export optimizations: zero-copy IOSurface+MetalCompatibility pixel buffer attrs on AMCompositor, lazy Metal encoder/Puppet hooks (zero hot-path swizzle when unused), removed 30-frame CVMetalTextureCache flush, double shader SHA-256, WriteCombined/command-queue overrides, raised MTLHeap scratch fit (7/8, 32 MB overflow trigger), restored stock tile.xml/hextile.xml overdraw & lazy off-screen fallback, and synced Info.plist CFBundleVersion with version.json/source.json to prevent post-update prompt loops.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-10/AlightMotion_Modded.ipa",
+      "size": 128254109,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "952",
+          "date": "2026-12-24T22:00:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.24-10: Applied 6.2.63 preview/export optimizations: zero-copy IOSurface+MetalCompatibility pixel buffer attrs on AMCompositor, lazy Metal encoder/Puppet hooks (zero hot-path swizzle when unused), removed 30-frame CVMetalTextureCache flush, double shader SHA-256, WriteCombined/command-queue overrides, raised MTLHeap scratch fit (7/8, 32 MB overflow trigger), restored stock tile.xml/hextile.xml overdraw & lazy off-screen fallback, and synced Info.plist CFBundleVersion with version.json/source.json to prevent post-update prompt loops.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-10/AlightMotion_Modded.ipa",
+          "size": 128254109
+        },
         {
           "version": "6.2.60",
           "buildVersion": "951",
