@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.24-5",
-  "buildVersion": "947",
-  "notes": "Fixed playback freezes on demanding / high-layer-count sections without touching XML effects: removed illegal finishCancelledRequest calls from active playback queue (strict FIFO + 4.0s watchdog), replaced NSCache shader/pipeline caches with persistent AMBoundedEngineCache (no mid-playback recompilation), upgraded scratch MTLHeap to a 3-slot overflow pool, bumped MTLCommandQueue maxCommandBufferCount 128->192, added lock-free 64-bit bloom filter for custom shader PSO lookups, and added GPU-latency-aware adaptive resolution with severe-spike stepdown.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-5/AlightMotion_Modded.ipa",
-  "size": 128209141
+  "version": "2026.12.24-6",
+  "buildVersion": "948",
+  "notes": "Added on-device lazy MTLBinaryArchive disk cache (Library/Caches/AMShaderArchive.metallib, stamped per build+OS, 128 MB cap, atomic debounced serialize), project-scoped async shader prewarming (Library/Caches/AMProjectShaders/<projectUUID>.plist on ProjectEditVC open with RAM/thermal/LPM guards and O(1) RAM cache dedup), and a FigCraft-designed non-intrusive click-through prewarm progress bar HUD inside ProjectEditVC.view.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-6/AlightMotion_Modded.ipa",
+  "size": 128236049
 }

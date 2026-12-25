@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "947",
+      "buildVersion": "948",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.24-5: Fixed playback freezes on demanding / high-layer-count sections without touching XML effects — strict FIFO compositor queue (no illegal finishCancelledRequest), persistent shader/pipeline caches, 3-slot MTLHeap scratch pool, 192 command queue headroom, lock-free PSO bloom filter, and GPU-latency-aware adaptive resolution.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-5/AlightMotion_Modded.ipa",
-      "size": 128209141,
+      "versionDescription": "2026.12.24-6: Added on-device lazy MTLBinaryArchive disk cache (AMShaderArchive.metallib), project-scoped async shader prewarming on project open (with RAM/thermal/LPM guards and O(1) RAM dedup), and a FigCraft-designed non-intrusive click-through prewarm progress bar HUD.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-6/AlightMotion_Modded.ipa",
+      "size": 128236049,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "948",
+          "date": "2026-12-24T19:45:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.24-6: Added on-device lazy MTLBinaryArchive disk cache (AMShaderArchive.metallib), project-scoped async shader prewarming on project open (with RAM/thermal/LPM guards and O(1) RAM dedup), and a FigCraft-designed non-intrusive click-through prewarm progress bar HUD.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-6/AlightMotion_Modded.ipa",
+          "size": 128236049
+        },
         {
           "version": "6.2.60",
           "buildVersion": "947",
