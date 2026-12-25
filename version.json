@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.25-1",
-  "buildVersion": "955",
-  "notes": "Metal Engine v2 rewrite for low-memory device stability (zero XML effect changes): RAM-tiered engine budgets (UltraLow/Low/High), live os_proc_available_memory() governor with hysteresis & preview floor protection (exports stay Full), true O(1) LRU shader/PSO/compute/sampler caches, dynamic MCGSurfaceCache.maxSize scaling, crash-proof MTLCommandQueue/commandBuffer recovery, OOM-recovering MTLHeap/MTLTexture allocator, detachable MTLBinaryArchive under critical pressure, Glitchify pool purge, per-frame @autoreleasepool, and idle/export memory hygiene.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.25-1/AlightMotion_Modded.ipa",
-  "size": 128276017
+  "version": "2026.12.25-2",
+  "buildVersion": "956",
+  "notes": "Fix TextParent real-time live preview sync: keep os_unfair_lock-protected snapshot for async SceneComp.compAsync replay, invalidate Scene.boundsCache identically to native edits, and invalidate AMRenderer frontBackCache/selectedLayerCache keys before the next preview render.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.25-2/AlightMotion_Modded.ipa",
+  "size": 128275858
 }
