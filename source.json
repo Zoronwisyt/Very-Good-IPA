@@ -11,18 +11,27 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "950",
+      "buildVersion": "951",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.24-8: Fixed the two biggest playback preview lag differences vs stock Alight Motion — scoped 0x02F182C0 overdraw cave to pos.z < 0 only (68 B, eliminates 4x-9x pixel blowup on 2D Tiles/Hex Tile/AE/DeepGlow/MBLooks/TimeSliceFast layers) and enabled Adaptive Resolution preview by default (with migration from legacy Manual Full default).",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-8/AlightMotion_Modded.ipa",
-      "size": 128255594,
+      "versionDescription": "2026.12.24-9: Removed alightmotion and com.alightcreative.motion URL schemes from Info.plist CFBundleURLTypes so tapped Alight Motion / alight.link / Firebase Dynamic Links open the regular App Store Alight Motion app instead of the sideloaded IPA.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-9/AlightMotion_Modded.ipa",
+      "size": 128255534,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "951",
+          "date": "2026-12-24T21:18:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.24-9: Removed alightmotion and com.alightcreative.motion URL schemes from Info.plist CFBundleURLTypes so tapped Alight Motion / alight.link / Firebase Dynamic Links open the regular App Store Alight Motion app instead of the sideloaded IPA.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-9/AlightMotion_Modded.ipa",
+          "size": 128255534
+        },
         {
           "version": "6.2.60",
           "buildVersion": "950",
           "date": "2026-12-24T20:55:00-06:00",
           "minOSVersion": "14.4",
-          "localizedDescription": "2026.12.24-8: Fixed the two biggest playback preview lag differences vs stock Alight Motion — scoped 0x02F182C0 overdraw cave to pos.z < 0 only (68 B, eliminates 4x-9x pixel blowup on 2D Tiles/Hex Tile/AE/DeepGlow/MBLooks/TimeSliceFast layers) and enabled Adaptive Resolution preview by default (with migration from legacy Manual Full default).",
+          "localizedDescription": "2026.12.24-8: Fixed the two biggest playback preview lag differences vs stock Alight Motion \u2014 scoped 0x02F182C0 overdraw cave to pos.z < 0 only (68 B, eliminates 4x-9x pixel blowup on 2D Tiles/Hex Tile/AE/DeepGlow/MBLooks/TimeSliceFast layers) and enabled Adaptive Resolution preview by default (with migration from legacy Manual Full default).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-8/AlightMotion_Modded.ipa",
           "size": 128255594
         },
@@ -49,7 +58,7 @@
           "buildVersion": "947",
           "date": "2026-12-24T18:50:00-06:00",
           "minOSVersion": "14.4",
-          "localizedDescription": "2026.12.24-5: Fixed playback freezes on demanding / high-layer-count sections without touching XML effects — strict FIFO compositor queue (no illegal finishCancelledRequest), persistent shader/pipeline caches, 3-slot MTLHeap scratch pool, 192 command queue headroom, lock-free PSO bloom filter, and GPU-latency-aware adaptive resolution.",
+          "localizedDescription": "2026.12.24-5: Fixed playback freezes on demanding / high-layer-count sections without touching XML effects \u2014 strict FIFO compositor queue (no illegal finishCancelledRequest), persistent shader/pipeline caches, 3-slot MTLHeap scratch pool, 192 command queue headroom, lock-free PSO bloom filter, and GPU-latency-aware adaptive resolution.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-5/AlightMotion_Modded.ipa",
           "size": 128209141
         },
@@ -58,7 +67,7 @@
           "buildVersion": "946",
           "date": "2026-12-24T14:30:00-06:00",
           "minOSVersion": "14.4",
-          "localizedDescription": "2026.12.24-4: Fixed group exit preview showing 0:00:00 — invalidated ScenePlayer cached lastSeekTimeMs (+0x80), notified delegates with state=0 so TimelineVC updates/scrolls, and hooked AVPlayer replaceCurrentItemWithPlayerItem: to seek swapped parent items once ReadyToPlay.",
+          "localizedDescription": "2026.12.24-4: Fixed group exit preview showing 0:00:00 \u2014 invalidated ScenePlayer cached lastSeekTimeMs (+0x80), notified delegates with state=0 so TimelineVC updates/scrolls, and hooked AVPlayer replaceCurrentItemWithPlayerItem: to seek swapped parent items once ReadyToPlay.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-4/AlightMotion_Modded.ipa",
           "size": 128206339
         },
@@ -67,7 +76,7 @@
           "buildVersion": "945",
           "date": "2026-12-24T13:59:00-06:00",
           "minOSVersion": "14.4",
-          "localizedDescription": "2026.12.24-3: Fixed group exit jumping to 0:00:00 — moved enter/exit timestamp capture into direct ProjectHolder __TEXT code caves (enterNested, popNested, exitToRoot), fixed playerTime offset, and broadcast restored time to all ProjectHolder delegates (+0x40).",
+          "localizedDescription": "2026.12.24-3: Fixed group exit jumping to 0:00:00 \u2014 moved enter/exit timestamp capture into direct ProjectHolder __TEXT code caves (enterNested, popNested, exitToRoot), fixed playerTime offset, and broadcast restored time to all ProjectHolder delegates (+0x40).",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-3/AlightMotion_Modded.ipa",
           "size": 128205080
         },
@@ -76,7 +85,7 @@
           "buildVersion": "944",
           "date": "2026-12-24T13:26:00-06:00",
           "minOSVersion": "14.4",
-          "localizedDescription": "2026.12.24-2: Fixed group exit time restoration — exiting a group or nested group now restores the exact millisecond timestamp where the playhead was before entering it.",
+          "localizedDescription": "2026.12.24-2: Fixed group exit time restoration \u2014 exiting a group or nested group now restores the exact millisecond timestamp where the playhead was before entering it.",
           "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-2/AlightMotion_Modded.ipa",
           "size": 128205899
         },
