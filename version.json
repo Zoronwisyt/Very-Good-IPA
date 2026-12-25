@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.24-7",
-  "buildVersion": "949",
-  "notes": "Fixed playback UI freeze where timeline bar stopped and taps locked up while video/audio kept playing (removed re-entrant sceneRenderQueue compositor queueing, removed illegal MTLPurgeableStateEmpty on active MTLHeaps, reverted 4 timeline DispatchQueue.sync utility QoS patches + 2x accumulatedWeight, capped 4 GB devices to 96 CBs & 48 MB scratch heaps, debounced memory-pressure purges, synced gAMInProjectEditor immediately). Upgraded non-intrusive effects loading HUD to clearly show live compiles, archive prewarming, and warm RAM cache status. Added Files-visible daily LOGS/YYYY-MM-DD/ folder logging everything + background Main-Thread Hang Watchdog & crash/exception logger.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-7/AlightMotion_Modded.ipa",
-  "size": 128255542
+  "version": "2026.12.24-8",
+  "buildVersion": "950",
+  "notes": "Fixed the two most impactful playback preview lag differences vs stock Alight Motion: (1) scoped 0x02F182C0 overdraw cave strictly to pos.z < 0 (68 B), removing the stale 0.5<=maxOverdraw<=1.0 branch that forced 4x-9x overdraw pixel blowup on 2D layers with Tiles, Hex Tile, AE Drop Shadow/S_Shake/Twitch, DeepGlow/Fast, MBLooks, and TimeSliceFast; (2) enabled Adaptive Resolution preview by default (migrates fresh installs and legacy Manual Full default while keeping Manual 1/2-1/4 and manual Full override intact).",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-8/AlightMotion_Modded.ipa",
+  "size": 128255594
 }

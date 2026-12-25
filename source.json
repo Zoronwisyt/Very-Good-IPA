@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "949",
+      "buildVersion": "950",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.24-7: Fixed playback UI freeze (removed re-entrant compositor queueing & illegal active MTLHeap purge, reverted 4 timeline sync QoS patches + 2x accumulatedWeight, tighter 4 GB command/heap limits, debounced memory pressure), upgraded live effects loading HUD (live compiles, prewarm & cached states), and added daily Files-visible LOGS/YYYY-MM-DD/ folder with Main-Thread Hang Watchdog & crash logger.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-7/AlightMotion_Modded.ipa",
-      "size": 128255542,
+      "versionDescription": "2026.12.24-8: Fixed the two biggest playback preview lag differences vs stock Alight Motion — scoped 0x02F182C0 overdraw cave to pos.z < 0 only (68 B, eliminates 4x-9x pixel blowup on 2D Tiles/Hex Tile/AE/DeepGlow/MBLooks/TimeSliceFast layers) and enabled Adaptive Resolution preview by default (with migration from legacy Manual Full default).",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-8/AlightMotion_Modded.ipa",
+      "size": 128255594,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "950",
+          "date": "2026-12-24T20:55:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.24-8: Fixed the two biggest playback preview lag differences vs stock Alight Motion — scoped 0x02F182C0 overdraw cave to pos.z < 0 only (68 B, eliminates 4x-9x pixel blowup on 2D Tiles/Hex Tile/AE/DeepGlow/MBLooks/TimeSliceFast layers) and enabled Adaptive Resolution preview by default (with migration from legacy Manual Full default).",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-8/AlightMotion_Modded.ipa",
+          "size": 128255594
+        },
         {
           "version": "6.2.60",
           "buildVersion": "949",
