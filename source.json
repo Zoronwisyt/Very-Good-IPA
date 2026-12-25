@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "956",
+      "buildVersion": "957",
       "versionDate": "2026-12-25",
-      "versionDescription": "2026.12.25-2: Fix TextParent real-time live preview sync: keep os_unfair_lock-protected snapshot for async SceneComp.compAsync replay, invalidate Scene.boundsCache identically to native edits, and invalidate AMRenderer frontBackCache/selectedLayerCache keys before the next preview render.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.25-2/AlightMotion_Modded.ipa",
-      "size": 128275858,
+      "versionDescription": "2026.12.25-3: Add Flip Layer+ (flip-plus.xml, com.alightcreative.effects.flip_plus) under 3D: 5x overdraw margin (maxOverdraw=1.0) and expandable Border Expand parameter (0.25-5.0, default 1.0) so rotation, pivot, and Z-distance are not clipped to the layer mask border.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.25-3/AlightMotion_Modded.ipa",
+      "size": 128276206,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "957",
+          "date": "2026-12-25T11:26:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.25-3: Add Flip Layer+ (flip-plus.xml, com.alightcreative.effects.flip_plus) under 3D: 5x overdraw margin (maxOverdraw=1.0) and expandable Border Expand parameter (0.25-5.0, default 1.0) so rotation, pivot, and Z-distance are not clipped to the layer mask border.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.25-3/AlightMotion_Modded.ipa",
+          "size": 128276206
+        },
         {
           "version": "6.2.60",
           "buildVersion": "956",
