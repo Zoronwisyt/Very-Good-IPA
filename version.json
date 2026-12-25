@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.24-10",
-  "buildVersion": "952",
-  "notes": "Applied 6.2.63 preview/export optimizations: zero-copy IOSurface+MetalCompatibility pixel buffer attrs on AMCompositor, lazy Metal encoder/Puppet hooks (zero hot-path swizzle when unused), removed 30-frame CVMetalTextureCache flush, double shader SHA-256, WriteCombined/command-queue overrides, raised MTLHeap scratch fit (7/8, 32 MB overflow trigger), restored stock tile.xml/hextile.xml overdraw & lazy off-screen fallback, and synced Info.plist CFBundleVersion with version.json/source.json to prevent post-update prompt loops.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-10/AlightMotion_Modded.ipa",
-  "size": 128254109
+  "version": "2026.12.24-11",
+  "buildVersion": "953",
+  "notes": "Added FigCraft-designed Home Page Tweaks / Safe Mode toggle (sliders icon next to Backup Vault; amber power icon when in Safe Mode). Disabling tweaks skips all runtime swizzles, Metal hooks, CADisplayLink pacing, timers, and overlays after restart; re-enable anytime from the same button.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-11/AlightMotion_Modded.ipa",
+  "size": 128259453
 }
