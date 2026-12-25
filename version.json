@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.24-4",
-  "buildVersion": "946",
-  "notes": "Fixed group exit preview still showing 0:00:00 while Play started at the saved timestamp: invalidated ScenePlayer cached lastSeekTimeMs (+0x80) before calling 0x10021c7dc, notified ProjectHolder delegates with state=0 so TimelineVC scrolls/updates cached currentTime, and re-seeked newly swapped AVPlayerItem in AMHook_replaceCurrentItem until ReadyToPlay.",
-  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-4/AlightMotion_Modded.ipa",
-  "size": 128206339
+  "version": "2026.12.24-5",
+  "buildVersion": "947",
+  "notes": "Fixed playback freezes on demanding / high-layer-count sections without touching XML effects: removed illegal finishCancelledRequest calls from active playback queue (strict FIFO + 4.0s watchdog), replaced NSCache shader/pipeline caches with persistent AMBoundedEngineCache (no mid-playback recompilation), upgraded scratch MTLHeap to a 3-slot overflow pool, bumped MTLCommandQueue maxCommandBufferCount 128->192, added lock-free 64-bit bloom filter for custom shader PSO lookups, and added GPU-latency-aware adaptive resolution with severe-spike stepdown.",
+  "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-5/AlightMotion_Modded.ipa",
+  "size": 128209141
 }

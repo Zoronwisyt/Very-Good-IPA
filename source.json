@@ -11,12 +11,21 @@
       "subtitle": "Modded Alight Motion v6.2.60",
       "localizedDescription": "Modded Alight Motion IPA with Rock Motion tweaks and auto-update notifications.",
       "version": "6.2.60",
-      "buildVersion": "946",
+      "buildVersion": "947",
       "versionDate": "2026-12-24",
-      "versionDescription": "2026.12.24-4: Fixed group exit preview showing 0:00:00 — invalidated ScenePlayer cached lastSeekTimeMs (+0x80), notified delegates with state=0 so TimelineVC updates/scrolls, and hooked AVPlayer replaceCurrentItemWithPlayerItem: to seek swapped parent items once ReadyToPlay.",
-      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-4/AlightMotion_Modded.ipa",
-      "size": 128206339,
+      "versionDescription": "2026.12.24-5: Fixed playback freezes on demanding / high-layer-count sections without touching XML effects — strict FIFO compositor queue (no illegal finishCancelledRequest), persistent shader/pipeline caches, 3-slot MTLHeap scratch pool, 192 command queue headroom, lock-free PSO bloom filter, and GPU-latency-aware adaptive resolution.",
+      "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-5/AlightMotion_Modded.ipa",
+      "size": 128209141,
       "versions": [
+        {
+          "version": "6.2.60",
+          "buildVersion": "947",
+          "date": "2026-12-24T18:50:00-06:00",
+          "minOSVersion": "14.4",
+          "localizedDescription": "2026.12.24-5: Fixed playback freezes on demanding / high-layer-count sections without touching XML effects — strict FIFO compositor queue (no illegal finishCancelledRequest), persistent shader/pipeline caches, 3-slot MTLHeap scratch pool, 192 command queue headroom, lock-free PSO bloom filter, and GPU-latency-aware adaptive resolution.",
+          "downloadURL": "https://github.com/Zoronwisyt/Very-Good-IPA/releases/download/v2026.12.24-5/AlightMotion_Modded.ipa",
+          "size": 128209141
+        },
         {
           "version": "6.2.60",
           "buildVersion": "946",
